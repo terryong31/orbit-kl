@@ -15,7 +15,11 @@ const checkpoints = computed(() => option.value?.checkpoints || [])
 const nextIndex = computed(() => scannedIds.value.length)
 const nextCp = computed(() => checkpoints.value[nextIndex.value])
 const isShuttle = computed(() => option.value?.mode === 'shuttle')
-const demo = computed(() => route.query.demo !== undefined || import.meta.dev)
+// Demo tools (fake walk, fake camera): on with ?demo=1, and by default when developing on a desktop.
+// Phones get the real camera and GPS unless ?demo=1 is in the link.
+const demo = computed(
+  () => route.query.demo !== undefined || (import.meta.dev && window.matchMedia('(pointer: fine)').matches),
+)
 
 // Position: real GPS, or a simulated walk along the route for demos
 const position = ref<[number, number] | null>(null)
@@ -39,7 +43,7 @@ function startGps() {
 }
 
 // Demo walk: glides along the route at a steady pace, about six times walking speed
-const SIM_SPEED = 20 // metres per second
+const SIM_SPEED = 50 // metres per second
 let simFrame = 0
 let simDistance = 0
 let simLast = 0
@@ -51,13 +55,15 @@ function routeCumulative() {
   return acc
 }
 
-function pointAt(distance: number, acc: number[]): { p: [number, number]; bearing: number } {
+function pointAt(distance: number, acc: number[]): { p: [number, number]; bearing: number } | null {
   const c = coords.value
+  if (c.length < 2) return null
   let i = acc.findIndex((d) => d > distance)
   if (i <= 0) i = i === 0 ? 1 : c.length - 1
-  const a = c[i - 1]!
-  const b = c[i]!
-  const seg = acc[i]! - acc[i - 1]! || 1
+  const a = c[i - 1]
+  const b = c[i]
+  if (!a || !b) return null
+  const seg = (acc[i] ?? 0) - (acc[i - 1] ?? 0) || 1
   const f = Math.min(1, Math.max(0, (distance - acc[i - 1]!) / seg))
   return { p: [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f], bearing: bearing(a, b) }
 }
@@ -67,6 +73,11 @@ function easeHeading(from: number | null, to: number, k: number) {
   if (from === null) return to
   const diff = ((to - from + 540) % 360) - 180
   return (from + diff * k + 360) % 360
+}
+
+function stopSimulation() {
+  simulating.value = false
+  cancelAnimationFrame(simFrame)
 }
 
 function toggleSimulation() {
@@ -83,7 +94,10 @@ function toggleSimulation() {
     const dt = Math.min(0.1, (now - simLast) / 1000)
     simLast = now
     simDistance = Math.min(total, simDistance + SIM_SPEED * dt)
-    const { p, bearing: b } = pointAt(simDistance, acc)
+    const at = pointAt(simDistance, acc)
+    // The route went away (cancelled or finished): stop walking
+    if (!at || !simulating.value) return stopSimulation()
+    const { p, bearing: b } = at
     position.value = p
     heading.value = easeHeading(heading.value, b, Math.min(1, dt * 4))
     if (simDistance >= total) return toggleSimulation()
@@ -209,10 +223,14 @@ async function onCode(code: string, relaxed = route.query.demo !== undefined) {
     scanner.value?.resume()
   }
 }
-async function demoScan() {
-  const { code } = await $fetch<{ code: string | null }>('/api/dev/next-code', { query: { id: journey.value?.id } })
-  if (code) onCode(code, true)
-}
+// In demo mode the scanner shows the next checkpoint's sign and reads it
+const demoTarget = ref<{ code: string; short: string; label: string; place: string; link: string } | null>(null)
+watch(scanning, async (open) => {
+  demoTarget.value = null
+  if (!open || !demo.value) return
+  const next = await $fetch<any>('/api/dev/next-code', { query: { id: journey.value?.id } }).catch(() => null)
+  if (next?.code) demoTarget.value = next
+})
 
 // Help
 const helping = ref(false)
@@ -231,8 +249,29 @@ async function needHelp(reason: string) {
   }
 }
 function startOver() {
+  stopSimulation()
   forget()
   navigateTo('/')
+}
+
+// Going back: a locked route asks first, because cancelling gives up the voucher
+const cancelling = ref(false)
+const cancelBusy = ref(false)
+function goBack() {
+  if (journey.value?.locked && journey.value.status === 'active') cancelling.value = true
+  else leaveRoute()
+}
+async function leaveRoute() {
+  stopSimulation()
+  cancelBusy.value = true
+  try {
+    if (journey.value?.status === 'active') await release('cancelled by attendee')
+  } catch {}
+  const dest = journey.value?.dest.id
+  forget()
+  cancelBusy.value = false
+  cancelling.value = false
+  navigateTo(dest ? { path: '/nearby', query: { dest } } : '/')
 }
 
 const timeline = computed(() =>
@@ -261,10 +300,19 @@ const timeline = computed(() =>
         @moved="follow = false"
       />
 
-      <div class="pt-safe pointer-events-none absolute inset-x-0 top-0 px-3">
+      <div class="pt-safe pointer-events-none absolute inset-x-0 top-0 flex items-start gap-2 px-3">
+        <UButton
+          icon="i-lucide-chevron-left"
+          color="neutral"
+          variant="solid"
+          size="lg"
+          aria-label="Back to ways home"
+          class="pointer-events-auto mt-1 size-12 shrink-0 justify-center rounded-2xl shadow-lg shadow-black/20"
+          @click="goBack"
+        />
         <div
           v-if="journey.status === 'active'"
-          class="pointer-events-auto mt-1 flex items-center gap-3 rounded-2xl px-4 py-3 shadow-lg shadow-black/40"
+          class="pointer-events-auto mt-1 flex min-w-0 flex-1 items-center gap-3 rounded-2xl px-4 py-3 shadow-lg shadow-black/40"
           :class="offRoute ? 'bg-amber-300 text-zinc-950' : 'bg-inverted text-inverted'"
         >
           <UIcon :name="offRoute ? 'i-lucide-triangle-alert' : nextStep?.icon || 'i-lucide-navigation'" class="size-7 shrink-0" />
@@ -353,7 +401,7 @@ const timeline = computed(() =>
           <template v-if="journey.status === 'released'">
             <UButton block size="xl" color="neutral" label="Plan a new way home" class="mt-4 h-13 rounded-xl" @click="startOver" />
             <p class="mt-4 text-sm leading-relaxed text-toned">
-              Find the nearest marshal in an orange vest. They’ll help you from here. Your route is no longer locked, and the TnG voucher won’t apply.
+              Find the nearest marshal in an orange vest. They’ll help you from here. You’re free to take any route now, and the TnG voucher won’t apply.
             </p>
           </template>
 
@@ -398,7 +446,18 @@ const timeline = computed(() =>
         </div>
     </section>
 
-    <ScanModal ref="scanner" v-model:open="scanning" :expecting="nextCp?.label" :demo="demo" @code="onCode" @demo="demoScan" />
+    <ScanModal ref="scanner" v-model:open="scanning" :expecting="nextCp?.label" :demo="demo" :demo-target="demoTarget" @code="(c) => onCode(c, demo)" />
+
+
+    <UModal v-model:open="cancelling" title="Cancel this route?" :ui="{ content: 'max-w-sm', footer: 'justify-stretch gap-2' }">
+      <template #description>
+        <span class="text-muted">You’ll go back to the ways home, and this route’s {{ option.voucher?.value }} TnG voucher won’t apply.</span>
+      </template>
+      <template #footer>
+        <UButton color="neutral" variant="soft" size="lg" label="Keep my route" class="flex-1 justify-center" @click="cancelling = false" />
+        <UButton color="error" size="lg" label="Cancel route" :loading="cancelBusy" class="flex-1 justify-center" @click="leaveRoute" />
+      </template>
+    </UModal>
 
     <UDrawer v-model:open="helping" title="What’s happening?" description="Your route will be unlocked and a marshal will help you.">
       <template #body>

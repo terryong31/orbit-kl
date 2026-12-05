@@ -77,7 +77,7 @@ const TAG: Record<Option['id'], string> = { nearest: 'Nearest', recommended: 'Re
 const waitTone = (m: number) =>
   m >= 25 ? 'text-rose-700' : m >= 10 ? 'text-amber-700' : 'text-emerald-700'
 
-// Locking
+// Selecting a route
 const confirming = ref(false)
 const starting = ref(false)
 async function go() {
@@ -103,7 +103,7 @@ const buttonLabel = computed(() => {
   if (!o) return 'Choose a way home'
   if (o.id === 'nearest') return `Go to ${o.station.name}`
   if (o.id === 'stay') return `Stay until ${o.stayUntil}`
-  return `Lock Gate ${o.gate} to ${o.station.name}`
+  return `Select Gate ${o.gate} to ${o.station.name}`
 })
 </script>
 
@@ -236,13 +236,13 @@ const buttonLabel = computed(() => {
         :color="selected?.checkpoints.length ? 'primary' : 'neutral'"
         :label="buttonLabel"
         :loading="starting || status === 'pending'"
-        :trailing-icon="selected?.checkpoints.length ? 'i-lucide-lock' : 'i-lucide-arrow-right'"
+        :trailing-icon="'i-lucide-arrow-right'"
         class="h-13 rounded-xl text-base"
         @click="go"
       />
     </BottomBar>
 
-    <UModal v-model:open="confirming" :dismissible="false" :close="false" title="Lock this route?" :ui="{ content: 'max-w-sm', footer: 'justify-stretch gap-2' }">
+    <UModal v-model:open="confirming" :dismissible="false" :close="false" title="Select this route?" :ui="{ content: 'max-w-sm', footer: 'justify-stretch gap-2' }">
       <template #description>
         <span class="text-muted">You can’t switch to another route after this.</span>
       </template>
@@ -265,7 +265,7 @@ const buttonLabel = computed(() => {
       </template>
       <template #footer>
         <UButton color="neutral" variant="soft" size="lg" label="Not yet" class="flex-1 justify-center" @click="confirming = false" />
-        <UButton color="primary" size="lg" label="Lock my route" :loading="starting" class="flex-1 justify-center" @click="begin" />
+        <UButton color="primary" size="lg" label="Select this route" :loading="starting" class="flex-1 justify-center" @click="begin" />
       </template>
     </UModal>
   </div>

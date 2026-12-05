@@ -3,6 +3,7 @@ import type { RouteStep } from '~~/shared/types'
 type LngLat = [number, number]
 
 export function meters(a: LngLat, b: LngLat) {
+  if (!a || !b) return 0
   const R = 6371000
   const dLat = ((b[1] - a[1]) * Math.PI) / 180
   const dLng = ((b[0] - a[0]) * Math.PI) / 180
@@ -11,6 +12,7 @@ export function meters(a: LngLat, b: LngLat) {
 }
 
 export function bearing(a: LngLat, b: LngLat) {
+  if (!a || !b) return 0
   const y = Math.sin(((b[0] - a[0]) * Math.PI) / 180) * Math.cos((b[1] * Math.PI) / 180)
   const x =
     Math.cos((a[1] * Math.PI) / 180) * Math.sin((b[1] * Math.PI) / 180) -
@@ -19,6 +21,7 @@ export function bearing(a: LngLat, b: LngLat) {
 }
 
 export function nearestIndex(coords: LngLat[], p: LngLat) {
+  if (!p || !coords?.length) return { index: 0, distance: 0 }
   let best = 0
   let bestD = Infinity
   coords.forEach((c, i) => {

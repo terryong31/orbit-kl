@@ -42,6 +42,8 @@ export default defineNuxtConfig({
     strictCheckpoints: false,
   },
 
+  // http://localhost:3001 on this Mac. For a phone, also run `bun run dev:phone`, which serves the
+  // same app over https on port 3443 with the certificate in .certs/ (cameras and GPS need https).
   devServer: { host: '0.0.0.0', port: 3001 },
 
   vite: {
