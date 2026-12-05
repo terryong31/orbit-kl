@@ -1,0 +1,134 @@
+[tools]
+bun = "1.4.4"
+node = "24.22.3"
+python = "3.12.14"
+uv = "0.13.8"
+supabase = "3.1.0"
+
+[tasks.db]
+description = "Ensure local self-hosted Supabase is running"
+run = """
+supabase status >/dev/null 2>&1 || supabase start
+"""
+
+[tasks.backend]
+description = "Start FastAPI + SUMO/ML backend on :8000"
+dir = "backend"
+run = "uv run uvicorn app.main:app --host 127.0.0.1 --port 8000 --reload"
+
+[tasks.frontend]
+description = "Start Nuxt 4 frontend with Bun on :3000"
+dir = "frontend"
+run = "bun run dev --host 127.0.0.1 --port 3000"
+
+[tasks.dev]
+description = "Start full OrbitKL stack (Supabase + FastAPI backend + Bun Nuxt frontend)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+
+if ! supabase status >/dev/null 2>&1; then
+  echo "[orbitkl] Starting local Supabase..."
+  supabase start
+fi
+
+API_PORT=${API_PORT:-8000}
+WEB_PORT=${WEB_PORT:-3000}
+
+if lsof -nP -iTCP:"$API_PORT" -sTCP:LISTEN >/dev/null 2>&1; then
+  echo "[orbitkl] Port $API_PORT already in use; switching FastAPI backend to 8010."
+  API_PORT=8010
+fi
+
+if lsof -nP -iTCP:"$WEB_PORT" -sTCP:LISTEN >/dev/null 2>&1; then
+  echo "[orbitkl] Port $WEB_PORT already in use; switching Nuxt frontend to 3010."
+  WEB_PORT=3010
+fi
+
+export NUXT_PUBLIC_API_BASE="http://127.0.0.1:${API_PORT}"
+echo "[orbitkl] Starting Web UI at http://localhost:${WEB_PORT} and API at ${NUXT_PUBLIC_API_BASE}"
+
+cleanup() {
+  echo ""
+  echo "[orbitkl] Stopping backend and frontend..."
+  kill $(jobs -p) 2>/dev/null || true
+}
+trap cleanup INT TERM EXIT
+
+(cd backend && uv run uvicorn app.main:app --host 127.0.0.1 --port "$API_PORT" --reload 2>&1 | sed -u 's/^/[api] /') &
+(cd frontend && NUXT_PUBLIC_API_BASE="http://127.0.0.1:${API_PORT}" bun run dev --port "$WEB_PORT" 2>&1 | sed -u 's/^/[web] /') &
+
+wait
+"""
+
+[tasks.build]
+description = "Build Nuxt frontend with Bun"
+dir = "frontend"
+run = "bun run build"
+
+[tasks.test]
+description = "Run backend pytest suite"
+dir = "backend"
+run = "uv run pytest -v"
+
+[tasks.prod]
+description = "Self-host OrbitKL publicly via Cloudflare Tunnel (orbitkl.my + api.orbitkl.my)"
+run = """
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ ! -f .env ]]; then
+  echo "[orbitkl] Missing .env with CLOUDFLARE_TUNNEL_TOKEN (see .env.example)." >&2
+  exit 1
+fi
+# Read without exporting, so only cloudflared ever sees the token
+source .env
+if [[ -z "${CLOUDFLARE_TUNNEL_TOKEN:-}" ]]; then
+  echo "[orbitkl] CLOUDFLARE_TUNNEL_TOKEN is empty in .env." >&2
+  exit 1
+fi
+
+# The tunnel routes to these exact ports
+for port in 8000 3000; do
+  if lsof -nP -iTCP:"$port" -sTCP:LISTEN >/dev/null 2>&1; then
+    echo "[orbitkl] Port $port is in use. Stop whatever is on it (e.g. mise run dev) and retry." >&2
+    exit 1
+  fi
+done
+
+if ! supabase status >/dev/null 2>&1; then
+  echo "[orbitkl] Starting local Supabase..."
+  supabase start
+fi
+
+API_PUBLIC="https://api.orbitkl.my"
+echo "[orbitkl] Building frontend for production..."
+(cd frontend && NUXT_PUBLIC_API_BASE="$API_PUBLIC" bun run build)
+
+cleanup() {
+  echo ""
+  echo "[orbitkl] Stopping tunnel, frontend and backend..."
+  kill $(jobs -p) 2>/dev/null || true
+}
+trap cleanup INT TERM EXIT
+
+# Backend: production mode (no /docs, /redoc, /openapi.json), loopback only, no auto-reload
+(cd backend && ENVIRONMENT=production \
+  ALLOWED_HOSTS="api.orbitkl.my,127.0.0.1,localhost" \
+  CORS_ORIGINS="https://orbitkl.my" \
+  uv run uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1 --no-server-header \
+  2>&1 | sed -u 's/^/[api] /') &
+
+# Frontend: built Nitro server, loopback only
+(cd frontend && HOST=127.0.0.1 PORT=3000 NUXT_PUBLIC_API_BASE="$API_PUBLIC" \
+  node .output/server/index.mjs 2>&1 | sed -u 's/^/[web] /') &
+
+# Tunnel: outbound-only connection to Cloudflare; nothing listens on your network
+(TUNNEL_TOKEN="$CLOUDFLARE_TUNNEL_TOKEN" cloudflared tunnel --no-autoupdate run 2>&1 | sed -u 's/^/[tunnel] /') &
+
+# Keep the Mac awake while serving
+caffeinate -dims -w $$ &
+
+echo "[orbitkl] Serving https://orbitkl.my and $API_PUBLIC (Ctrl+C to stop)"
+wait
+"""

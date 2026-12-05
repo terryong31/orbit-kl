@@ -1,0 +1,525 @@
+{
+  "id": "ec548bad-222c-551b-99e3-c65b1a53f194",
+  "slug": "cyberjaya-ec548b",
+  "name": "Cyberjaya",
+  "center_lat": 2.933891,
+  "center_lng": 101.645559,
+  "default_corridors": {
+    "pj_subang_kj": 0.4,
+    "kepong_putrajaya_py": 0.3,
+    "kl_sentral_hub": 0.2,
+    "ehailing_local": 0.1
+  },
+  "exit_gates": [
+    {
+      "id": "gate_north",
+      "name": "North Gate (Cyberjaya)",
+      "lat": 2.935067,
+      "lng": 101.645559,
+      "capacity_per_min": 460
+    },
+    {
+      "id": "gate_east",
+      "name": "East Gate (Cyberjaya)",
+      "lat": 2.933891,
+      "lng": 101.646818,
+      "capacity_per_min": 440
+    },
+    {
+      "id": "gate_south",
+      "name": "South Gate (Cyberjaya)",
+      "lat": 2.932715,
+      "lng": 101.645559,
+      "capacity_per_min": 440
+    },
+    {
+      "id": "gate_west",
+      "name": "West Gate (Cyberjaya)",
+      "lat": 2.933891,
+      "lng": 101.6443,
+      "capacity_per_min": 420
+    }
+  ],
+  "ring_geometries": {
+    "inner_ring": {
+      "type": "Feature",
+      "properties": {
+        "radius_m": 800
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.652755,
+              2.933891
+            ],
+            [
+              101.652682,
+              2.934921
+            ],
+            [
+              101.652463,
+              2.935929
+            ],
+            [
+              101.652105,
+              2.936897
+            ],
+            [
+              101.651613,
+              2.937803
+            ],
+            [
+              101.650997,
+              2.938629
+            ],
+            [
+              101.650271,
+              2.939359
+            ],
+            [
+              101.649449,
+              2.939977
+            ],
+            [
+              101.648548,
+              2.940472
+            ],
+            [
+              101.647586,
+              2.940833
+            ],
+            [
+              101.646583,
+              2.941052
+            ],
+            [
+              101.645559,
+              2.941126
+            ],
+            [
+              101.644535,
+              2.941052
+            ],
+            [
+              101.643532,
+              2.940833
+            ],
+            [
+              101.64257,
+              2.940472
+            ],
+            [
+              101.641669,
+              2.939977
+            ],
+            [
+              101.640847,
+              2.939359
+            ],
+            [
+              101.640121,
+              2.938629
+            ],
+            [
+              101.639505,
+              2.937803
+            ],
+            [
+              101.639013,
+              2.936897
+            ],
+            [
+              101.638655,
+              2.935929
+            ],
+            [
+              101.638436,
+              2.934921
+            ],
+            [
+              101.638363,
+              2.933891
+            ],
+            [
+              101.638436,
+              2.932861
+            ],
+            [
+              101.638655,
+              2.931853
+            ],
+            [
+              101.639013,
+              2.930885
+            ],
+            [
+              101.639505,
+              2.929979
+            ],
+            [
+              101.640121,
+              2.929153
+            ],
+            [
+              101.640847,
+              2.928423
+            ],
+            [
+              101.641669,
+              2.927805
+            ],
+            [
+              101.64257,
+              2.92731
+            ],
+            [
+              101.643532,
+              2.926949
+            ],
+            [
+              101.644535,
+              2.92673
+            ],
+            [
+              101.645559,
+              2.926656
+            ],
+            [
+              101.646583,
+              2.92673
+            ],
+            [
+              101.647586,
+              2.926949
+            ],
+            [
+              101.648548,
+              2.92731
+            ],
+            [
+              101.649449,
+              2.927805
+            ],
+            [
+              101.650271,
+              2.928423
+            ],
+            [
+              101.650997,
+              2.929153
+            ],
+            [
+              101.651613,
+              2.929979
+            ],
+            [
+              101.652105,
+              2.930885
+            ],
+            [
+              101.652463,
+              2.931853
+            ],
+            [
+              101.652682,
+              2.932861
+            ],
+            [
+              101.652755,
+              2.933891
+            ]
+          ]
+        ]
+      }
+    },
+    "outer_ring": {
+      "type": "Feature",
+      "properties": {
+        "radius_m": 1500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.659051,
+              2.933891
+            ],
+            [
+              101.658914,
+              2.935822
+            ],
+            [
+              101.658505,
+              2.937713
+            ],
+            [
+              101.657832,
+              2.939526
+            ],
+            [
+              101.656909,
+              2.941225
+            ],
+            [
+              101.655756,
+              2.942775
+            ],
+            [
+              101.654395,
+              2.944143
+            ],
+            [
+              101.652854,
+              2.945303
+            ],
+            [
+              101.651164,
+              2.946231
+            ],
+            [
+              101.64936,
+              2.946907
+            ],
+            [
+              101.647479,
+              2.947318
+            ],
+            [
+              101.645559,
+              2.947457
+            ],
+            [
+              101.643639,
+              2.947318
+            ],
+            [
+              101.641758,
+              2.946907
+            ],
+            [
+              101.639954,
+              2.946231
+            ],
+            [
+              101.638264,
+              2.945303
+            ],
+            [
+              101.636723,
+              2.944143
+            ],
+            [
+              101.635362,
+              2.942775
+            ],
+            [
+              101.634209,
+              2.941225
+            ],
+            [
+              101.633286,
+              2.939526
+            ],
+            [
+              101.632613,
+              2.937713
+            ],
+            [
+              101.632204,
+              2.935822
+            ],
+            [
+              101.632067,
+              2.933891
+            ],
+            [
+              101.632204,
+              2.93196
+            ],
+            [
+              101.632613,
+              2.930069
+            ],
+            [
+              101.633286,
+              2.928256
+            ],
+            [
+              101.634209,
+              2.926557
+            ],
+            [
+              101.635362,
+              2.925007
+            ],
+            [
+              101.636723,
+              2.923639
+            ],
+            [
+              101.638264,
+              2.922479
+            ],
+            [
+              101.639954,
+              2.921551
+            ],
+            [
+              101.641758,
+              2.920875
+            ],
+            [
+              101.643639,
+              2.920464
+            ],
+            [
+              101.645559,
+              2.920325
+            ],
+            [
+              101.647479,
+              2.920464
+            ],
+            [
+              101.64936,
+              2.920875
+            ],
+            [
+              101.651164,
+              2.921551
+            ],
+            [
+              101.652854,
+              2.922479
+            ],
+            [
+              101.654395,
+              2.923639
+            ],
+            [
+              101.655756,
+              2.925007
+            ],
+            [
+              101.656909,
+              2.926557
+            ],
+            [
+              101.657832,
+              2.928256
+            ],
+            [
+              101.658505,
+              2.930069
+            ],
+            [
+              101.658914,
+              2.93196
+            ],
+            [
+              101.659051,
+              2.933891
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "code": "PY39",
+      "name": "Cyberjaya Utara MRT",
+      "mode": "lrt_mrt",
+      "ring_zone": "outer",
+      "lat": 2.95,
+      "lng": 101.6573,
+      "distance_m": 2216,
+      "max_queue_capacity": 2400,
+      "base_clearance_per_min": 380,
+      "traffic_sensitivity": 0.0,
+      "is_scalable": false,
+      "walking_minutes_from_center": 29,
+      "corridor_tags": [
+        "pj_subang_kj",
+        "kl_sentral_hub"
+      ]
+    },
+    {
+      "code": "PY40",
+      "name": "Cyberjaya City Centre MRT",
+      "mode": "lrt_mrt",
+      "ring_zone": "outer",
+      "lat": 2.9384,
+      "lng": 101.6659,
+      "distance_m": 2314,
+      "max_queue_capacity": 2400,
+      "base_clearance_per_min": 380,
+      "traffic_sensitivity": 0.0,
+      "is_scalable": false,
+      "walking_minutes_from_center": 30,
+      "corridor_tags": [
+        "kepong_putrajaya_py",
+        "kl_sentral_hub"
+      ]
+    },
+    {
+      "code": "SHUTTLE_OUTER",
+      "name": "Outer Express Shuttle Bay (Cyberjaya)",
+      "mode": "shuttle_bus",
+      "ring_zone": "outer",
+      "lat": 2.941669,
+      "lng": 101.652575,
+      "distance_m": 1160,
+      "max_queue_capacity": 1400,
+      "base_clearance_per_min": 180,
+      "traffic_sensitivity": 0.6,
+      "is_scalable": true,
+      "corridor_tags": [
+        "pj_subang_kj",
+        "kepong_putrajaya_py",
+        "kl_sentral_hub"
+      ],
+      "walking_minutes_from_center": 15
+    },
+    {
+      "code": "VAN_OKU",
+      "name": "Priority OKU / Family Van Zone",
+      "mode": "ondemand_van",
+      "ring_zone": "outer",
+      "lat": 2.928284,
+      "lng": 101.650236,
+      "distance_m": 810,
+      "max_queue_capacity": 360,
+      "base_clearance_per_min": 55,
+      "traffic_sensitivity": 0.7,
+      "is_scalable": true,
+      "corridor_tags": [
+        "ehailing_local",
+        "kl_sentral_hub",
+        "pj_subang_kj",
+        "kepong_putrajaya_py"
+      ],
+      "walking_minutes_from_center": 10
+    },
+    {
+      "code": "GRAB_ZONE",
+      "name": "Satellite Grab Pickup Zone (1.2km Perimeter)",
+      "mode": "ehailing",
+      "ring_zone": "outer",
+      "lat": 2.940764,
+      "lng": 101.638183,
+      "distance_m": 1120,
+      "max_queue_capacity": 550,
+      "base_clearance_per_min": 65,
+      "traffic_sensitivity": 0.88,
+      "is_scalable": false,
+      "corridor_tags": [
+        "ehailing_local"
+      ],
+      "walking_minutes_from_center": 15
+    }
+  ]
+}

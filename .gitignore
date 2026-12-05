@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Python / uv
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Nuxt
+node_modules/
+**/node_modules/
+.nuxt/
+**/.nuxt/
+.output/
+**/.output/
+dist/
+**/dist/
+
+# Raw downloaded data & temp store
+backend/data/raw/
+backend/data/store/*.tmp
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Supabase local temp/state
+supabase/.temp/
+supabase/.branches/

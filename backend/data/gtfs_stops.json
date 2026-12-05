@@ -1,0 +1,3089 @@
+[
+  {
+    "code": "AG18",
+    "name": "Ampang",
+    "lat": 3.150318,
+    "lng": 101.760049,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG17",
+    "name": "Cahaya",
+    "lat": 3.140575,
+    "lng": 101.756677,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG16",
+    "name": "Cempaka",
+    "lat": 3.138324,
+    "lng": 101.752979,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG15",
+    "name": "Pandan Indah",
+    "lat": 3.134581,
+    "lng": 101.746509,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG14",
+    "name": "Pandan Jaya",
+    "lat": 3.130141,
+    "lng": 101.739122,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG13",
+    "name": "Maluri",
+    "lat": 3.12329,
+    "lng": 101.727283,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG12",
+    "name": "Miharja",
+    "lat": 3.120973,
+    "lng": 101.717922,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG11",
+    "name": "Chan Sow Lin",
+    "lat": 3.128105,
+    "lng": 101.715637,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG10",
+    "name": "Pudu",
+    "lat": 3.134879,
+    "lng": 101.711957,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG9",
+    "name": "Hang Tuah",
+    "lat": 3.140012,
+    "lng": 101.705984,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG8",
+    "name": "Plaza Rakyat",
+    "lat": 3.144049,
+    "lng": 101.702105,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG7",
+    "name": "Masjid Jamek",
+    "lat": 3.14927,
+    "lng": 101.696377,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG6",
+    "name": "Bandaraya - Uob",
+    "lat": 3.155567,
+    "lng": 101.694485,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG5",
+    "name": "Sultan Ismail",
+    "lat": 3.161245,
+    "lng": 101.694109,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG4",
+    "name": "Pwtc",
+    "lat": 3.166333,
+    "lng": 101.693586,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG3",
+    "name": "Titiwangsa",
+    "lat": 3.173497,
+    "lng": 101.695367,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG2",
+    "name": "Sentul",
+    "lat": 3.178484,
+    "lng": 101.695542,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "AG1",
+    "name": "Sentul Timur",
+    "lat": 3.185897,
+    "lng": 101.695217,
+    "category": "LRT",
+    "route_id": "AG",
+    "is_oku": true
+  },
+  {
+    "code": "KJ37",
+    "name": "Putra Heights",
+    "lat": 2.996227,
+    "lng": 101.575462,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ36",
+    "name": "Subang Alam",
+    "lat": 3.009421,
+    "lng": 101.572281,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ35",
+    "name": "Alam Megah",
+    "lat": 3.023151,
+    "lng": 101.572029,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ34",
+    "name": "Usj 21",
+    "lat": 3.029881,
+    "lng": 101.581711,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ33",
+    "name": "Wawasan",
+    "lat": 3.035062,
+    "lng": 101.588348,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ32",
+    "name": "Taipan",
+    "lat": 3.04815,
+    "lng": 101.590233,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ31",
+    "name": "Usj 7",
+    "lat": 3.054956,
+    "lng": 101.592194,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ30",
+    "name": "Ss 18",
+    "lat": 3.067182,
+    "lng": 101.585945,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ29",
+    "name": "Ss 15",
+    "lat": 3.075972,
+    "lng": 101.585983,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ28",
+    "name": "Subang Jaya",
+    "lat": 3.08466,
+    "lng": 101.588127,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ27",
+    "name": "Glenmarie",
+    "lat": 3.094732,
+    "lng": 101.590622,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ26",
+    "name": "Ara Damansara",
+    "lat": 3.108643,
+    "lng": 101.586372,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ25",
+    "name": "Lembah Subang",
+    "lat": 3.112094,
+    "lng": 101.591034,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ24",
+    "name": "Kelana Jaya",
+    "lat": 3.112497,
+    "lng": 101.6043,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ23",
+    "name": "Taman Bahagia",
+    "lat": 3.11079,
+    "lng": 101.612856,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ22",
+    "name": "Taman Paramount",
+    "lat": 3.104716,
+    "lng": 101.623192,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ21",
+    "name": "Asia Jaya",
+    "lat": 3.104343,
+    "lng": 101.637695,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ20",
+    "name": "Taman Jaya",
+    "lat": 3.104086,
+    "lng": 101.645248,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ19",
+    "name": "Universiti",
+    "lat": 3.114616,
+    "lng": 101.661639,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ18",
+    "name": "Kerinchi",
+    "lat": 3.115506,
+    "lng": 101.668572,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ17",
+    "name": "Abdullah Hukum",
+    "lat": 3.118735,
+    "lng": 101.672897,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ16",
+    "name": "Bangsar - Bank Rakyat",
+    "lat": 3.127588,
+    "lng": 101.679062,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ15",
+    "name": "Kl Sentral - Redone",
+    "lat": 3.13442,
+    "lng": 101.68625,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ14",
+    "name": "Pasar Seni",
+    "lat": 3.142439,
+    "lng": 101.69531,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ13",
+    "name": "Masjid Jamek",
+    "lat": 3.149714,
+    "lng": 101.696815,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ12",
+    "name": "Dang Wangi",
+    "lat": 3.156942,
+    "lng": 101.701975,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ11",
+    "name": "Kampung Baru - Cbp Coopbank Pertama",
+    "lat": 3.161386,
+    "lng": 101.706608,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ10",
+    "name": "Klcc",
+    "lat": 3.158935,
+    "lng": 101.713287,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ9",
+    "name": "Ampang Park",
+    "lat": 3.159894,
+    "lng": 101.719017,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ8",
+    "name": "Damai",
+    "lat": 3.164406,
+    "lng": 101.724489,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ7",
+    "name": "Dato' Keramat",
+    "lat": 3.16509,
+    "lng": 101.73184,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ6",
+    "name": "Jelatek",
+    "lat": 3.167204,
+    "lng": 101.735344,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ5",
+    "name": "Setiawangsa",
+    "lat": 3.17576,
+    "lng": 101.73584,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ4",
+    "name": "Sri Rampai",
+    "lat": 3.199176,
+    "lng": 101.73747,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ3",
+    "name": "Wangsa Maju",
+    "lat": 3.205751,
+    "lng": 101.731796,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ2",
+    "name": "Taman Melati",
+    "lat": 3.219558,
+    "lng": 101.72197,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "KJ1",
+    "name": "Gombak",
+    "lat": 3.231793,
+    "lng": 101.724427,
+    "category": "LRT",
+    "route_id": "KJ",
+    "is_oku": true
+  },
+  {
+    "code": "SP31",
+    "name": "Putra Heights",
+    "lat": 2.996016,
+    "lng": 101.575521,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP29",
+    "name": "Puchong Prima",
+    "lat": 2.999808,
+    "lng": 101.596692,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP28",
+    "name": "Puchong Perdana",
+    "lat": 3.007913,
+    "lng": 101.605021,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP27",
+    "name": "Bandar Puteri",
+    "lat": 3.017111,
+    "lng": 101.612855,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP26",
+    "name": "Taman Perindustrian Puchong",
+    "lat": 3.022814,
+    "lng": 101.613514,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP25",
+    "name": "Pusat Bandar Puchong",
+    "lat": 3.033194,
+    "lng": 101.616057,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP24",
+    "name": "Ioi Puchong Jaya",
+    "lat": 3.048101,
+    "lng": 101.62095,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP22",
+    "name": "Kinrara Bk5",
+    "lat": 3.050506,
+    "lng": 101.644294,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP21",
+    "name": "Alam Sutera",
+    "lat": 3.0547,
+    "lng": 101.656468,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP20",
+    "name": "Muhibbah",
+    "lat": 3.062229,
+    "lng": 101.662552,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP19",
+    "name": "Awan Besar",
+    "lat": 3.062131,
+    "lng": 101.670555,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP18",
+    "name": "Sri Petaling",
+    "lat": 3.061445,
+    "lng": 101.687074,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP17",
+    "name": "Bukit Jalil",
+    "lat": 3.058196,
+    "lng": 101.692125,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP16",
+    "name": "Sungai Besi",
+    "lat": 3.063842,
+    "lng": 101.708062,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP15",
+    "name": "Bandar Tasik Selatan",
+    "lat": 3.076058,
+    "lng": 101.711107,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP14",
+    "name": "Bandar Tun Razak",
+    "lat": 3.089576,
+    "lng": 101.712466,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP13",
+    "name": "Salak Selatan",
+    "lat": 3.102201,
+    "lng": 101.706179,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP12",
+    "name": "Cheras",
+    "lat": 3.112609,
+    "lng": 101.714178,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP11",
+    "name": "Chan Sow Lin",
+    "lat": 3.128105,
+    "lng": 101.715637,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP10",
+    "name": "Pudu",
+    "lat": 3.134879,
+    "lng": 101.711957,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP9",
+    "name": "Hang Tuah",
+    "lat": 3.140012,
+    "lng": 101.705984,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP8",
+    "name": "Plaza Rakyat",
+    "lat": 3.144049,
+    "lng": 101.702105,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP7",
+    "name": "Masjid Jamek",
+    "lat": 3.14927,
+    "lng": 101.696377,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP6",
+    "name": "Bandaraya - Uob",
+    "lat": 3.155567,
+    "lng": 101.694485,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP5",
+    "name": "Sultan Ismail",
+    "lat": 3.161245,
+    "lng": 101.694109,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP4",
+    "name": "Pwtc",
+    "lat": 3.166333,
+    "lng": 101.693586,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP3",
+    "name": "Titiwangsa",
+    "lat": 3.173497,
+    "lng": 101.695367,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP2",
+    "name": "Sentul",
+    "lat": 3.178484,
+    "lng": 101.695542,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "SP1",
+    "name": "Sentul Timur",
+    "lat": 3.185897,
+    "lng": 101.695217,
+    "category": "LRT",
+    "route_id": "PH",
+    "is_oku": true
+  },
+  {
+    "code": "KG04",
+    "name": "Kwasa Damansara",
+    "lat": 3.176146,
+    "lng": 101.572052,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG05",
+    "name": "Kwasa Sentral",
+    "lat": 3.170112,
+    "lng": 101.564651,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG06",
+    "name": "Kota Damansara",
+    "lat": 3.150134,
+    "lng": 101.57869,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG07",
+    "name": "Surian",
+    "lat": 3.14948,
+    "lng": 101.593925,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG08",
+    "name": "Mutiara Damansara",
+    "lat": 3.155301,
+    "lng": 101.609077,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG09",
+    "name": "Bandar Utama",
+    "lat": 3.14671,
+    "lng": 101.618599,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG10",
+    "name": "Taman Tun Dr Ismail",
+    "lat": 3.13613,
+    "lng": 101.630539,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG12",
+    "name": "Phileo Damansara",
+    "lat": 3.129864,
+    "lng": 101.642471,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG13",
+    "name": "Pusat Bandar Damansara",
+    "lat": 3.143444,
+    "lng": 101.662857,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG14",
+    "name": "Semantan",
+    "lat": 3.150977,
+    "lng": 101.665497,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG15",
+    "name": "Muzium Negara",
+    "lat": 3.137317,
+    "lng": 101.687336,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG16",
+    "name": "Pasar Seni",
+    "lat": 3.142293,
+    "lng": 101.695564,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG17",
+    "name": "Merdeka",
+    "lat": 3.141969,
+    "lng": 101.70205,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG18A",
+    "name": "Bukit Bintang",
+    "lat": 3.146503,
+    "lng": 101.710947,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG20",
+    "name": "Tun Razak Exchange",
+    "lat": 3.142403,
+    "lng": 101.720156,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG21",
+    "name": "Cochrane",
+    "lat": 3.132829,
+    "lng": 101.722962,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG22",
+    "name": "Maluri",
+    "lat": 3.123623,
+    "lng": 101.727809,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG23",
+    "name": "Taman Pertama",
+    "lat": 3.112547,
+    "lng": 101.729371,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG24",
+    "name": "Taman Midah",
+    "lat": 3.104505,
+    "lng": 101.732186,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG25",
+    "name": "Taman Mutiara",
+    "lat": 3.090989,
+    "lng": 101.740453,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG26",
+    "name": "Taman Connaught",
+    "lat": 3.079172,
+    "lng": 101.74522,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG27",
+    "name": "Taman Suntex",
+    "lat": 3.071578,
+    "lng": 101.763552,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG28",
+    "name": "Sri Raya",
+    "lat": 3.062273,
+    "lng": 101.772899,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG29",
+    "name": "Bandar Tun Hussein Onn",
+    "lat": 3.048223,
+    "lng": 101.775109,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG30",
+    "name": "Batu 11 Cheras",
+    "lat": 3.041339,
+    "lng": 101.773383,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG31",
+    "name": "Bukit Dukung",
+    "lat": 3.026413,
+    "lng": 101.771072,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG33",
+    "name": "Sungai Jernih",
+    "lat": 3.000948,
+    "lng": 101.783857,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG34",
+    "name": "Stadium Kajang",
+    "lat": 2.994514,
+    "lng": 101.786338,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "KG35",
+    "name": "Kajang",
+    "lat": 2.982778,
+    "lng": 101.790278,
+    "category": "MRT",
+    "route_id": "MRT",
+    "is_oku": true
+  },
+  {
+    "code": "PY01",
+    "name": "Kwasa Damansara",
+    "lat": 3.176332,
+    "lng": 101.572146,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY03",
+    "name": "Kampung Selamat",
+    "lat": 3.197266,
+    "lng": 101.578499,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY04",
+    "name": "Sungai Buloh",
+    "lat": 3.206429,
+    "lng": 101.581779,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY05",
+    "name": "Damansara Damai",
+    "lat": 3.199892,
+    "lng": 101.592623,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY06",
+    "name": "Sri Damansara Barat",
+    "lat": 3.198197,
+    "lng": 101.608302,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY07",
+    "name": "Sri Damansara Sentral",
+    "lat": 3.198815,
+    "lng": 101.621396,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY08",
+    "name": "Sri Damansara Timur",
+    "lat": 3.207832,
+    "lng": 101.628716,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY09",
+    "name": "Metro Prima",
+    "lat": 3.214438,
+    "lng": 101.639402,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY10",
+    "name": "Kepong Baru",
+    "lat": 3.211663,
+    "lng": 101.648193,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY11",
+    "name": "Jinjang",
+    "lat": 3.209544,
+    "lng": 101.655829,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY12",
+    "name": "Sri Delima",
+    "lat": 3.207108,
+    "lng": 101.665749,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY13",
+    "name": "Kampung Batu",
+    "lat": 3.205521,
+    "lng": 101.675473,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY14",
+    "name": "Kentomen",
+    "lat": 3.19563,
+    "lng": 101.6797,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY15",
+    "name": "Jalan Ipoh",
+    "lat": 3.189319,
+    "lng": 101.681145,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY16",
+    "name": "Sentul Barat",
+    "lat": 3.179369,
+    "lng": 101.684742,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY17",
+    "name": "Titiwangsa",
+    "lat": 3.17408,
+    "lng": 101.69581,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY18",
+    "name": "Hospital Kuala Lumpur",
+    "lat": 3.17405,
+    "lng": 101.70239,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY19",
+    "name": "Raja Uda",
+    "lat": 3.16794,
+    "lng": 101.71017,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY20",
+    "name": "Ampang Park",
+    "lat": 3.16225,
+    "lng": 101.71781,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY21",
+    "name": "Persiaran Klcc",
+    "lat": 3.15712,
+    "lng": 101.71834,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY22",
+    "name": "Conlay",
+    "lat": 3.15145,
+    "lng": 101.71801,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY23",
+    "name": "Tun Razak Exchange",
+    "lat": 3.14289,
+    "lng": 101.72034,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY24",
+    "name": "Chan Sow Lin",
+    "lat": 3.12839,
+    "lng": 101.71663,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY27",
+    "name": "Kuchai",
+    "lat": 3.089546,
+    "lng": 101.694124,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY28",
+    "name": "Taman Naga Emas",
+    "lat": 3.077688,
+    "lng": 101.699867,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY29",
+    "name": "Sungai Besi",
+    "lat": 3.063737,
+    "lng": 101.7084,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY31",
+    "name": "Serdang Raya Utara",
+    "lat": 3.041674,
+    "lng": 101.704928,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY32",
+    "name": "Serdang Raya Selatan",
+    "lat": 3.028463,
+    "lng": 101.707514,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY33",
+    "name": "Serdang Jaya",
+    "lat": 3.0216,
+    "lng": 101.709,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY34",
+    "name": "Upm",
+    "lat": 3.008489,
+    "lng": 101.705396,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY36",
+    "name": "Taman Equine",
+    "lat": 2.98942,
+    "lng": 101.67244,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY37",
+    "name": "Putra Permai",
+    "lat": 2.98339,
+    "lng": 101.66099,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY38",
+    "name": "16 Sierra",
+    "lat": 2.964974,
+    "lng": 101.654812,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY39",
+    "name": "Cyberjaya Utara",
+    "lat": 2.95,
+    "lng": 101.6573,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY40",
+    "name": "Cyberjaya City Centre",
+    "lat": 2.9384,
+    "lng": 101.6659,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "PY41",
+    "name": "Putrajaya Sentral",
+    "lat": 2.9313,
+    "lng": 101.6715,
+    "category": "MRT",
+    "route_id": "PYL",
+    "is_oku": true
+  },
+  {
+    "code": "MR1",
+    "name": "Kl Sentral",
+    "lat": 3.132852,
+    "lng": 101.687817,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR2",
+    "name": "Tun Sambanthan",
+    "lat": 3.13132,
+    "lng": 101.69085,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR3",
+    "name": "Maharajalela",
+    "lat": 3.138743,
+    "lng": 101.699268,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR4",
+    "name": "Hang Tuah",
+    "lat": 3.140511,
+    "lng": 101.706029,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR5",
+    "name": "Imbi",
+    "lat": 3.14283,
+    "lng": 101.70945,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR6",
+    "name": "Bukit Bintang",
+    "lat": 3.146022,
+    "lng": 101.7115,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR7",
+    "name": "Raja Chulan",
+    "lat": 3.150878,
+    "lng": 101.710432,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR8",
+    "name": "Bukit Nanas",
+    "lat": 3.156214,
+    "lng": 101.704809,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR9",
+    "name": "Medan Tuanku",
+    "lat": 3.15935,
+    "lng": 101.69888,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR10",
+    "name": "Chow Kit",
+    "lat": 3.167358,
+    "lng": 101.698379,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "MR11",
+    "name": "Titiwangsa",
+    "lat": 3.173192,
+    "lng": 101.696022,
+    "category": "MR",
+    "route_id": "MR",
+    "is_oku": true
+  },
+  {
+    "code": "BRT1",
+    "name": "Sunway-Setia Jaya",
+    "lat": 3.0828,
+    "lng": 101.6123,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "BRT2",
+    "name": "Mentari",
+    "lat": 3.0761,
+    "lng": 101.6101,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "BRT3",
+    "name": "Sunway Lagoon",
+    "lat": 3.0706,
+    "lng": 101.6107,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "BRT4",
+    "name": "Sunmed",
+    "lat": 3.0656,
+    "lng": 101.6087,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "BRT5",
+    "name": "SunU-Monash",
+    "lat": 3.0654,
+    "lng": 101.6016,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "BRT6",
+    "name": "South Quay-Usj 1",
+    "lat": 3.0617,
+    "lng": 101.5969,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "BRT7",
+    "name": "Usj7",
+    "lat": 3.0553,
+    "lng": 101.5919,
+    "category": "BRT",
+    "route_id": "BRT",
+    "is_oku": true
+  },
+  {
+    "code": "SA1",
+    "name": "Bandar Utama",
+    "lat": 3.144722,
+    "lng": 101.618611,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA2",
+    "name": "Kayu Ara",
+    "lat": 3.134722,
+    "lng": 101.616667,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA3",
+    "name": "Bandar Utama 11",
+    "lat": 3.133333,
+    "lng": 101.604444,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA5",
+    "name": "Damansara Idaman",
+    "lat": 3.122778,
+    "lng": 101.594167,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA6",
+    "name": "Subang",
+    "lat": 3.106111,
+    "lng": 101.591111,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA7",
+    "name": "Glenmarie 2",
+    "lat": 3.095278,
+    "lng": 101.588611,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA9",
+    "name": "Kerjaya",
+    "lat": 3.082222,
+    "lng": 101.561944,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA10",
+    "name": "Stadium Shah Alam",
+    "lat": 3.079722,
+    "lng": 101.548889,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA12",
+    "name": "Dato' Menteri - Sa Sentral",
+    "lat": 3.069722,
+    "lng": 101.521111,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA14",
+    "name": "Uitm Shah Alam",
+    "lat": 3.0625,
+    "lng": 101.501111,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA15",
+    "name": "Seksyen 7 - Petworld",
+    "lat": 3.067222,
+    "lng": 101.486667,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA17",
+    "name": "Bandar Baru Klang",
+    "lat": 3.0625,
+    "lng": 101.465556,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA18",
+    "name": "Pasar Klang",
+    "lat": 3.067778,
+    "lng": 101.450833,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA19",
+    "name": "Jalan Meru",
+    "lat": 3.058889,
+    "lng": 101.451944,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA20",
+    "name": "Jambatan Kota",
+    "lat": 3.047222,
+    "lng": 101.4475,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA21",
+    "name": "Taman Selatan",
+    "lat": 3.026667,
+    "lng": 101.442222,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA22",
+    "name": "Seri Andalas",
+    "lat": 3.015833,
+    "lng": 101.440556,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA23",
+    "name": "Klang Jaya",
+    "lat": 3.005278,
+    "lng": 101.441667,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA24",
+    "name": "Bandar Bukit Tinggi",
+    "lat": 2.993056,
+    "lng": 101.445833,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "SA26",
+    "name": "Johan Setia",
+    "lat": 2.976111,
+    "lng": 101.459167,
+    "category": "LRT",
+    "route_id": "SA",
+    "is_oku": true
+  },
+  {
+    "code": "50500",
+    "name": "Taman Wahyu",
+    "lat": 3.21451,
+    "lng": 101.672178,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "50600",
+    "name": "Batu Caves",
+    "lat": 3.237796,
+    "lng": 101.681215,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "52800",
+    "name": "Angkasapuri",
+    "lat": 3.113212,
+    "lng": 101.673367,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "52900",
+    "name": "Pantai Dalam",
+    "lat": 3.095607,
+    "lng": 101.669927,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53000",
+    "name": "Petaling",
+    "lat": 3.086485,
+    "lng": 101.664338,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "47300",
+    "name": "Padang Besar",
+    "lat": 6.662205,
+    "lng": 100.319514,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "54500",
+    "name": "Bukit Badak",
+    "lat": 3.036147,
+    "lng": 101.470176,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "54700",
+    "name": "Klang",
+    "lat": 3.043078,
+    "lng": 101.449543,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "50400",
+    "name": "Kampung Batu",
+    "lat": 3.204892,
+    "lng": 101.675584,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53600",
+    "name": "Setia Jaya",
+    "lat": 3.083373,
+    "lng": 101.61143,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53700",
+    "name": "Subang Jaya",
+    "lat": 3.084554,
+    "lng": 101.587373,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "400",
+    "name": "Bukit Tengah",
+    "lat": 5.3646,
+    "lng": 100.42173,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "600",
+    "name": "Bukit Mertajam",
+    "lat": 5.365998,
+    "lng": 100.447993,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "5700",
+    "name": "Padang Rengas",
+    "lat": 4.777932,
+    "lng": 100.857424,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "6300",
+    "name": "Kuala Kangsar",
+    "lat": 4.776524,
+    "lng": 100.932601,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "7300",
+    "name": "Sungai Siput",
+    "lat": 4.818757,
+    "lng": 101.071261,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "9000",
+    "name": "Ipoh",
+    "lat": 4.597526,
+    "lng": 101.07333,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "1700",
+    "name": "Nibong Tebal",
+    "lat": 5.16942,
+    "lng": 100.47965,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "1900",
+    "name": "Parit Buntar",
+    "lat": 5.130571,
+    "lng": 100.486575,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "2600",
+    "name": "Bagan Serai",
+    "lat": 5.028068,
+    "lng": 100.527197,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "1000",
+    "name": "Simpang Ampat",
+    "lat": 5.28599,
+    "lng": 100.48097,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "4500",
+    "name": "Kamunting",
+    "lat": 4.89589,
+    "lng": 100.7191,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "4700",
+    "name": "Taiping",
+    "lat": 4.852059,
+    "lng": 100.731489,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "43100",
+    "name": "Kobah",
+    "lat": 5.97233,
+    "lng": 100.44068,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "44000",
+    "name": "Alor Setar",
+    "lat": 6.113136,
+    "lng": 100.369291,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "45800",
+    "name": "Arau",
+    "lat": 6.431952,
+    "lng": 100.269002,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "46300",
+    "name": "Bukit Ketri",
+    "lat": 6.52375,
+    "lng": 100.25713,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "50000",
+    "name": "Sentul",
+    "lat": 3.183581,
+    "lng": 101.688802,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "37600",
+    "name": "Woodlands Ciq",
+    "lat": 1.443716,
+    "lng": 103.769551,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "40500",
+    "name": "Tasek Gelugor",
+    "lat": 5.482175,
+    "lng": 100.497955,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "41400",
+    "name": "Sungai Petani",
+    "lat": 5.642978,
+    "lng": 100.489755,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "37500",
+    "name": "Jb Sentral",
+    "lat": 1.463147,
+    "lng": 103.764445,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "42400",
+    "name": "Gurun",
+    "lat": 5.824291,
+    "lng": 100.477451,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "68700",
+    "name": "Jerantut",
+    "lat": 3.937265,
+    "lng": 102.357945,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "69600",
+    "name": "Mela",
+    "lat": 4.10555,
+    "lng": 102.3154,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "70200",
+    "name": "Krambit",
+    "lat": 4.117319,
+    "lng": 102.19952,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "63700",
+    "name": "Kemayan",
+    "lat": 3.135827,
+    "lng": 102.370571,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "64400",
+    "name": "Triang",
+    "lat": 3.246451,
+    "lng": 102.411322,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "71300",
+    "name": "Kuala Lipis",
+    "lat": 4.186634,
+    "lng": 102.053791,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "9700",
+    "name": "Batu Gajah",
+    "lat": 4.459894,
+    "lng": 101.0493,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "10200",
+    "name": "Kota Baharu",
+    "lat": 4.4026,
+    "lng": 101.07912,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "10900",
+    "name": "Kampar",
+    "lat": 4.302787,
+    "lng": 101.153512,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "12900",
+    "name": "Sungkai",
+    "lat": 4.006223,
+    "lng": 101.301512,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "14100",
+    "name": "Slim River",
+    "lat": 3.827134,
+    "lng": 101.402164,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "15200",
+    "name": "Tanjong Malim",
+    "lat": 3.685142,
+    "lng": 101.518165,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "17300",
+    "name": "Serendah",
+    "lat": 3.376172,
+    "lng": 101.614532,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "17800",
+    "name": "Rawang",
+    "lat": 3.318955,
+    "lng": 101.575012,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "11600",
+    "name": "Tapah Road",
+    "lat": 4.173861,
+    "lng": 101.189333,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "16100",
+    "name": "Kuala Kubu Bharu",
+    "lat": 3.553215,
+    "lng": 101.639591,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18500",
+    "name": "Sungai Buloh",
+    "lat": 3.206356,
+    "lng": 101.580128,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18600",
+    "name": "Kepong",
+    "lat": 3.202996,
+    "lng": 101.637381,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18700",
+    "name": "Segambut",
+    "lat": 3.186514,
+    "lng": 101.664032,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18800",
+    "name": "Putra",
+    "lat": 3.165399,
+    "lng": 101.691101,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18900",
+    "name": "Bank Negara",
+    "lat": 3.155105,
+    "lng": 101.693118,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19000",
+    "name": "Kuala Lumpur",
+    "lat": 3.139444,
+    "lng": 101.693333,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19100",
+    "name": "Kl Sentral",
+    "lat": 3.134167,
+    "lng": 101.686111,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19300",
+    "name": "Seputeh",
+    "lat": 3.113612,
+    "lng": 101.681474,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19400",
+    "name": "Salak Selatan",
+    "lat": 3.098413,
+    "lng": 101.705055,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19600",
+    "name": "Bdr Tasek Selatan",
+    "lat": 3.076229,
+    "lng": 101.711119,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19900",
+    "name": "Serdang",
+    "lat": 3.023404,
+    "lng": 101.716056,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "20400",
+    "name": "Kajang",
+    "lat": 2.983222,
+    "lng": 101.790669,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "20500",
+    "name": "Ukm",
+    "lat": 2.939775,
+    "lng": 101.787623,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "20900",
+    "name": "Bangi",
+    "lat": 2.904467,
+    "lng": 101.785943,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "21300",
+    "name": "Batang Benar",
+    "lat": 2.829904,
+    "lng": 101.826655,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18100",
+    "name": "Kuang",
+    "lat": 3.258267,
+    "lng": 101.554794,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "22400",
+    "name": "Tiroi",
+    "lat": 2.741459,
+    "lng": 101.871914,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "22700",
+    "name": "Seremban",
+    "lat": 2.719169,
+    "lng": 101.940792,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "23900",
+    "name": "Rembau",
+    "lat": 2.593055,
+    "lng": 102.094653,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "25100",
+    "name": "Pulau Sebang/Tampin",
+    "lat": 2.46396,
+    "lng": 102.226308,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "21500",
+    "name": "Nilai",
+    "lat": 2.802356,
+    "lng": 101.799303,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "22000",
+    "name": "Labu",
+    "lat": 2.754501,
+    "lng": 101.826656,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "26400",
+    "name": "Batang Melaka",
+    "lat": 2.473743,
+    "lng": 102.415698,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "27800",
+    "name": "Gemas",
+    "lat": 2.579606,
+    "lng": 102.611682,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "29100",
+    "name": "Segamat",
+    "lat": 2.507074,
+    "lng": 102.813959,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "30500",
+    "name": "Labis",
+    "lat": 2.383181,
+    "lng": 103.019587,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "31300",
+    "name": "Bekok",
+    "lat": 2.295713,
+    "lng": 103.129726,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "32100",
+    "name": "Paloh",
+    "lat": 2.186932,
+    "lng": 103.193987,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "33200",
+    "name": "Kluang",
+    "lat": 2.033666,
+    "lng": 103.31773,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "33600",
+    "name": "Mengkibol",
+    "lat": 1.975921,
+    "lng": 103.334342,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "34200",
+    "name": "Rengam",
+    "lat": 1.884852,
+    "lng": 103.403207,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "34800",
+    "name": "Layang Layang",
+    "lat": 1.813828,
+    "lng": 103.475791,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "36000",
+    "name": "Kulai",
+    "lat": 1.663129,
+    "lng": 103.600489,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "36900",
+    "name": "Kempas Baru",
+    "lat": 1.535744,
+    "lng": 103.721801,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "37100",
+    "name": "Pasir Gudang",
+    "lat": 1.444783,
+    "lng": 103.92152,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "76600",
+    "name": "Pan Malayan",
+    "lat": 4.91299,
+    "lng": 101.977,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "77000",
+    "name": "Kg. Sirian",
+    "lat": 5.02507,
+    "lng": 102.03904,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "72700",
+    "name": "Aur Gading",
+    "lat": 4.44072,
+    "lng": 101.95489,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "73100",
+    "name": "Chegar Perah",
+    "lat": 4.49059,
+    "lng": 101.94379,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "78400",
+    "name": "Sri Bintang",
+    "lat": 5.160115,
+    "lng": 102.08597,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53800",
+    "name": "Batu Tiga",
+    "lat": 3.076091,
+    "lng": 101.559811,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "54200",
+    "name": "Shah Alam",
+    "lat": 3.056388,
+    "lng": 101.525302,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "54400",
+    "name": "Padang Jawa",
+    "lat": 3.052532,
+    "lng": 101.492742,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "55100",
+    "name": "Jln Kastam",
+    "lat": 3.013128,
+    "lng": 101.402599,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "55200",
+    "name": "Pel Klang Sel",
+    "lat": 2.999323,
+    "lng": 101.39179,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53100",
+    "name": "Jalan Templer",
+    "lat": 3.084013,
+    "lng": 101.656402,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53400",
+    "name": "Kg Dato Harun",
+    "lat": 3.084828,
+    "lng": 101.632339,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "53500",
+    "name": "Seri Setia",
+    "lat": 3.083373,
+    "lng": 101.61143,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "54800",
+    "name": "Telok Pulai",
+    "lat": 3.04089,
+    "lng": 101.432153,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "54900",
+    "name": "Telok Gadong",
+    "lat": 3.033932,
+    "lng": 101.424947,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "55000",
+    "name": "Kg Raja Uda",
+    "lat": 3.020253,
+    "lng": 101.41023,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "85500",
+    "name": "Bunut Susu",
+    "lat": 6.09638,
+    "lng": 102.17623,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "91000",
+    "name": "Hat Yai",
+    "lat": 7.003957,
+    "lng": 100.467697,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "100",
+    "name": "Butterworth",
+    "lat": 5.393343,
+    "lng": 100.366201,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "16300",
+    "name": "Rasa",
+    "lat": 3.500586,
+    "lng": 101.634113,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "16500",
+    "name": "Batang Kali",
+    "lat": 3.46838,
+    "lng": 101.637759,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "19205",
+    "name": "Perhentian Midvalley",
+    "lat": 3.119211,
+    "lng": 101.678865,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "23100",
+    "name": "Sungai Gadut",
+    "lat": 2.660898,
+    "lng": 101.996158,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "45600",
+    "name": "Kodiang",
+    "lat": 6.37053,
+    "lng": 100.3023,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "44400",
+    "name": "Anak Bukit",
+    "lat": 6.183395,
+    "lng": 100.374874,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "78500",
+    "name": "Sri Mahligai",
+    "lat": 5.31332,
+    "lng": 101.77286,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "78700",
+    "name": "Sri Jaya",
+    "lat": 5.30785,
+    "lng": 102.00906,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "78900",
+    "name": "Kemubu",
+    "lat": 5.35271,
+    "lng": 102.31175,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "79300",
+    "name": "Dabong",
+    "lat": 5.377071,
+    "lng": 102.010175,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "79800",
+    "name": "Kuala Gris",
+    "lat": 5.49379,
+    "lng": 102.08047,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "80000",
+    "name": "Bukit Abu",
+    "lat": 5.37267,
+    "lng": 102.08513,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "77200",
+    "name": "Sungai Sirian",
+    "lat": 5.0337,
+    "lng": 102.04945,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "81700",
+    "name": "Pahi",
+    "lat": 5.54847,
+    "lng": 102.23977,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "61800",
+    "name": "Bahau",
+    "lat": 2.811299,
+    "lng": 102.403595,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "64900",
+    "name": "Mengkarak",
+    "lat": 3.33114,
+    "lng": 102.418784,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "66100",
+    "name": "Mentakab",
+    "lat": 3.483896,
+    "lng": 102.343041,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "67400",
+    "name": "Kuala Krau",
+    "lat": 3.710453,
+    "lng": 102.366258,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "18400",
+    "name": "Kepong Sentral",
+    "lat": 3.208653,
+    "lng": 101.62849,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "22900",
+    "name": "Senawang",
+    "lat": 2.690138,
+    "lng": 101.972336,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "71800",
+    "name": "Padang Tungku",
+    "lat": 4.23397,
+    "lng": 101.98883,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "72200",
+    "name": "Bukit Betong",
+    "lat": 4.39984,
+    "lng": 101.92368,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "72400",
+    "name": "Kg Berkam",
+    "lat": 4.20116,
+    "lng": 102.05187,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "67900",
+    "name": "Jenderak",
+    "lat": 3.807343,
+    "lng": 102.359165,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "73500",
+    "name": "Sungai Temau",
+    "lat": 4.49778,
+    "lng": 101.9474,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "74500",
+    "name": "Teluk Gunung",
+    "lat": 4.63526,
+    "lng": 101.99271,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "74800",
+    "name": "Merapoh",
+    "lat": 4.69314,
+    "lng": 102.00328,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "75000",
+    "name": "Mentara Baru",
+    "lat": 4.78934,
+    "lng": 102.01179,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "76000",
+    "name": "Gua Musang",
+    "lat": 4.878941,
+    "lng": 101.966634,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "82100",
+    "name": "Krai",
+    "lat": 5.529884,
+    "lng": 102.202808,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "77400",
+    "name": "Limau Kasturi",
+    "lat": 5.08019,
+    "lng": 102.06936,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "77800",
+    "name": "Bertam Baru",
+    "lat": 5.142897,
+    "lng": 102.045598,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "77900",
+    "name": "Bertam",
+    "lat": 5.148,
+    "lng": 102.05066,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "78100",
+    "name": "Jerek Baru",
+    "lat": 5.1739,
+    "lng": 102.00993,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "78300",
+    "name": "Sungai Tasin",
+    "lat": 5.19518,
+    "lng": 102.01353,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "84200",
+    "name": "Bukit Panau",
+    "lat": 5.89126,
+    "lng": 102.15727,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "84400",
+    "name": "Sungai Keladi",
+    "lat": 5.9052,
+    "lng": 102.15896,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "84600",
+    "name": "To Uban",
+    "lat": 5.98236,
+    "lng": 102.11687,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "84800",
+    "name": "Chicha Tinggi",
+    "lat": 6.0225,
+    "lng": 102.14004,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "85100",
+    "name": "Pasir Mas",
+    "lat": 6.042713,
+    "lng": 102.142574,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "80300",
+    "name": "Kg Baru Bukit Abu",
+    "lat": 5.32983,
+    "lng": 102.1214,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "80500",
+    "name": "Ulu Temiang",
+    "lat": 5.30765,
+    "lng": 102.15629,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "80700",
+    "name": "Sg Mengkuang Baru",
+    "lat": 5.38989,
+    "lng": 102.14639,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "81200",
+    "name": "Manek Urai",
+    "lat": 5.39103,
+    "lng": 102.23263,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "85700",
+    "name": "Wakaf Bharu",
+    "lat": 6.118313,
+    "lng": 102.200519,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "86000",
+    "name": "Kg Kok Pasir",
+    "lat": 6.16321,
+    "lng": 102.20769,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "86300",
+    "name": "Tumpat",
+    "lat": 6.19899,
+    "lng": 102.167621,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "82400",
+    "name": "Sungai Nal",
+    "lat": 5.58888,
+    "lng": 102.180094,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "83100",
+    "name": "Temangan",
+    "lat": 5.70241,
+    "lng": 102.15165,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "83700",
+    "name": "Tanah Merah",
+    "lat": 5.806077,
+    "lng": 102.146729,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "52700",
+    "name": "Abdullah Hukum",
+    "lat": 3.11869,
+    "lng": 101.67293,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "50300",
+    "name": "Batu Kentomenn",
+    "lat": 3.198485,
+    "lng": 101.681138,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  },
+  {
+    "code": "20402",
+    "name": "Kajang 2",
+    "lat": 2.96264,
+    "lng": 101.79207,
+    "category": "KTM",
+    "route_id": "",
+    "is_oku": true
+  }
+]

@@ -1,0 +1,4532 @@
+{
+  "b28f8a28-97b5-453b-9484-4e0288694add": [
+    {
+      "id": "a590306b-6b90-4090-8659-554f69ede54e",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.176982+00:00"
+    },
+    {
+      "id": "32667528-52c8-480b-b181-b27bc28afb18",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:50:57.195413+00:00"
+    },
+    {
+      "id": "6b5c6c9b-1763-4dd9-9fc9-ec040525d1f9",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:50:57.212253+00:00"
+    },
+    {
+      "id": "84ae04e0-9ca7-47f2-babf-9ff985e246f3",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:50:57.228493+00:00"
+    },
+    {
+      "id": "a7ed9ba8-a3cb-43b2-a82c-ff76a996467e",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.243593+00:00"
+    },
+    {
+      "id": "ba1a26a7-4131-45a9-83f2-44ea006493cd",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:50:57.260201+00:00"
+    },
+    {
+      "id": "63075b92-28f4-4e43-85cf-ebde60b98741",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:50:57.335311+00:00"
+    },
+    {
+      "id": "835658dd-44c9-4695-a64e-076f97f4403d",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.354418+00:00"
+    },
+    {
+      "id": "816de9c6-fbf3-4f84-9028-29a0e59ddd24",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:50:57.371884+00:00"
+    },
+    {
+      "id": "5fbe1bbd-abcd-456f-a750-d9f62f1c5842",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:50:57.389359+00:00"
+    },
+    {
+      "id": "1ee502ce-ad88-4b6d-b4b2-99c93c75c1d3",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.405387+00:00"
+    },
+    {
+      "id": "af279e42-d1ae-4bcd-99d8-70364b86b50c",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:50:57.418667+00:00"
+    },
+    {
+      "id": "c4e64164-bcfa-4542-816c-8111218e3cbc",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:50:57.434285+00:00"
+    },
+    {
+      "id": "d46518fb-beb4-4a87-bc49-df98f38b881f",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.452579+00:00"
+    },
+    {
+      "id": "3a1ccf1b-02d6-408d-b9b7-ce32f5b046df",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:50:57.468725+00:00"
+    },
+    {
+      "id": "ea56caa5-497c-4d03-a26c-d81c06657f0a",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.484810+00:00"
+    },
+    {
+      "id": "fecd8633-05e3-43ad-897b-cd4fe6972808",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:50:57.501419+00:00"
+    },
+    {
+      "id": "723b5658-eb4a-4ccd-ba6a-3c38db8d7449",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:50:57.519296+00:00"
+    },
+    {
+      "id": "b7c77e2b-596f-453e-9b87-5d9422d5990d",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:50:57.536976+00:00"
+    },
+    {
+      "id": "83cf2c35-7ecb-4966-876f-14798ce472fd",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:50:57.553560+00:00"
+    },
+    {
+      "id": "4765093e-6dc1-49c2-b630-56fb9d248fb2",
+      "run_id": "b28f8a28-97b5-453b-9484-4e0288694add",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:50:57.568184+00:00"
+    }
+  ],
+  "54a03a23-6a9d-48f1-ad92-7d6c88225f42": [
+    {
+      "id": "51ee9792-fa75-4fcb-85c5-860ff155524f",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:51:40.307427+00:00"
+    },
+    {
+      "id": "057620c5-c799-4e8c-965e-2569889dbc03",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:51:40.323915+00:00"
+    },
+    {
+      "id": "14fc4047-2163-48e5-8542-c03da7c7e264",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:51:40.339630+00:00"
+    },
+    {
+      "id": "06eb3ad2-c43e-4542-963b-a06d5acb98a0",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:51:40.355450+00:00"
+    },
+    {
+      "id": "1ca91838-008f-4551-9a83-49dca6ad752b",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:51:40.370988+00:00"
+    },
+    {
+      "id": "a44376a2-bbe2-43e2-81e0-c6abc4181620",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:51:40.399611+00:00"
+    },
+    {
+      "id": "b917e314-f392-4f35-a771-5f758ddcf2e2",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:51:40.414344+00:00"
+    },
+    {
+      "id": "6186921d-dd07-4070-af52-7c2ac107e3f4",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:51:40.428976+00:00"
+    },
+    {
+      "id": "186d15a5-76e7-473b-8840-a81f2507ec0a",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:51:40.442374+00:00"
+    },
+    {
+      "id": "95e865db-8ccb-4f57-b67d-592f20b317b4",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:51:40.456309+00:00"
+    },
+    {
+      "id": "aaa6218e-1821-46c8-be93-d3ee07dc0018",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:51:40.470712+00:00"
+    },
+    {
+      "id": "14f6805d-8c23-4c57-82fc-2f769b327e72",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:51:40.485180+00:00"
+    },
+    {
+      "id": "01a463aa-4d10-4ceb-89b9-79f875833928",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:51:40.500089+00:00"
+    },
+    {
+      "id": "11679c23-b090-495f-bf9d-1f41442d02bc",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:51:40.515415+00:00"
+    },
+    {
+      "id": "ff939022-9312-4c04-aa9b-c5237feb0cf2",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:51:40.530168+00:00"
+    },
+    {
+      "id": "4939acce-e357-48f4-b841-f9c587fc2a06",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:51:40.545337+00:00"
+    },
+    {
+      "id": "207119f4-727a-4ae1-a2f0-e9ac349ff2a4",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:51:40.559921+00:00"
+    },
+    {
+      "id": "c67a9849-96b2-4f77-8f69-02cc849521f8",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:51:40.579076+00:00"
+    },
+    {
+      "id": "07156102-e251-41e2-a472-1cd8180f97b2",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:51:40.595552+00:00"
+    },
+    {
+      "id": "357e33e6-4c8d-432f-b88d-1177fbe491ca",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:51:40.613025+00:00"
+    },
+    {
+      "id": "049987ce-2e06-4d0b-8f51-f8ca80529e35",
+      "run_id": "54a03a23-6a9d-48f1-ad92-7d6c88225f42",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:51:40.630254+00:00"
+    }
+  ],
+  "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7": [
+    {
+      "id": "9b0ba0a9-9d11-417d-9ec3-0e153184821d",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:11.079297+00:00"
+    },
+    {
+      "id": "48356372-da71-421c-a1c3-2ca4119b580d",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:11.098430+00:00"
+    },
+    {
+      "id": "a156c60f-5e91-4578-a72b-9dfe40067aff",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:11.117845+00:00"
+    },
+    {
+      "id": "01e340f2-21de-4a3b-9b01-9463f1b7688f",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:11.133916+00:00"
+    },
+    {
+      "id": "8f19a4f1-358c-498c-bffd-045fbc62dc4f",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:11.149108+00:00"
+    },
+    {
+      "id": "c176fe78-34eb-4d2c-aa65-77e0b3a8a9da",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:11.164219+00:00"
+    },
+    {
+      "id": "1afa6260-f680-43db-99cf-3d1d3fa59ab4",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:11.179945+00:00"
+    },
+    {
+      "id": "3676777d-349a-422f-b0c8-0cab4c997310",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:11.195713+00:00"
+    },
+    {
+      "id": "d75eb407-c92b-480b-ba62-28375526e818",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:11.211093+00:00"
+    },
+    {
+      "id": "1abcbb90-787f-479a-aa34-417fb94872f1",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:11.225726+00:00"
+    },
+    {
+      "id": "dfcab464-409d-47f4-842f-9723158d38ae",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:11.240353+00:00"
+    },
+    {
+      "id": "68699e74-dab1-4667-961a-425d93e51d49",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:11.255478+00:00"
+    },
+    {
+      "id": "b7da8565-eb74-4a11-9f53-73fa8fb5d292",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:11.270444+00:00"
+    },
+    {
+      "id": "c74171de-eee0-42de-a09b-69f096ad0682",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:11.283360+00:00"
+    },
+    {
+      "id": "9dc5f36f-a10a-44dc-a602-32878b81b3f6",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:11.297104+00:00"
+    },
+    {
+      "id": "d64d535e-146c-43eb-ba41-2f7901224e98",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:11.312290+00:00"
+    },
+    {
+      "id": "babe10f9-be81-4ac5-8ae4-eb75e42a30ea",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:11.327008+00:00"
+    },
+    {
+      "id": "47aea4f8-674d-4c94-a3d0-a2423f058c3c",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:11.341937+00:00"
+    },
+    {
+      "id": "b03303df-0591-4533-a1c5-bf4ff25897e3",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:11.356573+00:00"
+    },
+    {
+      "id": "0ec804aa-024b-422d-85ba-f544660291f4",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:11.371691+00:00"
+    },
+    {
+      "id": "cb9a4478-460d-481c-9677-2f56497f75e6",
+      "run_id": "20ac3b50-018d-4b7d-afc7-ae7d6e0db7b7",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:11.386092+00:00"
+    }
+  ],
+  "8f3e48e1-afa7-4178-99c0-9de5ac35dbce": [
+    {
+      "id": "d1de3792-5298-4a75-a837-05b77beee907",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:47.690795+00:00"
+    },
+    {
+      "id": "9683e976-b01d-4aac-8a7c-7fff1ad3b01e",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:47.709564+00:00"
+    },
+    {
+      "id": "d9267d6a-e8a5-4f63-a924-bde4748d144f",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:47.726381+00:00"
+    },
+    {
+      "id": "bc12abca-d3d9-40b8-870c-aba8dc1732bb",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:53:47.743106+00:00"
+    },
+    {
+      "id": "e0950f51-ba4e-41b3-be45-0aa24279c072",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:47.759415+00:00"
+    },
+    {
+      "id": "4da6b202-41fc-4479-a7ed-21dc242dc684",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:47.776128+00:00"
+    },
+    {
+      "id": "c23a2883-fa63-4dd2-bf8f-3f970792e5ba",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:47.792467+00:00"
+    },
+    {
+      "id": "0fd74bd5-e3c2-41e5-8ec9-e5e4a3f5e293",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:47.808763+00:00"
+    },
+    {
+      "id": "63d6e4bc-66cf-4d57-a1ee-e4f35f5f2947",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:53:47.824682+00:00"
+    },
+    {
+      "id": "d21cde7b-d3fb-44b8-829e-c722b049beb8",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:47.840645+00:00"
+    },
+    {
+      "id": "6dd25ac2-017b-49ec-adba-d027b59e8327",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:47.855730+00:00"
+    },
+    {
+      "id": "782369a7-f518-4dc8-8b24-d80500cb41a5",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:47.870947+00:00"
+    },
+    {
+      "id": "39a00295-dfc8-48b0-a953-dba4fd6163a3",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:53:47.885776+00:00"
+    },
+    {
+      "id": "e51cdb9e-76d8-4636-a8ce-3bf0a8f97526",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:47.901306+00:00"
+    },
+    {
+      "id": "89c357fa-15bf-430c-953a-0660104b1b58",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:47.916342+00:00"
+    },
+    {
+      "id": "bbc6ee2d-348c-4f18-9e5d-c5f7b82609c9",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:47.930504+00:00"
+    },
+    {
+      "id": "59137d6f-c3e8-45ab-83bc-d56e98778807",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:53:47.945991+00:00"
+    },
+    {
+      "id": "8f8f2985-3321-4152-8f64-d99af0c4304b",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:53:47.960267+00:00"
+    },
+    {
+      "id": "5aeb95e6-4d1f-4d8b-8829-6f42fab844ba",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:53:47.974919+00:00"
+    },
+    {
+      "id": "f76a417c-1150-40e7-9b75-fc839e734199",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:53:47.989019+00:00"
+    },
+    {
+      "id": "de1d7700-f814-4933-83c1-d93af0576f8c",
+      "run_id": "8f3e48e1-afa7-4178-99c0-9de5ac35dbce",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:53:48.003656+00:00"
+    }
+  ],
+  "0066d0b1-db9f-4738-be99-7559408fc264": [
+    {
+      "id": "fb5c342a-824c-4e72-872c-4a4a9f2a7934",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:54:01.671373+00:00"
+    },
+    {
+      "id": "696a92a9-90ae-4a99-82fb-51a5126bc9a8",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:54:01.689645+00:00"
+    },
+    {
+      "id": "186c7640-ac22-4ce1-8277-7c1697d2e75d",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:54:01.707134+00:00"
+    },
+    {
+      "id": "5b824d4b-6d2c-4f9d-afaf-cbb3f14e6afc",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:54:01.723506+00:00"
+    },
+    {
+      "id": "6f536eb7-b9dd-469c-ba5c-cbe719a1113c",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:54:01.740035+00:00"
+    },
+    {
+      "id": "7c00655f-791a-4f90-bc6c-1ecf644cfbb3",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:54:01.756289+00:00"
+    },
+    {
+      "id": "978bdbeb-dab9-4903-8bc7-dd19c2dba92a",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:54:01.773103+00:00"
+    },
+    {
+      "id": "c1bcda6e-0494-45d7-903f-b53642895bd9",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:54:01.789571+00:00"
+    },
+    {
+      "id": "548cc8e5-376d-42a4-a73f-0e36fe3d301a",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:54:01.806139+00:00"
+    },
+    {
+      "id": "ea89e837-d239-4108-b05d-02dd4ef574a3",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:54:01.822791+00:00"
+    },
+    {
+      "id": "b2f23f68-052c-45df-9062-b38f6c4f4287",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:54:01.839555+00:00"
+    },
+    {
+      "id": "c6142219-eae8-4d01-a0bc-a97f1f884ff9",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:54:01.856241+00:00"
+    },
+    {
+      "id": "076c8bd8-5539-42be-8af1-9b64ed063c23",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:54:01.872764+00:00"
+    },
+    {
+      "id": "391fe68a-29ac-47b0-99dd-259c477429d4",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:54:01.889687+00:00"
+    },
+    {
+      "id": "b864faf0-e1b0-4956-8462-c55d7a6c57ad",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:54:01.906370+00:00"
+    },
+    {
+      "id": "1abd352e-b424-4658-8e1a-2ae2f96057d5",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:54:01.923473+00:00"
+    },
+    {
+      "id": "36a3e2d9-1e25-4bdf-a5c6-d7b4790c49f7",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T22:54:01.940095+00:00"
+    },
+    {
+      "id": "d82a2ad6-ec56-41b1-b456-31e886b19ad7",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T22:54:01.956839+00:00"
+    },
+    {
+      "id": "786898d8-37ef-42a9-87a5-887710a7a32e",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T22:54:01.972712+00:00"
+    },
+    {
+      "id": "bc619564-be97-4482-8605-2269d889480d",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T22:54:01.990351+00:00"
+    },
+    {
+      "id": "0857d509-0e19-4c18-8b47-91aa9c32fdef",
+      "run_id": "0066d0b1-db9f-4738-be99-7559408fc264",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T22:54:02.006719+00:00"
+    }
+  ],
+  "d53cd4ea-23c7-4d7b-a061-5014c4e4e192": [
+    {
+      "id": "9e1dd6f3-5e15-4159-80c5-5f4fd31c406f",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:13:16.618544+00:00"
+    },
+    {
+      "id": "21392040-dc3f-43db-8e5a-03d42452d07a",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:13:16.639355+00:00"
+    },
+    {
+      "id": "1c143af1-e92c-4dce-94de-4967fdd28f2b",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:13:16.657037+00:00"
+    },
+    {
+      "id": "79cc9406-4dea-4402-9180-4dfff92314e9",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:13:16.674723+00:00"
+    },
+    {
+      "id": "6bfffd95-a451-4152-b5ce-b45cc0748f2e",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T23:13:16.691768+00:00"
+    },
+    {
+      "id": "f240dbe2-c8e2-4566-a35c-334418512e65",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:13:16.708544+00:00"
+    },
+    {
+      "id": "d9a2686e-eb86-45a3-95cf-004c6cb83c8e",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:13:16.724920+00:00"
+    },
+    {
+      "id": "44a48ec0-e2e2-4923-9ae9-fc823f4a0634",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:13:16.741287+00:00"
+    },
+    {
+      "id": "094a9b99-74ae-43e1-af19-ecab8a16ac9a",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:13:16.758425+00:00"
+    },
+    {
+      "id": "27bc75f3-d6ef-4141-baf1-6c5274471278",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:13:16.774946+00:00"
+    },
+    {
+      "id": "e50e748e-7012-4578-8271-33eb5bd7b5a7",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:13:16.791296+00:00"
+    },
+    {
+      "id": "88a697e8-07c8-479f-8335-5cb675163619",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:13:16.806841+00:00"
+    },
+    {
+      "id": "ead7bb70-40f7-4000-b472-564e0ba58479",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:13:16.823371+00:00"
+    },
+    {
+      "id": "0649627c-d705-4750-ae86-b199071a8ac8",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T23:13:16.840487+00:00"
+    },
+    {
+      "id": "00ca3ee8-5731-45fc-9ed6-5f424a1ac1e8",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:13:16.856495+00:00"
+    },
+    {
+      "id": "750494ab-50ac-426d-873e-486cb97d21a7",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:13:16.872742+00:00"
+    },
+    {
+      "id": "a8969bff-586e-4c45-8443-ca0ed8a88ee4",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:13:16.888788+00:00"
+    },
+    {
+      "id": "cf94062a-4d26-4fdc-b58e-33a2ecd12915",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:13:16.906756+00:00"
+    },
+    {
+      "id": "ad487d98-b250-4ed5-8726-32c2fde47e5c",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:13:16.922976+00:00"
+    },
+    {
+      "id": "8769c2f0-b89e-4491-9684-82c3810c655d",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:13:16.939138+00:00"
+    },
+    {
+      "id": "75949cf0-912e-4607-9bdf-534c468f3c28",
+      "run_id": "d53cd4ea-23c7-4d7b-a061-5014c4e4e192",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T23:13:16.956969+00:00"
+    }
+  ],
+  "92691300-a71f-4e79-8c47-ff8b0811c996": [
+    {
+      "id": "ecaa419d-0973-49f2-94d4-543851692c89",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:32:50.604621+00:00"
+    },
+    {
+      "id": "679b4c53-0433-4b25-a53c-af87dcc4af13",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:32:50.627675+00:00"
+    },
+    {
+      "id": "86d95175-3b64-4d39-8666-9a97129663ab",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:32:50.650198+00:00"
+    },
+    {
+      "id": "368fbd29-2880-4299-8b89-2de13c92bb78",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:32:50.673320+00:00"
+    },
+    {
+      "id": "0f8c7a78-ebac-4af2-95be-6689eac4f7d3",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T23:32:50.696800+00:00"
+    },
+    {
+      "id": "1d3d1f64-d0ed-4b4f-8c0a-7ea84f329cd9",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:32:50.719648+00:00"
+    },
+    {
+      "id": "9c40e7a1-5ce0-4e73-b3e5-ea5c48add345",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:32:50.742383+00:00"
+    },
+    {
+      "id": "fffd1a37-b8c1-4dc8-ab00-0bf7f32f0df3",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:32:50.764786+00:00"
+    },
+    {
+      "id": "ab806acf-fd5b-4b51-9897-b96a5aa8f597",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:32:50.787659+00:00"
+    },
+    {
+      "id": "dd8303c1-d2fc-439b-a78f-519f525b7c54",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:32:50.810270+00:00"
+    },
+    {
+      "id": "065a3b24-924c-4def-a5f2-fb195f6acb99",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:32:50.833360+00:00"
+    },
+    {
+      "id": "7e117c64-3435-4529-a430-e85ff607cad1",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:32:50.937182+00:00"
+    },
+    {
+      "id": "f9fac76b-319c-4df0-bab8-4c8d59b3ed51",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:32:50.965757+00:00"
+    },
+    {
+      "id": "149eb505-c94b-4426-af15-d917b0b1d627",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T23:32:50.991700+00:00"
+    },
+    {
+      "id": "c74027a3-c1ac-49ae-8c84-ef86250de918",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:32:51.017651+00:00"
+    },
+    {
+      "id": "8ff1ab53-6944-424a-bbe9-ddd32ccf8d01",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:32:51.043684+00:00"
+    },
+    {
+      "id": "c66acbb2-5f91-4eca-9425-2a57a50bd908",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-03T23:32:51.071214+00:00"
+    },
+    {
+      "id": "539dbb8c-f400-4d60-a163-ef9983c85bc6",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-03T23:32:51.095792+00:00"
+    },
+    {
+      "id": "e4c88198-7e47-4593-b4d2-801baf40b628",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-03T23:32:51.121725+00:00"
+    },
+    {
+      "id": "d1ce68db-efea-458a-9ef6-06c8441555e0",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-03T23:32:51.147330+00:00"
+    },
+    {
+      "id": "56cd644c-2734-4e03-9c00-a35fb3406da4",
+      "run_id": "92691300-a71f-4e79-8c47-ff8b0811c996",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-03T23:32:51.173106+00:00"
+    }
+  ],
+  "38576f0b-9fa5-4bd1-aeb6-ab8b899d3fb3": [
+    {
+      "id": "c8887bda-7b70-4de0-b22b-eb3748e3aab4",
+      "run_id": "38576f0b-9fa5-4bd1-aeb6-ab8b899d3fb3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:25:54.729587+00:00"
+    },
+    {
+      "id": "55c3338c-0004-4def-91c4-347d1a86afa6",
+      "run_id": "38576f0b-9fa5-4bd1-aeb6-ab8b899d3fb3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:26:15.789856+00:00"
+    }
+  ],
+  "a51e6761-d465-4217-a84d-d4c0eb17ba19": [
+    {
+      "id": "b69b5e17-b274-4c7d-82b9-48d675590d3a",
+      "run_id": "a51e6761-d465-4217-a84d-d4c0eb17ba19",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:27:58.578358+00:00"
+    }
+  ],
+  "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b": [
+    {
+      "id": "ad536be1-dfb2-45f6-b02b-00bacedd2169",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:32:40.142454+00:00"
+    },
+    {
+      "id": "e19d21c8-2843-4cd1-939e-b25594be1415",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:32:40.168368+00:00"
+    },
+    {
+      "id": "ccfcad4e-b0a2-4e1a-b6e2-089e2d655822",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:32:40.192337+00:00"
+    },
+    {
+      "id": "93ed72ee-8bf1-4d04-9b9e-5fec0a5046e0",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:32:40.217026+00:00"
+    },
+    {
+      "id": "181483fa-1965-47a7-8b1b-d7622842b64a",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T14:32:40.243094+00:00"
+    },
+    {
+      "id": "0a26eec5-78ff-412f-a571-1a7eb2f4aad6",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:32:40.268139+00:00"
+    },
+    {
+      "id": "39ebe7f2-070c-48ca-95a5-f898c353e981",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:32:40.292851+00:00"
+    },
+    {
+      "id": "495ceaf8-2270-492c-8f0c-e666e29d342e",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:32:40.317574+00:00"
+    },
+    {
+      "id": "8864138f-2c3c-45c4-8260-4e948baa16dc",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:32:40.341789+00:00"
+    },
+    {
+      "id": "11c02936-f1f0-41be-8598-8025d70b61a0",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:32:40.366573+00:00"
+    },
+    {
+      "id": "d04a0d7f-c630-46a2-8822-aabc5eae2463",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:32:40.392681+00:00"
+    },
+    {
+      "id": "b41656c9-88fc-47a4-b9fc-0ecbc1015903",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:32:40.484449+00:00"
+    },
+    {
+      "id": "45d06bcb-e3a4-43d4-8068-d4147e94cf1c",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:32:40.511741+00:00"
+    },
+    {
+      "id": "22253772-c843-4558-81b3-ac7a106faf16",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T14:32:40.536442+00:00"
+    },
+    {
+      "id": "7b1862e8-3664-4223-aab7-b62b36213fa5",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:32:40.562164+00:00"
+    },
+    {
+      "id": "fa405eaa-4a2d-4162-9882-d51ba45f4f8b",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:32:40.588336+00:00"
+    },
+    {
+      "id": "33b7741d-88cc-4330-98d0-e77fc4d9bb71",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:32:40.614257+00:00"
+    },
+    {
+      "id": "7c5bb392-7cb6-4da3-aeb1-a1530b86473c",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:32:40.639400+00:00"
+    },
+    {
+      "id": "858ed359-be8f-40c9-aa3e-a1079209ce16",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:32:40.663824+00:00"
+    },
+    {
+      "id": "68c4f49f-cb1e-4ef1-ad6f-0ea71825c17f",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:32:40.687779+00:00"
+    },
+    {
+      "id": "b478ed44-3097-42c8-a8c6-72ae31b1fb68",
+      "run_id": "e9b4690b-ca41-40c3-8c6d-f7017f4f5d3b",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T14:32:40.712027+00:00"
+    }
+  ],
+  "ee29bbcc-8b4b-4df5-a213-5bab8a8b3c79": [
+    {
+      "id": "0f605221-f212-4fbc-bb54-7a8ee1473750",
+      "run_id": "ee29bbcc-8b4b-4df5-a213-5bab8a8b3c79",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T14:32:59.083891+00:00"
+    }
+  ],
+  "cd756bd1-ad33-4592-9b00-f3927923e203": [
+    {
+      "id": "957810f6-fec7-4196-9eb6-af6ee1b6ade1",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:36:33.198089+00:00"
+    },
+    {
+      "id": "2e139ca6-eab5-47fe-beb6-454d8f39d1a3",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:36:33.220224+00:00"
+    },
+    {
+      "id": "68150c98-c00c-49ed-9c51-782fd76a10d6",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:36:33.241059+00:00"
+    },
+    {
+      "id": "9d6c1e7d-8d89-4655-bc14-5a4b517f2595",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:36:33.262830+00:00"
+    },
+    {
+      "id": "54515ffb-571d-4a2b-8610-cd628aba035f",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T14:36:33.283970+00:00"
+    },
+    {
+      "id": "4ae15e77-ca59-4303-b291-bd73a839bab3",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:36:33.304598+00:00"
+    },
+    {
+      "id": "7ddd5809-23ce-410c-8f39-a6b36fd2ba43",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:36:33.326058+00:00"
+    },
+    {
+      "id": "a813362e-6778-4786-9067-60da2e5d5099",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:36:33.346435+00:00"
+    },
+    {
+      "id": "1fda1b71-eaba-497c-875f-0ae328f1dbcd",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:36:33.367327+00:00"
+    },
+    {
+      "id": "01ed6530-8ab1-4a92-a8c5-625795a7b5ea",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:36:33.387548+00:00"
+    },
+    {
+      "id": "f5073b51-2488-4dbf-b891-2482833b3d71",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:36:33.409399+00:00"
+    },
+    {
+      "id": "46968879-b431-4cf1-af7c-a9e80c68b42f",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:36:33.489274+00:00"
+    },
+    {
+      "id": "b2f73683-d703-46c9-9a2b-2cf50b0da331",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:36:33.514268+00:00"
+    },
+    {
+      "id": "3ff24304-313b-4024-a0fe-ab4609523410",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T14:36:33.537752+00:00"
+    },
+    {
+      "id": "11359245-9f8e-45af-8405-45211a52031b",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:36:33.560447+00:00"
+    },
+    {
+      "id": "ac77914c-49dd-4dae-b093-5d025c5491a5",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:36:33.581323+00:00"
+    },
+    {
+      "id": "a743c068-105b-454a-95c9-8ad56cca0323",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T14:36:33.603671+00:00"
+    },
+    {
+      "id": "2033be06-0eaa-485a-87e8-68805d361023",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:36:33.626376+00:00"
+    },
+    {
+      "id": "6571dea4-6ab8-42ce-b0d5-22dd9684d1c2",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T14:36:33.647183+00:00"
+    },
+    {
+      "id": "595a655e-d547-48f4-8b64-ed8cc76a7a51",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T14:36:33.669149+00:00"
+    },
+    {
+      "id": "3b1f0b90-2c70-419e-b37a-e34679d5d554",
+      "run_id": "cd756bd1-ad33-4592-9b00-f3927923e203",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T14:36:33.690430+00:00"
+    }
+  ],
+  "b617b20c-2244-44eb-8e70-65a611f46cc0": [
+    {
+      "id": "a5905800-cc26-4680-b086-20750e32e69b",
+      "run_id": "b617b20c-2244-44eb-8e70-65a611f46cc0",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T14:36:34.941525+00:00"
+    }
+  ],
+  "aaaaaaaa-aaaa-4aaa-8aaa-111111111111": [
+    {
+      "id": "46b1c2f1-3b40-4f38-854e-1ce1672f46e0",
+      "run_id": "aaaaaaaa-aaaa-4aaa-8aaa-111111111111",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T14:37:36.551058+00:00"
+    }
+  ],
+  "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f": [
+    {
+      "id": "487659e1-2ba1-46af-9f31-ff0a5eff33c3",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:31:36.800534+00:00"
+    },
+    {
+      "id": "7971bbaa-7122-4cb8-a198-f1959c4ee4cf",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:31:36.820450+00:00"
+    },
+    {
+      "id": "98acf3d2-4729-44a5-89eb-10a3232f12fc",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:31:36.839770+00:00"
+    },
+    {
+      "id": "c8d6a5e0-6eb7-426d-98ea-99ebf41f942c",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:31:36.860480+00:00"
+    },
+    {
+      "id": "13aa9b11-fee4-481a-9c45-06189b2c8af0",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:31:36.879851+00:00"
+    },
+    {
+      "id": "631b61d3-671c-46bd-b089-129dae2c1ba9",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:31:36.900473+00:00"
+    },
+    {
+      "id": "43a1dcb0-643f-455d-8e90-b6cf4afef2c2",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:31:36.920344+00:00"
+    },
+    {
+      "id": "a51ae91d-4494-43a1-a427-004d66aae449",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:31:36.940721+00:00"
+    },
+    {
+      "id": "ff8144e8-1a6a-49eb-bf62-409dac7917ad",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:31:36.974679+00:00"
+    },
+    {
+      "id": "5f7308ba-f60d-4c52-856a-7d8f3dc31013",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:31:36.995306+00:00"
+    },
+    {
+      "id": "71b6080a-81d0-47f6-8fbb-11084b4d3e64",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:31:37.066369+00:00"
+    },
+    {
+      "id": "a8b5fdc4-5fff-4e31-9bf7-a66a0f432ddb",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:31:37.085961+00:00"
+    },
+    {
+      "id": "679865e1-b002-47a2-94a8-a27d0ab6a37b",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:31:37.106835+00:00"
+    },
+    {
+      "id": "f9414e6e-e7b1-4092-a468-fdb127502eec",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:31:37.127734+00:00"
+    },
+    {
+      "id": "32f1bce5-1c42-4ec5-a4b9-d469c0e31304",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:31:37.148443+00:00"
+    },
+    {
+      "id": "6d3d6620-5d8f-4fbc-8989-326a5ad231b8",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:31:37.169216+00:00"
+    },
+    {
+      "id": "61c90ecf-1281-4f62-90c0-2aa179d8495a",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:31:37.190241+00:00"
+    },
+    {
+      "id": "a2ee300a-f4c3-4bf2-b0fd-bea0b9138a06",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:31:37.212630+00:00"
+    },
+    {
+      "id": "2e5a9b0f-e4a0-43df-b98b-016a62e73e34",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:31:37.234376+00:00"
+    },
+    {
+      "id": "b55f3879-785b-4ca6-98e6-ee17e77c3836",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:31:37.254627+00:00"
+    },
+    {
+      "id": "211fca37-0e7b-4090-a1f7-8b36ebad56d8",
+      "run_id": "4abacb9b-4bee-4acb-9b9c-d0f9b4f0995f",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:31:37.276768+00:00"
+    }
+  ],
+  "66d0fbd0-0519-451e-bc31-144f38bb1e50": [
+    {
+      "id": "020249f9-74fa-4b68-9f8e-6cabc67c3ba0",
+      "run_id": "66d0fbd0-0519-451e-bc31-144f38bb1e50",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T17:31:38.748790+00:00"
+    }
+  ],
+  "cd60d648-92c2-4c24-85ec-5fecd047b207": [
+    {
+      "id": "ff4b0de3-d47d-4255-b7ab-5614d5124355",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:34:17.896241+00:00"
+    },
+    {
+      "id": "f2ebdc47-63e8-4ab2-a1d6-cb325a44dd59",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:34:17.919504+00:00"
+    },
+    {
+      "id": "e43a9abd-cafb-4a0b-b932-e37251b03a0d",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:34:17.942050+00:00"
+    },
+    {
+      "id": "97dff273-1bc3-45b5-9aa8-09983fecfdac",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:34:17.966214+00:00"
+    },
+    {
+      "id": "6eb4d503-3e14-46d2-bc1d-d2f702dca445",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:34:18.049858+00:00"
+    },
+    {
+      "id": "7d31d2f2-bb5b-4574-86d3-4d2b028e9164",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:34:18.072755+00:00"
+    },
+    {
+      "id": "2c45ac10-7a50-4ca0-b829-c93e58522d9a",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:34:18.094999+00:00"
+    },
+    {
+      "id": "212d1751-7cb2-4ee6-92b3-62b717ef8701",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:34:18.117424+00:00"
+    },
+    {
+      "id": "7fb051b7-9069-4c0f-8195-b269f5c5fbe5",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:34:18.140824+00:00"
+    },
+    {
+      "id": "5459e658-df7e-443d-b6c0-f959b538f78c",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:34:18.162806+00:00"
+    },
+    {
+      "id": "65e0e340-5634-446c-a890-5d036def1941",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:34:18.185308+00:00"
+    },
+    {
+      "id": "d9531ef6-522d-410d-b363-93606d898510",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:34:18.208631+00:00"
+    },
+    {
+      "id": "088aca15-4215-4742-b642-fc804fa2b554",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:34:18.231453+00:00"
+    },
+    {
+      "id": "ccb31fd4-2f03-4698-a678-6e15c3112764",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:34:18.253754+00:00"
+    },
+    {
+      "id": "c7825d89-1a7b-47a6-bc14-e22c77ee5f06",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:34:18.277019+00:00"
+    },
+    {
+      "id": "a6f1e119-0563-452f-bac2-8566a0c8948d",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:34:18.301455+00:00"
+    },
+    {
+      "id": "47944a06-4dc4-436d-a285-4fc729dff104",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:34:18.325696+00:00"
+    },
+    {
+      "id": "abd67837-1d0e-4f3e-8c37-df2f8ea284b5",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:34:18.350787+00:00"
+    },
+    {
+      "id": "dd29d33e-f55a-4068-8fd9-98a14b4fcfaa",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:34:18.376327+00:00"
+    },
+    {
+      "id": "df89c76a-961a-450d-8f0a-4ce8a5c7e5c9",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:34:18.401840+00:00"
+    },
+    {
+      "id": "c65a2d1b-873c-487b-be8f-7da538228dbb",
+      "run_id": "cd60d648-92c2-4c24-85ec-5fecd047b207",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:34:18.426797+00:00"
+    }
+  ],
+  "c3ef5604-7892-45b8-9d82-228cc6c6dae1": [
+    {
+      "id": "88c8bcb0-e32c-442d-af12-69721ed5ccc9",
+      "run_id": "c3ef5604-7892-45b8-9d82-228cc6c6dae1",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T17:34:20.353203+00:00"
+    }
+  ],
+  "55338e7c-f45b-493d-baa2-a5c788888d7c": [
+    {
+      "id": "5cb3ba91-a579-4a13-b30d-134c9677bb10",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:53:39.947501+00:00"
+    },
+    {
+      "id": "915a9bbf-77f9-4d1a-a53d-3c812205ea05",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:53:39.968458+00:00"
+    },
+    {
+      "id": "d22a19e7-9450-497d-8a70-972ae69f2eba",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:53:39.989971+00:00"
+    },
+    {
+      "id": "b37b5c90-314e-422f-8521-e06255ba0534",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:53:40.011813+00:00"
+    },
+    {
+      "id": "ec115282-fdcb-43bf-9826-d246c7369d19",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:53:40.033391+00:00"
+    },
+    {
+      "id": "8db3d295-da09-4a01-828e-4a90db24a590",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:53:40.054609+00:00"
+    },
+    {
+      "id": "9ef4e4c3-486b-458b-aa91-5f2aff2c90a9",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:53:40.076934+00:00"
+    },
+    {
+      "id": "e5b0be3c-bebe-454b-b6ff-6a7c6e3dc2eb",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:53:40.149666+00:00"
+    },
+    {
+      "id": "bec56899-ab71-4ea2-97bf-710983660ddc",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:53:40.171322+00:00"
+    },
+    {
+      "id": "0c455462-4212-4148-8e53-36a31cd68a7c",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:53:40.193862+00:00"
+    },
+    {
+      "id": "d236a447-6996-43e1-865d-0314b2c69d51",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:53:40.216293+00:00"
+    },
+    {
+      "id": "693d1b8a-3922-41ce-bbd6-e6cae339d31e",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:53:40.239110+00:00"
+    },
+    {
+      "id": "b50b857e-824b-456e-bc4b-e541eacfe50d",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:53:40.263257+00:00"
+    },
+    {
+      "id": "084de1f8-5805-4593-b58c-1406b79393ef",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:53:40.286484+00:00"
+    },
+    {
+      "id": "afe7a7aa-fc72-49ce-89e9-974f9cd7c8d1",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:53:40.309702+00:00"
+    },
+    {
+      "id": "954943cb-5709-404f-b602-1e717bf31fa1",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:53:40.331936+00:00"
+    },
+    {
+      "id": "8fa247f4-2b3e-4a1b-a48a-9b7ca330620a",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T17:53:40.353456+00:00"
+    },
+    {
+      "id": "72a6e8d0-68ce-4f17-bd94-80ceb89489cd",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T17:53:40.375112+00:00"
+    },
+    {
+      "id": "cd306860-fd3d-44d7-ae8c-eee2703ef2d3",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T17:53:40.396591+00:00"
+    },
+    {
+      "id": "06a80089-2a32-4c12-aabe-6acabbccaf0c",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T17:53:40.418142+00:00"
+    },
+    {
+      "id": "06f9b8fe-7502-42a9-b42c-70be463627dc",
+      "run_id": "55338e7c-f45b-493d-baa2-a5c788888d7c",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T17:53:40.439087+00:00"
+    }
+  ],
+  "ccd164c4-0c2e-4844-8e17-0fbfeef51268": [
+    {
+      "id": "10ac7b4e-05e1-4973-a364-52606e914e78",
+      "run_id": "ccd164c4-0c2e-4844-8e17-0fbfeef51268",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T17:53:41.571455+00:00"
+    }
+  ],
+  "e7cb6164-6d8b-469d-943d-893127653a8a": [
+    {
+      "id": "04780724-bec3-4508-b7d5-c7f8d51069f4",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:03:01.264442+00:00"
+    },
+    {
+      "id": "a0354eba-625a-47ec-a17f-2d18922a7afe",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:03:01.286848+00:00"
+    },
+    {
+      "id": "a911a38c-65ff-4beb-b9a2-01a1ab2dfc85",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:03:01.308437+00:00"
+    },
+    {
+      "id": "8efdb481-1251-480b-b6f9-6a460c907260",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:03:01.330300+00:00"
+    },
+    {
+      "id": "9fd2a12e-6ba4-4f7c-8ea1-f17fbebf5c3f",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T18:03:01.351848+00:00"
+    },
+    {
+      "id": "21353c96-4f02-4454-a4a7-b6ebde01f46a",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:03:01.373508+00:00"
+    },
+    {
+      "id": "9f034ac1-9a50-4fea-9b5b-cd1e21a21b96",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:03:01.453706+00:00"
+    },
+    {
+      "id": "6437c102-4a74-461f-a89e-96c0b1a7caf2",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:03:01.476587+00:00"
+    },
+    {
+      "id": "38ab91ff-0dd9-4d4c-8d75-854b89a930db",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:03:01.498616+00:00"
+    },
+    {
+      "id": "0cbc732b-5b6b-4437-bf45-0c263fe5b4cb",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:03:01.520611+00:00"
+    },
+    {
+      "id": "586c80a8-f947-4cbe-9aa9-e533a3ec5a4d",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:03:01.544404+00:00"
+    },
+    {
+      "id": "45d98ab5-fec4-4aa7-8857-5a0422e86a74",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:03:01.567636+00:00"
+    },
+    {
+      "id": "99982827-f7d1-4874-bbcf-febc6a925e00",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:03:01.591324+00:00"
+    },
+    {
+      "id": "e24f715a-94f2-4e7b-8531-a486fbf87dcb",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T18:03:01.613381+00:00"
+    },
+    {
+      "id": "f5649e42-1211-498a-af68-36e468dbecea",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:03:01.637406+00:00"
+    },
+    {
+      "id": "67253835-498d-483c-8386-29193de6d966",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:03:01.660740+00:00"
+    },
+    {
+      "id": "9bed1aac-1d33-4ec9-b9eb-184ba1cb2e7a",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:03:01.687947+00:00"
+    },
+    {
+      "id": "167ebe7c-b153-472e-beeb-7bdc717d2e8f",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:03:01.712833+00:00"
+    },
+    {
+      "id": "fa7b371f-0648-4f3c-85d8-2fdd9fcbcd72",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:03:01.737837+00:00"
+    },
+    {
+      "id": "8d09803b-e825-4a6a-8c4c-12811c5fe43b",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:03:01.762129+00:00"
+    },
+    {
+      "id": "fac5413f-616d-4380-9811-7b9b3dc339af",
+      "run_id": "e7cb6164-6d8b-469d-943d-893127653a8a",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T18:03:01.785820+00:00"
+    }
+  ],
+  "72591b48-a4d4-4547-868e-0e401005a03e": [
+    {
+      "id": "e003456e-2916-4442-b4ea-5cfd456fad17",
+      "run_id": "72591b48-a4d4-4547-868e-0e401005a03e",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_OUTER",
+      "created_at": "2026-12-04T18:03:02.975077+00:00"
+    }
+  ],
+  "d818cffa-dec9-4245-901e-6e24bbcd8ab8": [
+    {
+      "id": "95f66b24-400f-4b98-b348-35efc0c80286",
+      "run_id": "d818cffa-dec9-4245-901e-6e24bbcd8ab8",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_OUTER",
+      "created_at": "2026-12-04T18:32:51.526492+00:00"
+    }
+  ],
+  "4c05bf24-0427-4a20-a31f-ccaa4ef3488b": [
+    {
+      "id": "7f501c7d-13d9-4f4b-8b8c-be3c305df9c6",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:33:26.016495+00:00"
+    },
+    {
+      "id": "9940bfb9-c650-4783-84ce-353ffef9182f",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:33:26.047488+00:00"
+    },
+    {
+      "id": "fe22c79f-1b45-4270-81bd-e517a06595de",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:33:26.077742+00:00"
+    },
+    {
+      "id": "802d621a-52f9-4867-ab01-67e37436bcd4",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:33:26.105337+00:00"
+    },
+    {
+      "id": "0f63f8b0-2a22-4a11-be88-6588ececfd96",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T18:33:26.131638+00:00"
+    },
+    {
+      "id": "2912367e-7c54-42be-a3cd-8cf47e3e9cdf",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:33:26.226835+00:00"
+    },
+    {
+      "id": "942ff763-2721-41fe-a0e8-cda192a6e5d5",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:33:26.263661+00:00"
+    },
+    {
+      "id": "89cb4e3d-3387-451a-9960-a2eaa676f375",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:33:26.291143+00:00"
+    },
+    {
+      "id": "676e7ac7-e3ec-4c70-9ac0-fc8a94082046",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:33:26.318027+00:00"
+    },
+    {
+      "id": "c922fd8f-e9c1-4443-aa78-132da8a46519",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:33:26.342065+00:00"
+    },
+    {
+      "id": "be1dfa46-2b61-4db9-8495-177a35258f9d",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:33:26.365980+00:00"
+    },
+    {
+      "id": "5accca99-1498-4677-bdcc-d5aea39681c7",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:33:26.392083+00:00"
+    },
+    {
+      "id": "269f1b47-a311-4852-a1b0-9a0d5b3b392a",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:33:26.415148+00:00"
+    },
+    {
+      "id": "53669f24-e07b-4499-abcb-6d154c182bb8",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T18:33:26.438232+00:00"
+    },
+    {
+      "id": "57cec663-5702-4cfe-b6f7-560a80d15213",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:33:26.462774+00:00"
+    },
+    {
+      "id": "f9e5dfb4-3aa0-40c1-af4b-11dae2dc898b",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:33:26.487209+00:00"
+    },
+    {
+      "id": "1b3f1e00-9bf3-40d5-a9fa-403267f0bb1b",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T18:33:26.512575+00:00"
+    },
+    {
+      "id": "823c561c-07f0-465e-b6fb-99dd3a72d1d2",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T18:33:26.538805+00:00"
+    },
+    {
+      "id": "69a1e3ed-4c3d-4886-8e1d-903f0c87664d",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T18:33:26.565400+00:00"
+    },
+    {
+      "id": "d1b03aff-4971-4537-8927-0dccebb1ecd4",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T18:33:26.597390+00:00"
+    },
+    {
+      "id": "1ff5bc2e-41da-4b12-a325-f75816bd114f",
+      "run_id": "4c05bf24-0427-4a20-a31f-ccaa4ef3488b",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T18:33:26.625155+00:00"
+    }
+  ],
+  "69d87ff4-815b-4945-83e7-f33cd2b3b1ac": [
+    {
+      "id": "b56b9775-8815-46de-8d3b-7829ccada3d2",
+      "run_id": "69d87ff4-815b-4945-83e7-f33cd2b3b1ac",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_OUTER",
+      "created_at": "2026-12-04T18:33:27.802122+00:00"
+    }
+  ],
+  "617eea03-7bf6-439c-b5f8-c7a8797d8b5a": [
+    {
+      "id": "5bcb5444-7950-4de2-a3c3-56523050bb5a",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:30:56.438820+00:00"
+    },
+    {
+      "id": "0c48c65f-419d-4bc1-ad25-c60dc682e826",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:30:56.476777+00:00"
+    },
+    {
+      "id": "ded4d73b-655f-444f-9ec2-da40210eb365",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:30:56.501386+00:00"
+    },
+    {
+      "id": "c9cda2e9-ba83-4566-baa8-2d7964be5e62",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:30:56.524232+00:00"
+    },
+    {
+      "id": "608c0ef4-a7d8-4318-8692-7ffc2d29b719",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:30:56.546574+00:00"
+    },
+    {
+      "id": "54f8b3da-9de2-41ce-8483-fd223dbc5c60",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:30:56.642515+00:00"
+    },
+    {
+      "id": "5eac72cd-d455-4919-a8e4-2f5c933b240d",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:30:56.674044+00:00"
+    },
+    {
+      "id": "1f02a296-4062-4450-b397-9c1cc156c483",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:30:56.713539+00:00"
+    },
+    {
+      "id": "3d92f7ab-1d7b-46ed-993a-50664b5d9ff3",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:30:56.741124+00:00"
+    },
+    {
+      "id": "2370048d-f579-44cd-9521-6d9ce819d2d9",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:30:56.767127+00:00"
+    },
+    {
+      "id": "87e19489-37f8-44d5-b3f5-ed98586caa0d",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:30:56.796949+00:00"
+    },
+    {
+      "id": "a768a13b-40fd-4c6d-ace5-4389f3e199f8",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:30:56.825847+00:00"
+    },
+    {
+      "id": "8baa94db-0f38-4224-9cf9-6ee2d05baf7f",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:30:56.853763+00:00"
+    },
+    {
+      "id": "3762c644-7bdd-4abc-8a6d-36f0b4a91c67",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:30:56.881419+00:00"
+    },
+    {
+      "id": "be7de78e-0ff2-4634-b173-46f0325417be",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:30:56.907513+00:00"
+    },
+    {
+      "id": "89b62cc7-8c8b-495a-9319-d4c092d8ab4f",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:30:56.933053+00:00"
+    },
+    {
+      "id": "01d53761-8e40-4f35-81f1-7d03550ace63",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:30:56.959076+00:00"
+    },
+    {
+      "id": "d2e219c7-3bf9-47a9-827f-3cecd884f8ec",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:30:56.985472+00:00"
+    },
+    {
+      "id": "5b47d1fc-4e46-4661-ac9f-152765d07294",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:30:57.012140+00:00"
+    },
+    {
+      "id": "a438ff88-440c-4d2e-a1a4-8fff59251e5e",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:30:57.037997+00:00"
+    },
+    {
+      "id": "5eb59475-d960-4132-a796-fdfc729124fd",
+      "run_id": "617eea03-7bf6-439c-b5f8-c7a8797d8b5a",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:30:57.064495+00:00"
+    }
+  ],
+  "b620a8f3-030c-4f1d-b36c-c5483a4cc435": [
+    {
+      "id": "fc60ed93-fbaa-4a10-8a44-db2bcf2672db",
+      "run_id": "b620a8f3-030c-4f1d-b36c-c5483a4cc435",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T19:31:21.551115+00:00"
+    }
+  ],
+  "f6191ef2-4b82-457d-8045-bf9e1778c8c5": [
+    {
+      "id": "b84e1f2c-724e-418e-a39c-32ef78b1aa63",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:33:52.862750+00:00"
+    },
+    {
+      "id": "a0d204d4-25ff-46d8-9c79-2300011c2798",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:33:52.953208+00:00"
+    },
+    {
+      "id": "26ad7498-b0bf-423a-be56-e5897c7c97b8",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:33:52.990636+00:00"
+    },
+    {
+      "id": "039c1ad2-2269-43a9-b004-a11ad30804e0",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:33:53.019541+00:00"
+    },
+    {
+      "id": "1928ff4d-6e62-423e-8995-e531df7326c8",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:33:53.044669+00:00"
+    },
+    {
+      "id": "25b79987-f935-4a32-a27b-363ff6cdd95b",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:33:53.069937+00:00"
+    },
+    {
+      "id": "f88cca0f-4cb4-498e-9433-3bccc3106cea",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:33:53.095212+00:00"
+    },
+    {
+      "id": "0261c1e6-a99d-4d4a-b2f1-485392dc2aa3",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:33:53.120386+00:00"
+    },
+    {
+      "id": "5b4fc89a-275f-4505-a4d3-6da43fd87801",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:33:53.145739+00:00"
+    },
+    {
+      "id": "ab24e1cc-14c4-417f-8cfe-177ab90e8112",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:33:53.169626+00:00"
+    },
+    {
+      "id": "a0dc35e3-8a96-493d-bd7a-1a141dcc9ec0",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:33:53.193270+00:00"
+    },
+    {
+      "id": "4808d307-f83c-49dd-803e-729ecbdf04c9",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:33:53.217371+00:00"
+    },
+    {
+      "id": "49d5edf1-ba04-4ac2-8624-95df8e4ae163",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:33:53.243528+00:00"
+    },
+    {
+      "id": "717962a6-1bd3-4d70-b879-8368119e5165",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:33:53.269786+00:00"
+    },
+    {
+      "id": "0acdba3c-0ce2-4bcc-8f1a-a13a5b1b2ee2",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:33:53.294909+00:00"
+    },
+    {
+      "id": "d7dc062c-e1ea-40b8-9f86-f98db4f9219a",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:33:53.318471+00:00"
+    },
+    {
+      "id": "491f4fa8-664a-4c71-9687-96eb264f01e2",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:33:53.342859+00:00"
+    },
+    {
+      "id": "74125642-8ced-49a5-8220-bdf453a6e661",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:33:53.366818+00:00"
+    },
+    {
+      "id": "b7ab8903-319c-4753-a4c7-7f143b32f836",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:33:53.390626+00:00"
+    },
+    {
+      "id": "ccb7fa8a-6ed9-4ba8-9329-3d63058d524d",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:33:53.416218+00:00"
+    },
+    {
+      "id": "411292e1-f527-41ad-8736-4dd47c76ba64",
+      "run_id": "f6191ef2-4b82-457d-8045-bf9e1778c8c5",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:33:53.439123+00:00"
+    }
+  ],
+  "a245a70f-8a75-44e8-b5aa-dacc914135dc": [
+    {
+      "id": "af804874-da4d-471b-badd-095ef5bada82",
+      "run_id": "a245a70f-8a75-44e8-b5aa-dacc914135dc",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T19:34:00.544120+00:00"
+    }
+  ],
+  "006f215b-68c4-4cf8-a4c9-75c2493b5f7b": [
+    {
+      "id": "13666829-8f3f-4a25-86d6-bf2d0a242629",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:51:47.279168+00:00"
+    },
+    {
+      "id": "16899a44-46c4-42a8-8322-cbf9073cef6f",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:51:47.318401+00:00"
+    },
+    {
+      "id": "9a433532-5a5c-411f-834a-469b5e387c20",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:51:47.352214+00:00"
+    },
+    {
+      "id": "23b3e6de-375d-4b3b-b24a-c41d17fc8271",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:51:47.380558+00:00"
+    },
+    {
+      "id": "3aff0b5b-77d3-4589-aef5-12f2b3363d1d",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:51:47.409702+00:00"
+    },
+    {
+      "id": "dfa27c6f-ea9f-42f0-b895-20ecbdfafa44",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:51:47.519221+00:00"
+    },
+    {
+      "id": "45a2aca8-013a-4647-b3bb-9ba4dde1ecf9",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:51:47.560967+00:00"
+    },
+    {
+      "id": "5e38b112-d670-4bf7-a1c9-880640fe8907",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:51:47.589793+00:00"
+    },
+    {
+      "id": "32e46e2c-c49a-4f97-88e6-6d5d43aee5d0",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:51:47.615941+00:00"
+    },
+    {
+      "id": "f7348f08-ccf5-4968-99d5-aa215a8ea447",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:51:47.639786+00:00"
+    },
+    {
+      "id": "e334a893-75b8-4959-880a-c2da0dab9f73",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:51:47.662014+00:00"
+    },
+    {
+      "id": "cba2a3ba-465b-4e2a-b455-1ad3bf274647",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:51:47.685984+00:00"
+    },
+    {
+      "id": "cef56048-04a1-40df-a6af-4fe2b9675e47",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:51:47.708548+00:00"
+    },
+    {
+      "id": "41dac82a-1b21-4a36-9164-90af575482e4",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:51:47.731138+00:00"
+    },
+    {
+      "id": "627d8ec1-8631-42f0-a772-0fc11e850726",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:51:47.753535+00:00"
+    },
+    {
+      "id": "3d64adff-9003-4495-84e6-656b07e01af9",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:51:47.775701+00:00"
+    },
+    {
+      "id": "68438f31-4c1c-4a45-b15b-580670ab60f9",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T19:51:47.798418+00:00"
+    },
+    {
+      "id": "ae4bf909-d1cc-4c34-90f6-3d88eeb1a300",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T19:51:47.822068+00:00"
+    },
+    {
+      "id": "e5ea03e9-3d30-43bb-8173-a0cb89c68e7b",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T19:51:47.844750+00:00"
+    },
+    {
+      "id": "58be7fc6-8744-423a-bd4f-04ba4b0fcc6e",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T19:51:47.868153+00:00"
+    },
+    {
+      "id": "bda84537-7159-4973-b856-3658514441e3",
+      "run_id": "006f215b-68c4-4cf8-a4c9-75c2493b5f7b",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T19:51:47.891507+00:00"
+    }
+  ],
+  "77167192-ae26-41a0-b16f-b6f8c6135088": [
+    {
+      "id": "c966e263-d25d-49ad-ab36-416eae9b6171",
+      "run_id": "77167192-ae26-41a0-b16f-b6f8c6135088",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_OUTER",
+      "created_at": "2026-12-04T19:51:56.948306+00:00"
+    }
+  ],
+  "bbbbbbbb-bbbb-4bbb-8bbb-222222222222": [
+    {
+      "id": "d44367b3-76ad-46d5-90d3-f8f1856103dd",
+      "run_id": "bbbbbbbb-bbbb-4bbb-8bbb-222222222222",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": false,
+      "assigned_node_code": "KB04_SHUTTLE",
+      "created_at": "2026-12-04T20:19:34.396065+00:00"
+    },
+    {
+      "id": "3284f519-89fd-4a9c-88e6-69f2449b45a4",
+      "run_id": "bbbbbbbb-bbbb-4bbb-8bbb-222222222222",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": false,
+      "assigned_node_code": "BJ_SHUTTLE_A",
+      "created_at": "2026-12-04T20:20:36.173416+00:00"
+    },
+    {
+      "id": "8c6d2272-fa72-41ed-9d38-a9f56dd8f391",
+      "run_id": "bbbbbbbb-bbbb-4bbb-8bbb-222222222222",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": false,
+      "assigned_node_code": "SP29",
+      "created_at": "2026-12-04T20:20:50.621731+00:00"
+    }
+  ],
+  "3925855d-4963-45a2-a587-6c3c446ba6dd": [
+    {
+      "id": "b5d5de31-1848-4e52-ad8d-5bef3284c816",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:21:53.490363+00:00"
+    },
+    {
+      "id": "bb41a4ef-ad95-4df4-a4d0-ec6f4c6e2a3c",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:21:53.523388+00:00"
+    },
+    {
+      "id": "00a94fb7-25e3-4cc7-bae0-e9499cac9578",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:21:53.549358+00:00"
+    },
+    {
+      "id": "a4ac46ed-d6d1-4db8-bd8f-e269f60cfea9",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:21:53.571011+00:00"
+    },
+    {
+      "id": "e8c69bad-3542-4864-a0d5-a8cf8a55af80",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T20:21:53.593894+00:00"
+    },
+    {
+      "id": "fe09779e-91b6-467d-9327-1c6ba47c92e8",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:21:53.616075+00:00"
+    },
+    {
+      "id": "87c2e136-31b0-4007-a759-37f9f03c63b2",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:21:53.640483+00:00"
+    },
+    {
+      "id": "00d93e32-f491-419f-94e7-dc29ce0c326e",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:21:53.663792+00:00"
+    },
+    {
+      "id": "729fc8b7-b7cc-4c23-80c0-7cf97d6eddb0",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:21:53.686287+00:00"
+    },
+    {
+      "id": "00489a77-1458-4e58-9f84-afd58680e03a",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:21:53.707867+00:00"
+    },
+    {
+      "id": "fc3fa518-09f4-4249-8893-ec5a59a0d710",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:21:53.729940+00:00"
+    },
+    {
+      "id": "d57e026e-a4dd-4505-9aba-18008cce4899",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T20:21:53.752218+00:00"
+    },
+    {
+      "id": "08cb4be5-b8f3-412a-91aa-cf2ac1ce7e8e",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:21:53.774644+00:00"
+    },
+    {
+      "id": "d9e6514e-6df2-468d-aa52-327af48ba2ba",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:21:53.800724+00:00"
+    },
+    {
+      "id": "657c31b8-e576-4b76-a717-9afe60e46b84",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:21:53.822489+00:00"
+    },
+    {
+      "id": "9c90a5c7-bce0-4f70-8b08-e24e3054ffd3",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:21:53.845302+00:00"
+    },
+    {
+      "id": "2a7c1700-5410-471f-8239-f5a5a177d617",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:21:53.868809+00:00"
+    },
+    {
+      "id": "40c339b4-f672-44e8-afb5-e53f124b01e9",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:21:53.892819+00:00"
+    },
+    {
+      "id": "c492f68d-e06d-4979-b77a-3105d8511e3b",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:21:53.917913+00:00"
+    },
+    {
+      "id": "c1f37dc8-cc43-434b-bc0c-ba936e97308b",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:21:53.944181+00:00"
+    },
+    {
+      "id": "b1d02c1a-a724-4d8f-835f-53ce8ac04d6f",
+      "run_id": "3925855d-4963-45a2-a587-6c3c446ba6dd",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T20:21:53.968183+00:00"
+    }
+  ],
+  "5a3cf9d1-a2a9-4777-bc9f-c199885e6524": [
+    {
+      "id": "9d2a18ab-4284-4c78-89cb-24eaf019d6bf",
+      "run_id": "5a3cf9d1-a2a9-4777-bc9f-c199885e6524",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T20:22:03.853257+00:00"
+    }
+  ],
+  "c4665ffb-0af9-4d3c-9d92-498c984878d3": [
+    {
+      "id": "2b275ba4-8602-483d-9994-2aceb1287ed7",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:40:07.841370+00:00"
+    },
+    {
+      "id": "3b38bd2f-abd6-4da1-98c1-a7b767d03284",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:40:07.875235+00:00"
+    },
+    {
+      "id": "fba55476-0824-447d-928c-56b557bc2a60",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:40:07.901498+00:00"
+    },
+    {
+      "id": "6d0bdfe5-ff4b-4479-82e5-18b1dc322301",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:40:07.925442+00:00"
+    },
+    {
+      "id": "57992cf8-82bb-4dde-9f57-b62d118a19d4",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T20:40:07.950366+00:00"
+    },
+    {
+      "id": "d8c7f146-dbbd-44fc-9d52-30e8f034bd53",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:40:07.977783+00:00"
+    },
+    {
+      "id": "4bf1f0d3-473e-4e27-80c1-4f0e6b9da9af",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:40:08.003204+00:00"
+    },
+    {
+      "id": "1dcceb15-cf22-44ed-b46c-2439554a8a01",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:40:08.028842+00:00"
+    },
+    {
+      "id": "2f71aaa3-b190-4a21-b981-61ffd287d02a",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:40:08.055165+00:00"
+    },
+    {
+      "id": "65d30a55-dab0-4e89-b088-4d1466cf5032",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:40:08.081103+00:00"
+    },
+    {
+      "id": "4119c295-16cc-43d6-89aa-247c562ef291",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:40:08.106883+00:00"
+    },
+    {
+      "id": "c3c48f77-2bac-44a7-afb0-ee807e6ae6a2",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:40:08.133899+00:00"
+    },
+    {
+      "id": "29b70f80-ea53-4308-8806-86e78d0dcf13",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T20:40:08.159479+00:00"
+    },
+    {
+      "id": "8f04d606-a827-4186-97f3-c621f56f51ed",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:40:08.185584+00:00"
+    },
+    {
+      "id": "0c272e65-9125-4acc-9036-ee476326285e",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:40:08.211988+00:00"
+    },
+    {
+      "id": "21163d05-bb4d-413a-8e80-890184d43458",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:40:08.243184+00:00"
+    },
+    {
+      "id": "3f9f9f8c-e0e0-4552-825f-a1069ba4c1a7",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T20:40:08.270555+00:00"
+    },
+    {
+      "id": "67841b7c-2020-445d-972c-035101648481",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T20:40:08.296404+00:00"
+    },
+    {
+      "id": "5fe960a4-ea5d-4537-9b81-7acf6373fb66",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T20:40:08.322253+00:00"
+    },
+    {
+      "id": "109c0590-d7b5-4dd5-9cfd-92c52ea3603d",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T20:40:08.348420+00:00"
+    },
+    {
+      "id": "80a088c3-1084-422c-82e4-37a066d3dbfd",
+      "run_id": "c4665ffb-0af9-4d3c-9d92-498c984878d3",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T20:40:08.375290+00:00"
+    }
+  ],
+  "6594c906-9dee-4fdf-b4bc-1abe16cba28b": [
+    {
+      "id": "4ab4245b-ab56-4642-bca8-2c8a31d923f9",
+      "run_id": "6594c906-9dee-4fdf-b4bc-1abe16cba28b",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T20:40:18.222254+00:00"
+    }
+  ],
+  "f9782505-a441-45c5-9f81-665918adb6a9": [
+    {
+      "id": "3624aaa5-93da-4864-88cf-95e41772f77f",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T21:16:11.342000+00:00"
+    },
+    {
+      "id": "bc13504b-901a-4ace-8a96-67d845cf9c2b",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T21:16:11.371181+00:00"
+    },
+    {
+      "id": "3a3820d7-0225-4601-8b5b-b6aeffcdaae2",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T21:16:11.399589+00:00"
+    },
+    {
+      "id": "4e321ee2-c516-4f2b-9907-c5dd74ab5202",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T21:16:11.430566+00:00"
+    },
+    {
+      "id": "907eb5f2-a9d9-47cd-b27a-f544ca09ba6a",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T21:16:11.457585+00:00"
+    },
+    {
+      "id": "026ea6b2-5380-4b9a-8bd2-0a2cde6f0acb",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T21:16:11.483668+00:00"
+    },
+    {
+      "id": "ca5fbc6d-8775-4b90-a4fc-1fa62b145879",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T21:16:11.510735+00:00"
+    },
+    {
+      "id": "a1759fb4-d2ad-4d33-8be9-a75e915f534b",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T21:16:11.536221+00:00"
+    },
+    {
+      "id": "3869d247-1061-49e1-97d1-8b6b471aac8f",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T21:16:11.562639+00:00"
+    },
+    {
+      "id": "0dc02a0f-08d4-403d-9390-56d922012486",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T21:16:11.592644+00:00"
+    },
+    {
+      "id": "1e1140b9-61cf-423b-83dd-2334d0b0ff28",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T21:16:11.622665+00:00"
+    },
+    {
+      "id": "9189f472-081d-45fb-89c8-0218c0a7d2d5",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T21:16:11.649297+00:00"
+    },
+    {
+      "id": "3e1638dc-e991-46a3-856c-3c20f33666e0",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T21:16:11.676926+00:00"
+    },
+    {
+      "id": "6d545972-8bd1-4d24-aa3b-b1ffc98eb1c3",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T21:16:11.702484+00:00"
+    },
+    {
+      "id": "cdc8ac82-5e9f-43ef-a839-1cc9ed1942d3",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T21:16:11.728891+00:00"
+    },
+    {
+      "id": "31c93395-1344-484b-a37f-572845250b9e",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T21:16:11.752547+00:00"
+    },
+    {
+      "id": "5b615951-4051-4d5b-adb9-37db92ced119",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T21:16:11.777554+00:00"
+    },
+    {
+      "id": "954a0f4a-3cdf-443c-9da1-382b440de3f7",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T21:16:11.803355+00:00"
+    },
+    {
+      "id": "b54a8868-3c79-4768-b384-39227be6b3b8",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T21:16:11.830969+00:00"
+    },
+    {
+      "id": "07131609-7842-45ea-8445-987e77b78f4b",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T21:16:11.858250+00:00"
+    },
+    {
+      "id": "9fde9485-ac89-4a8e-aac3-baddafeb0b33",
+      "run_id": "f9782505-a441-45c5-9f81-665918adb6a9",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T21:16:11.883878+00:00"
+    }
+  ],
+  "c0e6107b-87f7-4ea2-84d3-a17f669857df": [
+    {
+      "id": "651d9f13-d4b1-422e-a4ad-4e9d1f7c7852",
+      "run_id": "c0e6107b-87f7-4ea2-84d3-a17f669857df",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T21:16:26.683192+00:00"
+    }
+  ],
+  "94c859bb-05d8-4f97-ae31-9c2b1bb9f41e": [
+    {
+      "id": "d34ece32-f29f-4130-9503-82fbe91cc005",
+      "run_id": "94c859bb-05d8-4f97-ae31-9c2b1bb9f41e",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SP16",
+      "created_at": "2026-12-04T21:38:44.292216+00:00"
+    },
+    {
+      "id": "dac105c6-367b-410e-89fe-6e5c2758b4f1",
+      "run_id": "94c859bb-05d8-4f97-ae31-9c2b1bb9f41e",
+      "destination_corridor": "ehailing_local",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_OKU",
+      "created_at": "2026-12-04T21:39:00.460773+00:00"
+    },
+    {
+      "id": "8b227d9a-8ac6-4a80-8004-735c47136532",
+      "run_id": "94c859bb-05d8-4f97-ae31-9c2b1bb9f41e",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SP16",
+      "created_at": "2026-12-04T22:07:07.163026+00:00"
+    }
+  ],
+  "1b93d2f9-c24f-421d-af5a-64083c958866": [
+    {
+      "id": "6506836e-f389-42b8-963a-7d1bc3c18d2d",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.341015+00:00"
+    },
+    {
+      "id": "a42d4180-2d48-4983-989a-c2befff0a164",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:22:49.369824+00:00"
+    },
+    {
+      "id": "62cc42ba-0518-477c-9d94-5491fb7d699b",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:22:49.396806+00:00"
+    },
+    {
+      "id": "c6dad17b-9c39-471d-9cb8-c7b0ff2361b3",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T22:22:49.423169+00:00"
+    },
+    {
+      "id": "310013f3-4235-401e-84b5-617f7ca54d74",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T22:22:49.451727+00:00"
+    },
+    {
+      "id": "d723f9c6-7ae4-4da3-b0ff-73c60cafe377",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.478909+00:00"
+    },
+    {
+      "id": "c738ec30-134c-439e-8c0e-5e5a72a459ab",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:22:49.506825+00:00"
+    },
+    {
+      "id": "74bde2a1-bdd3-47e0-8e0e-bcaa22338543",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.534257+00:00"
+    },
+    {
+      "id": "63d87eb1-9e07-4273-ade5-be3e6544e9c4",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:22:49.562180+00:00"
+    },
+    {
+      "id": "d446526c-94bd-4c2d-8b56-2d0294ee8f70",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:22:49.589665+00:00"
+    },
+    {
+      "id": "d07e0605-9985-49b6-9ee6-587d206d142b",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.617372+00:00"
+    },
+    {
+      "id": "9fc2ef3b-b2ae-4e9c-aab5-bd425dbf6dae",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T22:22:49.645305+00:00"
+    },
+    {
+      "id": "9f09da03-8610-49ba-8734-380903d5d109",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:22:49.671699+00:00"
+    },
+    {
+      "id": "84a417f6-7a3e-4f2a-a059-ef2bdfc868cb",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T22:22:49.697635+00:00"
+    },
+    {
+      "id": "6ef132e1-4942-4c18-898f-7ccfec71d329",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.724124+00:00"
+    },
+    {
+      "id": "394d934f-3dca-414f-8f76-f7f43f2ba753",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:22:49.751520+00:00"
+    },
+    {
+      "id": "a5726981-8f54-4576-ae88-4a8ff7cadfc7",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:22:49.778690+00:00"
+    },
+    {
+      "id": "af784119-5adc-4a70-9e34-a8768e69e17b",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.806625+00:00"
+    },
+    {
+      "id": "e2dafce5-a7c7-4f42-9ae6-8af0c18b6ebf",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:22:49.832924+00:00"
+    },
+    {
+      "id": "f5379ac6-6d5f-4d3b-84cc-11f37f87b468",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:22:49.858747+00:00"
+    },
+    {
+      "id": "03cbc5c3-bfd8-4104-9db7-556213ed7e8a",
+      "run_id": "1b93d2f9-c24f-421d-af5a-64083c958866",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T22:22:49.885944+00:00"
+    }
+  ],
+  "5b33f3c2-3a3c-450d-b59c-1f8444a02513": [
+    {
+      "id": "d317705c-f8e3-4f71-9094-123a0ee1da2c",
+      "run_id": "5b33f3c2-3a3c-450d-b59c-1f8444a02513",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T22:23:01.417864+00:00"
+    }
+  ],
+  "0d309b39-1afa-4e26-a62b-62bf9beb9ea0": [
+    {
+      "id": "dde6284b-a525-4e5e-9ac1-7c067b2f0547",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:53:16.609738+00:00"
+    },
+    {
+      "id": "06db3656-6d78-4684-821b-5854f1f0499b",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:53:16.640915+00:00"
+    },
+    {
+      "id": "e7bb3a64-32bf-4386-b922-e36ce3e31769",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:53:16.667989+00:00"
+    },
+    {
+      "id": "4d4d6412-5362-44e9-b9da-4ef873997498",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T22:53:16.694879+00:00"
+    },
+    {
+      "id": "e4015f02-aaec-4c58-a3ec-27e1f162878e",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T22:53:16.723303+00:00"
+    },
+    {
+      "id": "18bbb3b4-7eb2-4c83-86e9-9ab28cd3a263",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:53:16.750196+00:00"
+    },
+    {
+      "id": "76a69f2f-5405-4e82-995e-96a010d1cc84",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:53:16.777868+00:00"
+    },
+    {
+      "id": "fa741ff3-e549-4041-8cda-e28c48db7f93",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:53:16.806928+00:00"
+    },
+    {
+      "id": "3ded7319-973a-4fa9-8a2a-fcdf85917c27",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:53:16.838510+00:00"
+    },
+    {
+      "id": "e283ded9-1d0f-4dea-8642-bc2e078238c9",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:53:16.865440+00:00"
+    },
+    {
+      "id": "5057f6aa-efe9-43c9-be73-5e8e1cd4ef21",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:53:16.892782+00:00"
+    },
+    {
+      "id": "e9beb6c0-3c27-4f43-a352-28e6194cd46e",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-04T22:53:16.919896+00:00"
+    },
+    {
+      "id": "805f31f3-737b-4760-a8c0-9273ec5d2a0c",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T22:53:16.945309+00:00"
+    },
+    {
+      "id": "c97e9b84-f374-4ebc-9278-12a61d799c3a",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:53:16.972237+00:00"
+    },
+    {
+      "id": "823d5548-406f-441c-85a6-509bf207ed43",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:53:16.997010+00:00"
+    },
+    {
+      "id": "7f9c2364-d7c3-4dd7-8c48-8e918f1c3757",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:53:17.022806+00:00"
+    },
+    {
+      "id": "415b613c-cac9-4048-b043-5f40fa794c7a",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:53:17.046896+00:00"
+    },
+    {
+      "id": "9653ca9b-db46-4a40-8297-582bf71da8f9",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-04T22:53:17.073336+00:00"
+    },
+    {
+      "id": "b36c3077-400b-4409-bcb8-e296fd90b202",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-04T22:53:17.098153+00:00"
+    },
+    {
+      "id": "09b3121c-8d0f-4b40-8f9b-f894720cd4e0",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-04T22:53:17.126062+00:00"
+    },
+    {
+      "id": "78c7abd1-e024-4baa-9585-ccf37aae8236",
+      "run_id": "0d309b39-1afa-4e26-a62b-62bf9beb9ea0",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-04T22:53:17.152096+00:00"
+    }
+  ],
+  "9adcdb45-8755-4b8d-b714-18f3abaacf24": [
+    {
+      "id": "c8cd7452-9a2d-4cfb-b0e0-2c1523917672",
+      "run_id": "9adcdb45-8755-4b8d-b714-18f3abaacf24",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-04T22:53:32.102721+00:00"
+    }
+  ],
+  "f83a633d-7776-4e27-9352-55e451d324ce": [
+    {
+      "id": "ab99be79-1813-43e7-879c-6c372cc00ad9",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.145180+00:00"
+    },
+    {
+      "id": "0c2d23bb-c72c-4c71-a91f-f4c2757db39d",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:13:10.178639+00:00"
+    },
+    {
+      "id": "cdbee955-d962-40e6-9392-97b4e523c1b9",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:13:10.207590+00:00"
+    },
+    {
+      "id": "e3a2ea39-ee02-48b1-9918-1db60221ebe9",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-05T02:13:10.234152+00:00"
+    },
+    {
+      "id": "07c15a02-9502-400e-b59f-e88f4572d53a",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:13:10.258033+00:00"
+    },
+    {
+      "id": "9e34b2c2-c3fd-466c-a6bc-5281cd91f333",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.287708+00:00"
+    },
+    {
+      "id": "228de938-e32f-4963-9677-f04d94c5afe3",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:13:10.314122+00:00"
+    },
+    {
+      "id": "fb1a95eb-60d2-4498-888f-7022082dd2c4",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.338626+00:00"
+    },
+    {
+      "id": "180e50dc-3019-48b4-9070-fef9776e1b28",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:13:10.365206+00:00"
+    },
+    {
+      "id": "b8f2f15c-079c-437b-b8da-76414fbcc48e",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:13:10.390331+00:00"
+    },
+    {
+      "id": "1fd87584-fbcc-476e-a68d-8ec76517bf2a",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.415257+00:00"
+    },
+    {
+      "id": "63220047-61cf-467d-8fe0-5c44a590c526",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-05T02:13:10.440924+00:00"
+    },
+    {
+      "id": "71809478-43e4-4d34-abb4-9ea87e61a62c",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:13:10.465426+00:00"
+    },
+    {
+      "id": "dc215da8-086f-43bf-87ef-3a093209b39e",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.488733+00:00"
+    },
+    {
+      "id": "af07c968-2fa4-4122-91da-7988b9bb6745",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:13:10.513581+00:00"
+    },
+    {
+      "id": "9618ac72-756b-459d-b5e7-d2f0c805011c",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:13:10.538582+00:00"
+    },
+    {
+      "id": "e1ae4595-17fd-48f8-b254-3b2f641732ff",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:13:10.564081+00:00"
+    },
+    {
+      "id": "779523c4-5184-4fa7-9dff-bf016649c030",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.589466+00:00"
+    },
+    {
+      "id": "e6dc4719-b564-43ec-8a2f-76078e52b277",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:13:10.614790+00:00"
+    },
+    {
+      "id": "eec2f86a-9645-4217-aa55-50de437829b0",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:13:10.640228+00:00"
+    },
+    {
+      "id": "370aeced-2a15-425b-8479-066b47aa3a9d",
+      "run_id": "f83a633d-7776-4e27-9352-55e451d324ce",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:13:10.664948+00:00"
+    }
+  ],
+  "52d269c5-0ce5-4d8b-a970-6e66356c0cec": [
+    {
+      "id": "07271126-35d9-4638-bb38-d29dd68357f4",
+      "run_id": "52d269c5-0ce5-4d8b-a970-6e66356c0cec",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-05T02:13:17.785679+00:00"
+    }
+  ],
+  "fe3f10f0-c338-49f2-beb3-411f2ffc8e86": [
+    {
+      "id": "b769a807-40d1-4d69-b376-f75340f7c67f",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:15:12.320708+00:00"
+    },
+    {
+      "id": "05493726-89ab-44ab-aecf-e33c727bd6e3",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:15:12.351439+00:00"
+    },
+    {
+      "id": "9a245c9b-c390-4126-aca6-94470493f30b",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:15:12.378753+00:00"
+    },
+    {
+      "id": "ea0626c3-8888-4fde-8ba4-77e8ebcc40c9",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-05T02:15:12.404510+00:00"
+    },
+    {
+      "id": "01f52efa-b515-49d7-a6e4-ffae8becb8dc",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:15:12.428128+00:00"
+    },
+    {
+      "id": "d765d8d1-aa0a-4a23-a47a-f3ce70aed47b",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:15:12.456473+00:00"
+    },
+    {
+      "id": "9a9e027f-badb-40b5-9849-b6a7531f4190",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:15:12.481252+00:00"
+    },
+    {
+      "id": "20e4ee26-c4df-454c-adcd-5cd1ea779f77",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:15:12.505721+00:00"
+    },
+    {
+      "id": "62419f44-76c8-4561-a1e3-b6a28f9eaabc",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:15:12.530110+00:00"
+    },
+    {
+      "id": "ee15e974-8b90-4eed-9216-bb9e56996a89",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:15:12.559663+00:00"
+    },
+    {
+      "id": "7d94f589-341c-461e-98b0-6ba39167ac7b",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:15:12.583334+00:00"
+    },
+    {
+      "id": "65dfa87a-e574-4735-a7bf-ee9936864471",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-05T02:15:12.610560+00:00"
+    },
+    {
+      "id": "d6742725-f522-4a58-a88f-1a4af8eef11d",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:15:12.646980+00:00"
+    },
+    {
+      "id": "b568a44f-4d00-46d8-b946-14acf8da1f55",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:15:12.676331+00:00"
+    },
+    {
+      "id": "f69b8418-7391-436c-84d7-417aad977dcd",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:15:12.700752+00:00"
+    },
+    {
+      "id": "163ac97e-6ac2-4ee7-8ae9-64eb1a87f48c",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:15:12.723630+00:00"
+    },
+    {
+      "id": "b8ff265d-d59a-43a5-be38-a4476fcdc7ed",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:15:12.745698+00:00"
+    },
+    {
+      "id": "888251b0-4300-4e12-b795-17e54f923e4a",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:15:12.768524+00:00"
+    },
+    {
+      "id": "37e11205-e9e2-41f3-bc6b-eee4f88875a5",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:15:12.793900+00:00"
+    },
+    {
+      "id": "b2ed6a01-15a3-4391-8b68-1955d2685508",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:15:12.823936+00:00"
+    },
+    {
+      "id": "9ed693ea-1bad-42a5-8eb4-10b3a81cc583",
+      "run_id": "fe3f10f0-c338-49f2-beb3-411f2ffc8e86",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:15:12.846458+00:00"
+    }
+  ],
+  "fd3a32a6-8388-431a-994c-3850bf78c88d": [
+    {
+      "id": "d2b4dff1-d4cc-4a9c-81cd-7809c4b085c1",
+      "run_id": "fd3a32a6-8388-431a-994c-3850bf78c88d",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-05T02:15:18.776293+00:00"
+    }
+  ],
+  "4e401b6c-9223-481c-90c2-d430bd1bc44b": [
+    {
+      "id": "97ef672c-5cae-45c7-aa68-0b45714a3b23",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:16.650723+00:00"
+    },
+    {
+      "id": "ed50589c-5e37-4f06-a562-cda88dfd5ada",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:33:16.679135+00:00"
+    },
+    {
+      "id": "476ecc7f-ea6a-4d7c-8bcc-319a0ac83010",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:33:16.701577+00:00"
+    },
+    {
+      "id": "b461acd9-0504-4635-82ba-5d4aba5c59d5",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-05T02:33:16.734546+00:00"
+    },
+    {
+      "id": "1661dc56-0211-4574-a712-95ec04672de0",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:33:16.761193+00:00"
+    },
+    {
+      "id": "7782514c-e4fc-44b4-84de-b19fb458a07c",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:16.788238+00:00"
+    },
+    {
+      "id": "1021d842-0d9c-4e54-bc89-635779e40b49",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:33:16.817518+00:00"
+    },
+    {
+      "id": "dada8612-20ce-40ec-94d4-931207e05d5a",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:16.842914+00:00"
+    },
+    {
+      "id": "563021bd-ed7d-4bcb-a1e7-22167cd1e76e",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:33:16.865769+00:00"
+    },
+    {
+      "id": "8a626f96-f6b3-42e9-bc3c-8fdb60f531a8",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:33:16.895768+00:00"
+    },
+    {
+      "id": "0586e3fc-0bb0-4f89-9299-d57e78f29691",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:16.918354+00:00"
+    },
+    {
+      "id": "6bf36115-9e6a-4b62-9168-68042102626e",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "SHUTTLE_B",
+      "created_at": "2026-12-05T02:33:16.942037+00:00"
+    },
+    {
+      "id": "fcc8b5f2-bba7-48e7-bd28-41b6bdc7d244",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:33:16.965653+00:00"
+    },
+    {
+      "id": "4633cc02-6d64-4eea-bc29-e765eba43991",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:16.988641+00:00"
+    },
+    {
+      "id": "305b8f18-b2eb-4231-823f-bb6bf0f8c8df",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:33:17.016964+00:00"
+    },
+    {
+      "id": "29b38b0b-eb52-4589-9684-1c4d6fd844fd",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:33:17.040990+00:00"
+    },
+    {
+      "id": "f66305ad-91e3-49f7-bc8a-3ee9a9d1d2c7",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "PY22",
+      "created_at": "2026-12-05T02:33:17.064114+00:00"
+    },
+    {
+      "id": "c964459d-b181-45a7-91c2-3d12d6e0c3ca",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:17.087108+00:00"
+    },
+    {
+      "id": "7a37b60f-afaa-416e-95aa-52a7d72bd4aa",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ10",
+      "created_at": "2026-12-05T02:33:17.108754+00:00"
+    },
+    {
+      "id": "7f36e732-01e1-4249-9f6a-8b00d7419f76",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "pj_subang_kj",
+      "needs_accessibility": false,
+      "assigned_node_code": "KJ09",
+      "created_at": "2026-12-05T02:33:17.132033+00:00"
+    },
+    {
+      "id": "bc26ea01-e2d5-4f27-b277-a12134c58bbb",
+      "run_id": "4e401b6c-9223-481c-90c2-d430bd1bc44b",
+      "destination_corridor": "kl_sentral_hub",
+      "needs_accessibility": true,
+      "assigned_node_code": "VAN_C",
+      "created_at": "2026-12-05T02:33:17.153784+00:00"
+    }
+  ],
+  "3d07baca-3127-40a9-9ed7-950c12037a20": [
+    {
+      "id": "187d4924-04d2-40d4-951f-7a10b0299c2d",
+      "run_id": "3d07baca-3127-40a9-9ed7-950c12037a20",
+      "destination_corridor": "kepong_putrajaya_py",
+      "needs_accessibility": false,
+      "assigned_node_code": "AG10",
+      "created_at": "2026-12-05T02:33:22.434174+00:00"
+    }
+  ]
+}

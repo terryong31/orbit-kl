@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <input>
+    <net-file value="the-exchange-trx-04e09a.net.xml"/>
+    <additional-files value="the-exchange-trx-04e09a_transit.add.xml"/>
+  </input>
+  <time>
+    <begin value="0"/>
+    <end value="7200"/>
+    <step-length value="2.0"/>
+  </time>
+  <processing>
+    <pedestrian.model value="striping"/>
+    <pedestrian.striping.stripe-width value="0.65"/>
+    <ignore-route-errors value="true"/>
+  </processing>
+  <report>
+    <no-warnings value="true"/>
+    <no-step-log value="true"/>
+  </report>
+</configuration>

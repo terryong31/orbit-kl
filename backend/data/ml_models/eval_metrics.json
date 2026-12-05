@@ -1,0 +1,41 @@
+{
+  "trained_at": "2026-12-03T22:44:11.851689+00:00",
+  "model_a_baseline_load": {
+    "rows_total": 3024,
+    "rows_train": 2419,
+    "rows_test": 605,
+    "mae": 873.73,
+    "rmse": 2207.38,
+    "r2": 0.8882
+  },
+  "model_b_event_behavior": {
+    "rows_total": 5000,
+    "targets": {
+      "peak_outflow_pax_per_min": {
+        "mae": 75.5689,
+        "rmse": 105.9797,
+        "r2": 0.9817
+      },
+      "surge_duration_mins": {
+        "mae": 2.4189,
+        "rmse": 3.0649,
+        "r2": 0.9684
+      },
+      "effective_walk_speed_mps": {
+        "mae": 0.0242,
+        "rmse": 0.0304,
+        "r2": 0.9431
+      },
+      "marshal_compliance_rate": {
+        "mae": 0.0226,
+        "rmse": 0.0291,
+        "r2": 0.9609
+      },
+      "clearance_multiplier": {
+        "mae": 0.0164,
+        "rmse": 0.0205,
+        "r2": 0.9275
+      }
+    }
+  }
+}

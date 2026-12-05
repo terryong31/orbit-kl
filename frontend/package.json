@@ -1,0 +1,33 @@
+{
+  "name": "orbitkl-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@deck.gl/aggregation-layers": "^9.4.0",
+    "@deck.gl/core": "^9.4.0",
+    "@deck.gl/layers": "^9.4.0",
+    "@deck.gl/maplibre": "^9.4.0",
+    "@iconify-json/lucide": "^1.2.0",
+    "@nuxt/ui": "^4.13.1",
+    "@pinia/nuxt": "^1.0.3",
+    "@vue/devtools-api": "^7.7.0",
+    "echarts": "^5.6.0",
+    "maplibre-gl": "^6.20.0",
+    "nuxt": "^4.7.1",
+    "nuxt-echarts": "^1.1.0",
+    "pinia": "^4.1.0",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "id": "311699c9-f701-59e0-b6c4-06c0b25c36b6",
+  "slug": "stadium-nasional-bukit-jalil-311699",
+  "name": "Stadium Nasional Bukit Jalil",
+  "center_lat": 3.0546,
+  "center_lng": 101.6914,
+  "default_corridors": {
+    "pj_subang_kj": 0.4,
+    "kepong_putrajaya_py": 0.3,
+    "kl_sentral_hub": 0.2,
+    "ehailing_local": 0.1
+  },
+  "exit_gates": [
+    {
+      "id": "gate_north",
+      "name": "North Gate (Stadium Nasional Bukit Jalil)",
+      "lat": 3.055776,
+      "lng": 101.6914,
+      "capacity_per_min": 460
+    },
+    {
+      "id": "gate_east",
+      "name": "East Gate (Stadium Nasional Bukit Jalil)",
+      "lat": 3.0546,
+      "lng": 101.692659,
+      "capacity_per_min": 440
+    },
+    {
+      "id": "gate_south",
+      "name": "South Gate (Stadium Nasional Bukit Jalil)",
+      "lat": 3.053424,
+      "lng": 101.6914,
+      "capacity_per_min": 440
+    },
+    {
+      "id": "gate_west",
+      "name": "West Gate (Stadium Nasional Bukit Jalil)",
+      "lat": 3.0546,
+      "lng": 101.690141,
+      "capacity_per_min": 420
+    }
+  ],
+  "ring_geometries": {
+    "inner_ring": {
+      "type": "Feature",
+      "properties": {
+        "radius_m": 800
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.698597,
+              3.0546
+            ],
+            [
+              101.698523,
+              3.05563
+            ],
+            [
+              101.698305,
+              3.056638
+            ],
+            [
+              101.697946,
+              3.057606
+            ],
+            [
+              101.697454,
+              3.058512
+            ],
+            [
+              101.696839,
+              3.059338
+            ],
+            [
+              101.696113,
+              3.060068
+            ],
+            [
+              101.695291,
+              3.060686
+            ],
+            [
+              101.69439,
+              3.061181
+            ],
+            [
+              101.693428,
+              3.061542
+            ],
+            [
+              101.692424,
+              3.061761
+            ],
+            [
+              101.6914,
+              3.061835
+            ],
+            [
+              101.690376,
+              3.061761
+            ],
+            [
+              101.689372,
+              3.061542
+            ],
+            [
+              101.68841,
+              3.061181
+            ],
+            [
+              101.687509,
+              3.060686
+            ],
+            [
+              101.686687,
+              3.060068
+            ],
+            [
+              101.685961,
+              3.059338
+            ],
+            [
+              101.685346,
+              3.058512
+            ],
+            [
+              101.684854,
+              3.057606
+            ],
+            [
+              101.684495,
+              3.056638
+            ],
+            [
+              101.684277,
+              3.05563
+            ],
+            [
+              101.684203,
+              3.0546
+            ],
+            [
+              101.684277,
+              3.05357
+            ],
+            [
+              101.684495,
+              3.052562
+            ],
+            [
+              101.684854,
+              3.051594
+            ],
+            [
+              101.685346,
+              3.050688
+            ],
+            [
+              101.685961,
+              3.049862
+            ],
+            [
+              101.686687,
+              3.049132
+            ],
+            [
+              101.687509,
+              3.048514
+            ],
+            [
+              101.68841,
+              3.048019
+            ],
+            [
+              101.689372,
+              3.047658
+            ],
+            [
+              101.690376,
+              3.047439
+            ],
+            [
+              101.6914,
+              3.047365
+            ],
+            [
+              101.692424,
+              3.047439
+            ],
+            [
+              101.693428,
+              3.047658
+            ],
+            [
+              101.69439,
+              3.048019
+            ],
+            [
+              101.695291,
+              3.048514
+            ],
+            [
+              101.696113,
+              3.049132
+            ],
+            [
+              101.696839,
+              3.049862
+            ],
+            [
+              101.697454,
+              3.050688
+            ],
+            [
+              101.697946,
+              3.051594
+            ],
+            [
+              101.698305,
+              3.052562
+            ],
+            [
+              101.698523,
+              3.05357
+            ],
+            [
+              101.698597,
+              3.0546
+            ]
+          ]
+        ]
+      }
+    },
+    "outer_ring": {
+      "type": "Feature",
+      "properties": {
+        "radius_m": 1500
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              101.704894,
+              3.0546
+            ],
+            [
+              101.704756,
+              3.056531
+            ],
+            [
+              101.704347,
+              3.058422
+            ],
+            [
+              101.703674,
+              3.060235
+            ],
+            [
+              101.702752,
+              3.061934
+            ],
+            [
+              101.701598,
+              3.063484
+            ],
+            [
+              101.700237,
+              3.064852
+            ],
+            [
+              101.698695,
+              3.066012
+            ],
+            [
+              101.697006,
+              3.06694
+            ],
+            [
+              101.695202,
+              3.067616
+            ],
+            [
+              101.69332,
+              3.068027
+            ],
+            [
+              101.6914,
+              3.068166
+            ],
+            [
+              101.68948,
+              3.068027
+            ],
+            [
+              101.687598,
+              3.067616
+            ],
+            [
+              101.685794,
+              3.06694
+            ],
+            [
+              101.684105,
+              3.066012
+            ],
+            [
+              101.682563,
+              3.064852
+            ],
+            [
+              101.681202,
+              3.063484
+            ],
+            [
+              101.680048,
+              3.061934
+            ],
+            [
+              101.679126,
+              3.060235
+            ],
+            [
+              101.678453,
+              3.058422
+            ],
+            [
+              101.678044,
+              3.056531
+            ],
+            [
+              101.677906,
+              3.0546
+            ],
+            [
+              101.678044,
+              3.052669
+            ],
+            [
+              101.678453,
+              3.050778
+            ],
+            [
+              101.679126,
+              3.048965
+            ],
+            [
+              101.680048,
+              3.047266
+            ],
+            [
+              101.681202,
+              3.045716
+            ],
+            [
+              101.682563,
+              3.044348
+            ],
+            [
+              101.684105,
+              3.043188
+            ],
+            [
+              101.685794,
+              3.04226
+            ],
+            [
+              101.687598,
+              3.041584
+            ],
+            [
+              101.68948,
+              3.041173
+            ],
+            [
+              101.6914,
+              3.041034
+            ],
+            [
+              101.69332,
+              3.041173
+            ],
+            [
+              101.695202,
+              3.041584
+            ],
+            [
+              101.697006,
+              3.04226
+            ],
+            [
+              101.698695,
+              3.043188
+            ],
+            [
+              101.700237,
+              3.044348
+            ],
+            [
+              101.701598,
+              3.045716
+            ],
+            [
+              101.702752,
+              3.047266
+            ],
+            [
+              101.703674,
+              3.048965
+            ],
+            [
+              101.704347,
+              3.050778
+            ],
+            [
+              101.704756,
+              3.052669
+            ],
+            [
+              101.704894,
+              3.0546
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "nodes": [
+    {
+      "code": "SP17",
+      "name": "Bukit Jalil LRT",
+      "mode": "lrt_mrt",
+      "ring_zone": "inner",
+      "lat": 3.058196,
+      "lng": 101.692125,
+      "distance_m": 408,
+      "max_queue_capacity": 2000,
+      "base_clearance_per_min": 300,
+      "traffic_sensitivity": 0.0,
+      "is_scalable": false,
+      "walking_minutes_from_center": 5,
+      "corridor_tags": [
+        "pj_subang_kj",
+        "kl_sentral_hub"
+      ]
+    },
+    {
+      "code": "SP18",
+      "name": "Sri Petaling LRT",
+      "mode": "lrt_mrt",
+      "ring_zone": "outer",
+      "lat": 3.061445,
+      "lng": 101.687074,
+      "distance_m": 900,
+      "max_queue_capacity": 2000,
+      "base_clearance_per_min": 300,
+      "traffic_sensitivity": 0.0,
+      "is_scalable": false,
+      "walking_minutes_from_center": 12,
+      "corridor_tags": [
+        "kepong_putrajaya_py",
+        "kl_sentral_hub"
+      ]
+    },
+    {
+      "code": "PY31",
+      "name": "Serdang Raya Utara MRT",
+      "mode": "lrt_mrt",
+      "ring_zone": "outer",
+      "lat": 3.041674,
+      "lng": 101.704928,
+      "distance_m": 2079,
+      "max_queue_capacity": 2400,
+      "base_clearance_per_min": 380,
+      "traffic_sensitivity": 0.0,
+      "is_scalable": false,
+      "walking_minutes_from_center": 27,
+      "corridor_tags": [
+        "kl_sentral_hub",
+        "kl_sentral_hub"
+      ]
+    },
+    {
+      "code": "SP16",
+      "name": "Sungai Besi LRT",
+      "mode": "lrt_mrt",
+      "ring_zone": "outer",
+      "lat": 3.063842,
+      "lng": 101.708062,
+      "distance_m": 2116,
+      "max_queue_capacity": 2000,
+      "base_clearance_per_min": 300,
+      "traffic_sensitivity": 0.0,
+      "is_scalable": false,
+      "walking_minutes_from_center": 28,
+      "corridor_tags": [
+        "pj_subang_kj",
+        "kl_sentral_hub"
+      ]
+    },
+    {
+      "code": "SHUTTLE_OUTER",
+      "name": "Outer Express Shuttle Bay (Stadium Nasional Bukit Jalil)",
+      "mode": "shuttle_bus",
+      "ring_zone": "outer",
+      "lat": 3.062378,
+      "lng": 101.698417,
+      "distance_m": 1160,
+      "max_queue_capacity": 1400,
+      "base_clearance_per_min": 180,
+      "traffic_sensitivity": 0.6,
+      "is_scalable": true,
+      "corridor_tags": [
+        "pj_subang_kj",
+        "kepong_putrajaya_py",
+        "kl_sentral_hub"
+      ],
+      "walking_minutes_from_center": 15
+    },
+    {
+      "code": "VAN_OKU",
+      "name": "Priority OKU / Family Van Zone",
+      "mode": "ondemand_van",
+      "ring_zone": "outer",
+      "lat": 3.048993,
+      "lng": 101.696078,
+      "distance_m": 810,
+      "max_queue_capacity": 360,
+      "base_clearance_per_min": 55,
+      "traffic_sensitivity": 0.7,
+      "is_scalable": true,
+      "corridor_tags": [
+        "ehailing_local",
+        "kl_sentral_hub",
+        "pj_subang_kj",
+        "kepong_putrajaya_py"
+      ],
+      "walking_minutes_from_center": 10
+    },
+    {
+      "code": "GRAB_ZONE",
+      "name": "Satellite Grab Pickup Zone (1.2km Perimeter)",
+      "mode": "ehailing",
+      "ring_zone": "outer",
+      "lat": 3.061473,
+      "lng": 101.684023,
+      "distance_m": 1120,
+      "max_queue_capacity": 550,
+      "base_clearance_per_min": 65,
+      "traffic_sensitivity": 0.88,
+      "is_scalable": false,
+      "corridor_tags": [
+        "ehailing_local"
+      ],
+      "walking_minutes_from_center": 15
+    }
+  ]
+}

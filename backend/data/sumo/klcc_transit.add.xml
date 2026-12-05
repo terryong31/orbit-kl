@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional>
+  <vType id="ped_crowd" vClass="pedestrian" maxSpeed="1.30" speedDev="0.15" width="0.6" length="0.4"/>
+  <vType id="shuttle_bus" vClass="bus" accel="1.8" decel="3.5" length="12.0" maxSpeed="13.89" personCapacity="80"/>
+  <vType id="ondemand_van" vClass="taxi" accel="2.2" decel="4.0" length="5.2" maxSpeed="15.0" personCapacity="10"/>
+  <busStop id="KJ10" lane="-5011#4_0" startPos="68.7" endPos="78.7" friendlyPos="true"/>
+  <busStop id="KJ09" lane="5013#4_0" startPos="68.7" endPos="78.7" friendlyPos="true"/>
+  <busStop id="PY21" lane="-5003#5_0" startPos="69.1" endPos="79.1" friendlyPos="true"/>
+  <busStop id="PY22" lane="5012#1_0" startPos="69.4" endPos="79.4" friendlyPos="true"/>
+  <busStop id="MR07" lane="-5001#1_0" startPos="69.1" endPos="79.1" friendlyPos="true"/>
+  <busStop id="SHUTTLE_B" lane="5006#6_0" startPos="70.2" endPos="80.2" friendlyPos="true"/>
+  <busStop id="VAN_C" lane="5001#5_0" startPos="69.1" endPos="79.1" friendlyPos="true"/>
+  <busStop id="GRAB_D" lane="5009#6_0" startPos="69.9" endPos="79.9" friendlyPos="true"/>
+</additional>
