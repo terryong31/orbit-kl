@@ -1,0 +1,23 @@
+{
+  "name": "orbitkl-mobile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --port 3001",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.0",
+    "@nuxt/ui": "^4.13.1",
+    "maplibre-gl": "^6.20.0",
+    "nuxt": "^4.7.1",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.8.0"
+  }
+}

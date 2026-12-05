@@ -1,0 +1,8 @@
+{
+  "name": "OrbitKL",
+  "short_name": "OrbitKL",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#fafafa"
+}

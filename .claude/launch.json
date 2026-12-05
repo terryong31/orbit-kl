@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mobile",
+      "runtimeExecutable": "bun",
+      "runtimeArgs": ["run", "--cwd", "mobile", "dev"],
+      "port": 3001
+    }
+  ]
+}
