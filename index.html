@@ -1,0 +1,2240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem("okl-theme") || "light"; } catch (e) { document.documentElement.dataset.theme = "light"; }</script>
+<title>OrbitKL Control Centre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: the night-shift operations wall of a transit control room
+   IDEA a digital twin of KL Sports City built from real OpenStreetMap buildings, roads and Gates A-E
+   PICTURE a draggable 3D Bukit Jalil where the crowd arrives through the gates in the evening and drains to stations until the precinct is empty
+   COLOUR near-black control-room ground; one identity hue per destination; green-amber-red only for load, always with a word
+   TYPE Inter throughout, tabular figures where numbers stack
+   LAYOUT laptop: KPI strip on top, destination charts left, twin centre, plan and context right; tablet: twin first, panels in two columns; phone: one column */
+/* THEME light is the default (a bright operations room or a projector); dark stays one click away.
+   Both themes share the identity hues and the load colours; only grounds, glass and ink change. */
+:root{color-scheme:dark;--bg:#0a0c10;--panel:#11151b;--panel2:#171c24;--line:rgba(255,255,255,.07);--line2:rgba(255,255,255,.14);--line3:rgba(255,255,255,.42);--ink:#eef1f5;--ink2:#a6afbb;--ink3:#7a8490;
+  --topbg:#0c0f14;--stage:#0d1116;--glass:rgba(14,18,24,.88);--glass-solid:rgba(12,16,22,.96);--hover:rgba(255,255,255,.06);--press:rgba(255,255,255,.12);--track:rgba(255,255,255,.1);
+  --on-ink:#0a0c10;--ink-hover:#fff;--scroll:#2a313b;--field:#0b0e13;--tipbg:#1b212a;--float:0 8px 28px rgba(0,0,0,.45);--halo:0 0 0 4px rgba(238,241,245,.08);
+  --grid:rgba(255,255,255,.05);--base:rgba(255,255,255,.18);--now:rgba(255,255,255,.35);--hoverline:rgba(255,255,255,.6);--ghost:#7a8490;--ghost-lab:#a6afbb;--ring:#11151b;
+  --ptag-bg:rgba(238,241,245,.92);--ptag-ink:#0a0c10;--stag-bg:rgba(40,26,52,.9);--stag-ink:#efe6fb;--ctag-ink:#c9cfd8;--ctag-halo:0 1px 3px #000;--btag-ink:#d6dbe2;
+--bj:#338ced;--sp:#e76624;--hub:#00a888;--eh:#9887ef;--car:#d28e05;--good:#0aac23;--warn:#fbb315;--serious:#f18a59;--crit:#dc3c3d}
+:root[data-theme=light]{color-scheme:light;--bg:#eef2f6;--panel:#ffffff;--panel2:#f3f6f9;--line:#e3e8ee;--line2:#ccd5df;--line3:#8795a8;--ink:#102035;--ink2:#46546a;--ink3:#6b778a;
+  --topbg:#ffffff;--stage:#dfe6ee;--glass:rgba(255,255,255,.93);--glass-solid:rgba(255,255,255,.98);--hover:rgba(16,32,53,.06);--press:rgba(16,32,53,.11);--track:rgba(16,32,53,.1);
+  --on-ink:#ffffff;--ink-hover:#24395a;--scroll:#c3ccd7;--field:#f7f9fb;--tipbg:#ffffff;--float:0 6px 22px rgba(16,32,53,.14);--halo:0 0 0 4px rgba(16,32,53,.06);
+  --grid:rgba(16,32,53,.06);--base:rgba(16,32,53,.22);--now:rgba(16,32,53,.4);--hoverline:rgba(16,32,53,.55);--ghost:#7c889a;--ghost-lab:#5c687b;--ring:#ffffff;
+  --ptag-bg:#102035;--ptag-ink:#ffffff;--stag-bg:#f4eefb;--stag-ink:#4b2d7a;--ctag-ink:#1f2d44;--ctag-halo:0 0 3px #fff,0 0 2px #fff,0 0 1px #fff;--btag-ink:#2b3a52}
+:root[data-theme=light] .kpi,:root[data-theme=light] .card{box-shadow:0 1px 2px rgba(16,32,53,.05)}
+/* the map keeps its dark control-room dress in both themes: everything floating on it (phase, views, legend,
+   navigation, timeline, labels) reads the dark tokens, so only the page around it turns white */
+:root[data-theme=light] .stage{color-scheme:dark;--line:rgba(255,255,255,.07);--line2:rgba(255,255,255,.14);--line3:rgba(255,255,255,.42);--ink:#eef1f5;--ink2:#a6afbb;--ink3:#7a8490;
+  --stage:#0d1116;--glass:rgba(14,18,24,.88);--glass-solid:rgba(12,16,22,.96);--hover:rgba(255,255,255,.06);--press:rgba(255,255,255,.12);--track:rgba(255,255,255,.1);
+  --on-ink:#0a0c10;--ink-hover:#fff;--float:0 8px 28px rgba(0,0,0,.45);--halo:0 0 0 4px rgba(238,241,245,.08);
+  --ptag-bg:rgba(238,241,245,.92);--ptag-ink:#0a0c10;--stag-bg:rgba(40,26,52,.9);--stag-ink:#efe6fb;--ctag-ink:#c9cfd8;--ctag-halo:0 1px 3px #000;--btag-ink:#d6dbe2;color:var(--ink)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button{font:inherit}
+.app{display:flex;flex-direction:column}
+.top{position:sticky;top:0;z-index:20}
+.top{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--topbg);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.brand b{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.brand span{color:var(--ink2)}
+.event{color:var(--ink2);padding:2px 0 2px 14px;border-left:1px solid var(--line2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto}  /* plain text beside the brand, so it does not read as a search box */
+.brand,.seg,.clock{flex:none}
+@media(min-width:701px){.top{flex-wrap:nowrap}}
+@media(max-width:1100px){.brand span{display:none}}
+.ctx{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));align-items:start}
+.spacer{flex:1}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:10px;padding:3px;background:var(--panel)}
+.seg button{border:0;background:none;cursor:pointer;padding:0 13px;min-height:34px;border-radius:7px;color:var(--ink2);font-weight:500}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--on-ink)}
+button:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:2px solid var(--bj);outline-offset:2px}
+.theme{flex:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line2);background:var(--panel);color:var(--ink2);cursor:pointer;display:grid;place-items:center}
+.theme:hover{color:var(--ink);background:var(--hover)}
+.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.clock{text-align:right;line-height:1.15}
+.clock b{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}
+.clock span{display:block;color:var(--ink3)}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:10px 10px 0}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.kpi span{color:var(--ink2)}
+.kpi b{display:block;font-size:26px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.2}
+.kpi em{font-style:normal;color:var(--ink3)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:10px;padding:10px;align-items:start}
+#cards{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.more{align-self:center;margin:10px 0 4px;min-height:44px;padding:0 22px;border-radius:999px;border:0;background:var(--ink);color:var(--on-ink);cursor:pointer;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:10px;box-shadow:var(--float),var(--halo)}
+.more:hover{background:var(--ink-hover)}
+.more .arr{display:inline-block;font-size:16px;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){.more .arr{animation:none}}
+#details{scroll-margin-top:calc(var(--toph,64px) + 8px)}
+.col{display:flex;flex-direction:column;gap:10px;overflow-y:auto;min-height:0;scrollbar-width:thin;scrollbar-color:var(--scroll) transparent}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card h2{margin:0 0 8px;font-size:13px;font-weight:500;color:var(--ink2);display:flex;align-items:center;gap:8px;justify-content:space-between}
+.muted{color:var(--ink3)}
+.row{display:flex;align-items:center;gap:8px}
+.row .v{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:500;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--ink3);padding:0 2px}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{display:inline-block;width:16px;border-top:2px solid var(--ink2)}
+.legend i.dash{border-top:2px dashed var(--ink3)}
+.legend i.cap{border-top:1.5px dashed var(--crit)}
+.st-h{display:flex;align-items:center;gap:8px;font-weight:500}
+.pill{margin-left:auto;padding:2px 8px;border-radius:999px;font-weight:600;white-space:nowrap}
+.st-v{display:flex;align-items:baseline;gap:8px;margin:4px 0 2px;flex-wrap:wrap}
+.st-v b{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.st-v span{color:var(--ink2)}
+.chart{position:relative;height:92px;margin-top:4px}
+.chart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.chart text{fill:var(--ink3);font-size:13px}
+.stage{position:relative;border-radius:12px;overflow:hidden;background:var(--stage);border:1px solid var(--line);margin:10px 10px 0;height:calc(100svh - var(--toph,64px) - 72px);min-height:440px;container-type:size}
+@container (max-height:640px){.nav .tilt{display:none}.nav .grp:last-child{flex-direction:row}.nav .grp:last-child button+button{border-top:0;border-left:1px solid var(--line)}}
+@container (max-height:540px){.pad{display:none}.heatkey .hsub:first-of-type{display:none}}
+
+#three{position:absolute;inset:0}
+#three canvas{display:block;touch-action:none;cursor:grab}
+.labels{position:absolute;inset:0;pointer-events:none}
+.views{position:absolute;top:12px;left:12px;right:326px;display:flex;gap:6px;flex-wrap:wrap;z-index:3}
+.chip{cursor:pointer;padding:0 11px;min-height:34px;border-radius:8px;background:var(--glass);border:1px solid var(--line2);color:var(--ink2);font-weight:500}
+.chip[aria-pressed=true]{color:var(--ink);border-color:var(--line3)}
+.phase{--ph:#64748b;position:absolute;top:12px;right:12px;z-index:3;width:300px;border:1px solid var(--line2);border-left:6px solid var(--ph);border-radius:12px;padding:10px 14px 11px 12px;
+  background:linear-gradient(color-mix(in srgb,var(--ph) 11%,transparent),color-mix(in srgb,var(--ph) 11%,transparent)),var(--glass-solid);box-shadow:var(--float)}
+.ph-top{display:flex;align-items:center;gap:9px}
+.ph-dot{width:11px;height:11px;border-radius:50%;background:var(--ph);flex:none}
+.phase.alert .ph-dot{animation:phpulse 1.3s ease-out infinite}
+@keyframes phpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ph) 60%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+@media (prefers-reduced-motion:reduce){.phase.alert .ph-dot{animation:none}}
+.phase b{font-size:22px;font-weight:600;letter-spacing:-.015em;line-height:1.15;color:var(--ink)}
+.ph-in{margin-left:auto;color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ph-sub{color:var(--ink);margin:3px 0 9px 20px}
+.ph-bar{height:5px;border-radius:3px;background:var(--track);overflow:hidden}
+.ph-bar i{display:block;height:100%;width:0;background:var(--ph);border-radius:3px}
+.ph-next{color:var(--ink2);margin-top:6px;font-size:12px;font-variant-numeric:tabular-nums}
+.hint{position:absolute;bottom:162px;left:14px;z-index:3;color:var(--ink3);pointer-events:none}
+.nav{position:absolute;right:12px;bottom:160px;z-index:4;display:flex;flex-direction:column;align-items:center;gap:5px;user-select:none;-webkit-user-select:none}
+.nav .grp{display:flex;flex-direction:column;box-shadow:var(--float);background:var(--glass);border:1px solid var(--line2);border-radius:10px;overflow:hidden}
+.nav .grp.row{flex-direction:row}
+.nav button{width:32px;height:32px;border:0;background:transparent;color:var(--ink2);cursor:pointer;display:grid;place-items:center;touch-action:none}
+.nav button:hover{color:var(--ink);background:var(--hover)}
+.nav button:active,.nav button[aria-pressed=true]{color:var(--ink);background:var(--press)}
+.nav .grp button+button{border-top:1px solid var(--line)}
+.nav .grp.row button+button{border-top:0;border-left:1px solid var(--line)}
+.nav [data-hold=rotL],.nav [data-hold=rotR],.nav [data-hold=zIn],.nav [data-hold=zOut]{cursor:grab}
+body.grabbing,body.grabbing *{cursor:grabbing!important}
+.nav svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.toprow{display:flex;align-items:center;gap:6px}
+.pad{display:grid;grid-template-areas:". w ." "a s d";grid-template-columns:repeat(3,22px);grid-template-rows:repeat(2,22px);gap:2px}
+.nav .pad button{width:22px;height:22px;border-radius:5px;background:var(--glass);border:1px solid var(--line2);font:600 10px/1 Inter,system-ui,sans-serif;color:var(--ink2)}
+.nav button{position:relative}
+.kk{position:absolute;right:1px;bottom:0;font:600 8px/1 Inter,system-ui,sans-serif;color:var(--ink3);pointer-events:none;background:none;border:0;padding:0}
+.compass .kk{right:-2px;bottom:-3px;font-size:9px;background:var(--glass-solid);border:1px solid var(--line2);border-radius:4px;padding:1px 3px}
+.compass{width:44px!important;height:44px!important;border-radius:50%;background:var(--glass)!important;border:1px solid var(--line2)!important;cursor:grab!important}
+.compass svg{width:38px;height:38px;stroke:none}
+.tilt{display:flex;flex-direction:column;align-items:center;gap:0;padding:3px 0 4px;background:var(--glass);border:1px solid var(--line2);border-radius:10px;width:34px}
+.tilt input{writing-mode:vertical-lr;direction:rtl;width:20px;height:62px;margin:0;accent-color:var(--ink);cursor:ns-resize}
+.tilt span{color:var(--ink3);font-size:11px;font-variant-numeric:tabular-nums}
+.heatkey{position:absolute;left:12px;bottom:190px;z-index:3;width:196px;background:var(--glass);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;color:var(--ink2);pointer-events:none}
+.heatkey b{display:block;color:var(--ink);font-weight:600;font-size:12px;margin-bottom:4px}
+.hbar{height:6px;border-radius:4px;background:linear-gradient(90deg,rgba(10,172,35,0) 0%,rgba(10,172,35,.7) 6.25%,#fbb315 18.75%,#f18a59 43.75%,#dc3c3d 68.75%,#b51a26 100%)}
+.hlab{position:relative;height:15px;font-size:10px}
+.hlab span{position:absolute;top:2px;transform:translateX(-50%);white-space:nowrap}
+.hsub{font-size:10px;line-height:1.3;color:var(--ink3);font-variant-numeric:tabular-nums}
+.heatkey[hidden]{display:none}
+.keys{position:absolute;right:58px;bottom:160px;z-index:5;width:262px;background:var(--glass-solid);border:1px solid var(--line2);border-radius:12px;padding:10px 12px;color:var(--ink2)}
+.keys h3{margin:0 0 6px;font-size:13px;color:var(--ink);font-weight:600;padding-right:28px}
+.keys .x{position:absolute;top:6px;right:6px;width:28px;height:28px;border:0;border-radius:6px;background:transparent;color:var(--ink2);cursor:pointer;font-size:18px;line-height:1}
+.keys .x:hover{background:var(--hover);color:var(--ink)}
+.keys dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:0}
+.keys dt{color:var(--ink);white-space:nowrap}
+.keys dd{margin:0}
+.keys kbd{font:11px/1 Inter,system-ui,sans-serif;border:1px solid var(--line2);border-radius:4px;padding:2px 5px;background:var(--hover)}
+.timeline{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:10px 14px;background:var(--glass);border:1px solid var(--line2);border-radius:12px}
+.play{width:42px;height:42px;border-radius:50%;border:0;background:var(--ink);color:var(--on-ink);cursor:pointer;display:grid;place-items:center}
+.track{position:relative;padding-top:16px}
+.track input{width:100%;margin:0;accent-color:var(--ink);height:26px;cursor:pointer}
+.mk{position:absolute;top:0;transform:translateX(-50%);color:var(--ink2);white-space:nowrap;pointer-events:none}
+.mk::after{content:"";position:absolute;left:50%;top:17px;height:8px;border-left:1px solid var(--ink3)}
+.ticks{position:relative;height:24px;color:var(--ink3);font-variant-numeric:tabular-nums}
+.ticks i{position:absolute;top:0;width:1px;height:4px;background:var(--ink3);opacity:.55}
+.ticks i.hr{height:7px;opacity:1}
+.ticks span{position:absolute;top:9px;transform:translateX(-50%);white-space:nowrap;font-size:12px}
+@container (max-width:900px){.ticks .h2{display:none}}
+.tl-time{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.foot{grid-column:1/-1;color:var(--ink3)}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink2);z-index:2;pointer-events:none;text-align:center;padding:20px}
+.loading[hidden]{display:none}
+.tag{box-shadow:var(--float);background:var(--glass);border:1px solid var(--line2);border-radius:10px;padding:8px 10px;width:186px;color:var(--ink);font:13px/1.35 Inter,system-ui,sans-serif}
+.tag .h{display:flex;align-items:center;gap:7px;font-weight:600;margin-bottom:5px}
+.tag .r{display:flex;justify-content:space-between;color:var(--ink2);gap:8px}
+.tag .r b{color:var(--ink);font-variant-numeric:tabular-nums}
+.mbar{height:5px;border-radius:3px;background:var(--track);margin:3px 0 6px;overflow:hidden}
+.mbar span{display:block;height:100%;border-radius:3px}
+.tag .f{color:var(--ink2);border-top:1px solid var(--line);padding-top:5px}
+.tag.mini{width:auto;padding:5px 9px}
+.tag.mini .h{margin:0}
+.gtag{background:var(--glass);border:1px solid var(--line2);border-radius:9px;padding:4px 9px;color:var(--ink);font:13px/1.35 Inter,system-ui,sans-serif;white-space:nowrap}
+.gtag b{font-weight:600}
+.gtag span{color:var(--ink2)}
+.ptag{background:var(--ptag-bg);color:var(--ptag-ink);border-radius:6px;padding:3px 9px;font:500 13px Inter,system-ui,sans-serif;white-space:nowrap}
+.stag{background:var(--stag-bg);border:1px solid #8a6bb8;color:var(--stag-ink);border-radius:6px;padding:3px 8px;font:13px Inter,system-ui,sans-serif;white-space:nowrap}
+.ctag{color:var(--ctag-ink);font:13px Inter,system-ui,sans-serif;white-space:nowrap;text-shadow:var(--ctag-halo)}
+#mini{width:100%;height:auto;display:block}
+#mini .ms{cursor:pointer}
+#mini .ms:hover text{fill:var(--ink)}
+.minikey{color:var(--ink3);margin-top:6px;font-size:12px;line-height:1.4}
+.split{display:grid;gap:1px;margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+.split button{display:flex;align-items:center;gap:8px;width:100%;min-height:26px;padding:0 4px;border:0;border-radius:6px;background:none;color:var(--ink2);cursor:pointer;text-align:left}
+.split button:hover{background:var(--hover);color:var(--ink)}
+.split b{color:var(--ink);font-weight:600;min-width:14px}
+.split .v{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.split .dot{width:8px;height:8px}
+.split .note{color:var(--ink3);font-size:12px;padding:4px 4px 0}
+.labels .gtag,.labels .ctag,.labels .stag,.labels .ptag,.labels .btag,.labels .tag .h{pointer-events:auto;cursor:pointer}
+.labels .gtag:hover,.labels .ctag:hover,.labels .stag:hover,.labels .ptag:hover,.labels .btag:hover,.labels .tag .h:hover{text-decoration:underline}
+.btag{background:var(--glass);border:1px solid var(--line2);color:var(--btag-ink);border-radius:6px;padding:2px 7px;font:12px Inter,system-ui,sans-serif;white-space:nowrap}
+select.chip{padding:0 8px;max-width:190px}
+#mini text{font:96px Inter,system-ui,sans-serif;fill:var(--ink2);paint-order:stroke;stroke:var(--panel);stroke-width:16px}
+.wave{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:7px 0;border-top:1px solid var(--line)}
+.wave b{font-variant-numeric:tabular-nums}
+.btn{width:100%;margin-top:10px;min-height:44px;border-radius:10px;border:0;background:var(--ink);color:var(--on-ink);font-weight:600;cursor:pointer}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line2)}
+.state{display:flex;align-items:center;gap:7px;color:var(--ink2)}
+.meter{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px;margin:6px 0;background:var(--panel2)}
+.meter i{display:block;height:100%}
+details.card summary{cursor:pointer;color:var(--ink2);font-weight:500;min-height:28px;display:flex;align-items:center}
+textarea{width:100%;min-height:220px;margin-top:8px;background:var(--field);color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:8px;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace}
+.err{color:var(--serious);min-height:18px;margin-top:4px}
+.btns{display:flex;gap:8px}
+.btns button{flex:1;min-height:40px;border-radius:8px;border:1px solid var(--line2);background:var(--panel2);color:var(--ink);cursor:pointer}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-variant-numeric:tabular-nums}
+th,td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:right;font-weight:400}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink3)}
+#tip{position:fixed;z-index:10;pointer-events:none;background:var(--tipbg);box-shadow:var(--float);border:1px solid var(--line2);border-radius:8px;padding:7px 9px;color:var(--ink);display:none;white-space:nowrap}
+@media(max-width:1180px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.grid{grid-template-columns:minmax(0,1fr)}}
+@media(hover:none){.pad,.kk{display:none}}
+@media(max-width:700px){.top{position:static}.kpis{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px 8px 0}.grid{grid-template-columns:minmax(0,1fr);padding:8px}.stage{margin:8px 8px 0;height:80vh;min-height:560px}.event{display:none}.timeline{grid-template-columns:auto minmax(0,1fr)}.tl-time{grid-column:2;grid-row:1;justify-self:end}.track{grid-column:1/-1}.hint{display:none}.heatkey{bottom:auto;top:112px;width:200px}.nav{bottom:auto;top:112px}.nav .tilt,.nav .kb,.pad,.kk{display:none}.keys{display:none}.mk{display:none}.views{right:12px;top:104px}.phase{left:12px;right:12px;width:auto}.ph-next{display:none}.nav{top:156px}.heatkey{top:auto;bottom:190px}.clock b{font-size:20px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><ellipse cx="15" cy="15" rx="13" ry="6.5" fill="none" stroke="#338ced" stroke-width="2" transform="rotate(-24 15 15)"/><circle cx="15" cy="15" r="5" style="fill:var(--ink)"/><circle cx="26" cy="10" r="2.4" fill="#e76624"/></svg>
+      <b>OrbitKL</b><span>Digital twin control centre</span>
+    </div>
+    <div class="event">Replay · Coldplay, Music of the Spheres · TM Stadium Nasional, Bukit Jalil · 81,812 tickets · light rain</div>
+    <div class="spacer"></div>
+    <div class="seg" role="group" aria-label="Scenario">
+      <button id="mWithout" type="button" aria-pressed="false">Without OrbitKL</button>
+      <button id="mWith" type="button" aria-pressed="true">With OrbitKL</button>
+    </div>
+    <button class="theme" id="themeBtn" type="button" aria-label="Switch to dark theme" title="Switch to dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="themeIcon" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+    <div class="clock"><b id="clock">23:05</b><span>Wed 22 Nov 2023 · replay</span></div>
+  </header>
+
+  <section class="stage" aria-label="3D digital twin of KL Sports City">
+      <div id="three"></div>
+      <div class="loading" id="loading">Loading map data…</div>
+      <div class="views" id="views"></div>
+      <div class="phase" id="phase">
+        <div class="ph-top"><span class="ph-dot" aria-hidden="true"></span><b id="phName" aria-live="polite">–</b><span class="ph-in" id="phIn"></span></div>
+        <div class="ph-sub" id="phSub"></div>
+        <div class="ph-bar" aria-hidden="true"><i id="phBar"></i></div>
+        <div class="ph-next" id="phNext"></div>
+      </div>
+      <div class="hint">Drag to move · right-drag or Shift-drag to rotate and tilt · scroll to zoom · double-click to zoom in</div>
+      <div class="nav" id="nav" aria-label="Map navigation">
+        <div class="toprow">
+        <div class="pad" role="group" aria-label="Move the map">
+          <button type="button" data-hold="fwd" aria-label="Move forward" aria-keyshortcuts="W" style="grid-area:w">W</button>
+          <button type="button" data-hold="left" aria-label="Move left" aria-keyshortcuts="A" style="grid-area:a">A</button>
+          <button type="button" data-hold="back" aria-label="Move back" aria-keyshortcuts="S" style="grid-area:s">S</button>
+          <button type="button" data-hold="right" aria-label="Move right" aria-keyshortcuts="D" style="grid-area:d">D</button>
+        </div>
+        <button class="compass" id="compass" type="button" aria-label="Compass: click to face north, drag to rotate" aria-keyshortcuts="N"><svg viewBox="0 0 40 40" aria-hidden="true"><g id="needle"><path d="M20 5 L25 20 L15 20Z" fill="#dc3c3d"/><path d="M20 35 L25 20 L15 20Z" fill="#a6afbb"/><text x="20" y="4.4" text-anchor="middle" font-size="6.5" font-weight="600" style="fill:var(--ink)" font-family="Inter,system-ui,sans-serif">N</text></g><circle cx="20" cy="20" r="2" fill="#0a0c10"/></svg><kbd class="kk" aria-hidden="true">N</kbd></button>
+        </div>
+        <div class="grp row">
+          <button type="button" data-hold="rotL" aria-label="Rotate left" aria-keyshortcuts="Q"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 3v4h4"/></svg><kbd class="kk" aria-hidden="true">Q</kbd></button>
+          <button type="button" data-hold="rotR" aria-label="Rotate right" aria-keyshortcuts="E"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 3v4h-4"/></svg><kbd class="kk" aria-hidden="true">E</kbd></button>
+        </div>
+        <div class="tilt" title="Tilt">
+          <button type="button" data-hold="tiltUp" aria-label="Tilt towards the horizon" aria-keyshortcuts="R" style="width:32px;height:22px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg><kbd class="kk" aria-hidden="true">R</kbd></button>
+          <input id="tiltR" type="range" min="0" max="80" step="1" value="45" aria-label="Tilt angle (0° looks straight down)">
+          <button type="button" data-hold="tiltDn" aria-label="Tilt towards top-down" aria-keyshortcuts="F" style="width:32px;height:22px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><kbd class="kk" aria-hidden="true">F</kbd></button>
+          <span id="navread" title="Tilt angle">45°</span>
+        </div>
+        <div class="grp">
+          <button type="button" data-hold="zIn" aria-label="Zoom in" aria-keyshortcuts="+"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><kbd class="kk" aria-hidden="true">+</kbd></button>
+          <button type="button" data-hold="zOut" aria-label="Zoom out" aria-keyshortcuts="-"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><kbd class="kk" aria-hidden="true">−</kbd></button>
+        </div>
+        <div class="grp">
+          <button type="button" id="heatBtn" aria-pressed="true" aria-label="Show the congestion heatmap" aria-keyshortcuts="H" title="Congestion heatmap (H)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.4 1.2-3.7 2.3-4.8C9.6 10 10 11.4 11 12c.4-3.3-.2-6 1-9z"/></svg><kbd class="kk" aria-hidden="true">H</kbd></button>
+          <button type="button" id="twoD" aria-pressed="false" aria-keyshortcuts="T" aria-label="Switch between 3D and a flat top-down view" style="font-weight:600;font-size:12px"><span id="twoDTxt">2D</span><kbd class="kk" aria-hidden="true">T</kbd></button>
+          <button type="button" id="spin" aria-pressed="true" aria-label="Slow rotation when idle" aria-keyshortcuts="O" title="Idle rotation (O)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/><path d="M18 9l2 3 2-3"/></svg><kbd class="kk" aria-hidden="true">O</kbd></button>
+          <button type="button" class="kb" id="keysBtn" aria-expanded="false" aria-controls="keys" aria-label="Show mouse and keyboard controls" style="font-weight:600">?</button>
+        </div>
+      </div>
+      <div class="heatkey" id="heatKey" role="group" aria-label="Congestion heatmap legend">
+        <b>Congestion heatmap</b>
+        <div class="hbar" aria-hidden="true"></div>
+        <div class="hlab"><span style="left:18.75%">Busy</span><span style="left:43.75%">Crowded</span><span style="left:68.75%">Critical</span></div>
+        <div class="hsub">Walkways: people per m² · roads: traffic vs capacity</div>
+        <div class="hsub" id="heatPeak" hidden>–</div>
+      </div>
+      <div class="keys" id="keys" hidden>
+        <button type="button" class="x" id="keysClose" aria-label="Close map controls">×</button>
+        <h3>Map controls</h3>
+        <dl>
+          <dt>Left-drag</dt><dd>Move the map</dd>
+          <dt>Right-drag</dt><dd>Rotate (left/right) and tilt (up/down)</dd>
+          <dt>Shift + drag</dt><dd>Rotate and tilt on a trackpad</dd>
+          <dt>Alt + drag</dt><dd>Raise or lower the camera</dd>
+          <dt>Middle-drag, scroll</dt><dd>Zoom towards the cursor</dd>
+          <dt>Double-click</dt><dd>Zoom in on that spot</dd>
+          <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / arrows</dt><dd>Move</dd>
+          <dt><kbd>Q</kbd> <kbd>E</kbd></dt><dd>Rotate</dd>
+          <dt><kbd>R</kbd> <kbd>F</kbd></dt><dd>Tilt</dd>
+          <dt><kbd>+</kbd> <kbd>−</kbd></dt><dd>Zoom</dd>
+          <dt><kbd>N</kbd> · <kbd>T</kbd></dt><dd>Face north · 2D/3D</dd>
+          <dt><kbd>U</kbd></dt><dd>Back to the overview</dd>
+          <dt><kbd>H</kbd> · <kbd>O</kbd></dt><dd>Heatmap on/off · idle rotation</dd>
+          <dt><kbd>PgUp</kbd> <kbd>PgDn</kbd></dt><dd>Raise or lower the camera</dd>
+          <dt><kbd>Space</kbd></dt><dd>Play or pause the timeline</dd>
+          <dt><kbd>Z</kbd> · <kbd>X</kbd></dt><dd>Hold to move the timeline forward · back</dd>
+          <dt>Drag ↺ ↻ · + −</dt><dd>Rotate · zoom (scroll on + − zooms too)</dd>
+          <dt>Two fingers</dt><dd>Pinch to zoom, drag to rotate and tilt</dd>
+          <dt>Rings</dt><dd>Stations and hubs: queue against capacity. Car parks: how full. Gates, bus stops, walk-outs: crowding around them</dd>
+        </dl>
+      </div>
+      <div class="timeline">
+        <button class="play" id="play" type="button" aria-label="Pause"></button>
+        <div class="track">
+          <div id="marks"></div>
+          <input id="time" type="range" min="0" max="660" step="1" value="485" aria-label="Simulation time" aria-keyshortcuts="Z X" title="Hold Z to go forward, X to go back">
+          <div class="ticks" id="ticks" aria-hidden="true"></div>
+        </div>
+        <div class="tl-time" id="tlTime">23:05</div>
+        <div class="foot">Map © OpenStreetMap (ODbL) · rail totals for the night: data.gov.my</div>
+      </div>
+    </section>
+  <button class="more" id="more" type="button">Scroll down for station loads, release plan and data <span class="arr" aria-hidden="true">↓</span></button>
+
+  <section class="kpis" id="details" aria-label="Key figures">
+    <div class="kpi"><span>In the precinct</span><b id="kPre">–</b><em id="kPreS">inside, queueing and waiting to drive out</em></div>
+    <div class="kpi"><span>Inside the stadium</span><b id="kIn">–</b><em id="kInS"></em></div>
+    <div class="kpi"><span>Longest wait now</span><b id="kWait">–</b><em id="kWaitS"></em></div>
+    <div class="kpi"><span>Missed train connections</span><b id="kRisk">–</b><em id="kRiskS"></em></div>
+    <div class="kpi"><span>Precinct cleared at</span><b id="kClr">–</b><em id="kClrS"></em></div>
+  </section>
+
+  <main class="grid">
+    <aside class="col" aria-label="Load at each destination">
+      <div class="legend" id="chartLegend"></div>
+      <div id="cards"></div>
+      <div class="ctx">
+      <section class="card" id="pnr">
+        <h2>Park N' Ride <span class="muted">Rapid KL</span></h2>
+        <div class="muted">Rapid KL asks drivers to leave the car at a station on the Sri Petaling, Ampang or MRT Putrajaya Line and ride the train in. These fans are already inside this night's LRT numbers; the simulation does not count them separately.</div>
+        <div class="split">
+          <button type="button" data-fly="pnr-sp"><span class="dot" style="background:#5aa8ff"></span><b>P</b><span>Sri Petaling</span><span class="v">bays not published</span></button>
+          <button type="button" data-fly="pnr-west"><span class="dot" style="background:#5aa8ff"></span><b>P</b><span>Awan Besar</span><span class="v">193 bays</span></button>
+          <button type="button" data-fly="pnr-west"><span class="dot" style="background:#5aa8ff"></span><b>P</b><span>Muhibbah</span><span class="v">230 bays</span></button>
+          <button type="button" data-fly="pnr-west"><span class="dot" style="background:#5aa8ff"></span><b>P</b><span>Kinrara BK5</span><span class="v">176 bays</span></button>
+          <button type="button" data-fly="pnr-west"><span class="dot" style="background:#5aa8ff"></span><b>P</b><span>IOI Puchong Jaya</span><span class="v">464 bays</span></button>
+          <button type="button" data-fly="pnr-west"><span class="dot" style="background:#5aa8ff"></span><b>P</b><span>Putra Heights</span><span class="v">452 bays</span></button>
+          <div class="note">MRT Putrajaya Line: 5,878 bays across 17 stations. Live bay counts are in the MyRapid PULSE app on concert days.</div>
+        </div>
+        <div class="muted" style="margin-top:6px">Bays: <a href="https://en.wikipedia.org/wiki/Awan_Besar_LRT_station" target="_blank" rel="noopener" style="color:var(--ink2)">Awan Besar</a> · <a href="https://mrt.com.my/lrt_sri_petaling/Muhibbah.htm" target="_blank" rel="noopener" style="color:var(--ink2)">Muhibbah</a> · <a href="https://mrt.com.my/lrt_sri_petaling/Kinrara_BK5.htm" target="_blank" rel="noopener" style="color:var(--ink2)">Kinrara BK5</a> · <a href="https://www.malaymail.com/news/malaysia/2016/07/25/prasarana-to-increase-parking-bays-for-lrt-network/1168471" target="_blank" rel="noopener" style="color:var(--ink2)">IOI Puchong Jaya (2016)</a> · <a href="https://mrt.com.my/lrt_sri_petaling/Putra_Heights.htm" target="_blank" rel="noopener" style="color:var(--ink2)">Putra Heights</a> · <a href="https://myrapid.com.my/bus-train/rapid-kl/mrt-putrajaya-line" target="_blank" rel="noopener" style="color:var(--ink2)">MRT Putrajaya Line</a></div>
+      </section>
+      <section class="card">
+        <h2>Schools and campuses nearby <span class="muted">from OSM</span></h2>
+        <div class="rows" id="schools" style="display:grid;gap:5px"></div>
+        <div class="muted" style="margin-top:6px">Straight-line distance from the stadium centre.</div>
+      </section>
+      <section class="card">
+        <h2>Ticket travel survey <span class="muted">simulated · LRT measured</span></h2>
+        <div id="survey" style="display:grid;gap:5px"></div>
+      </section>
+      </div>
+      <details class="card">
+        <summary>Load your own scenario (JSON)</summary>
+        <textarea id="scn" spellcheck="false" aria-label="Scenario JSON"></textarea>
+        <div class="err" id="scnErr" role="status"></div>
+        <div class="btns"><button id="scnApply" type="button">Apply</button><button id="scnReset" type="button">Reset</button></div>
+        <table id="sumTable"></table>
+      </details>
+    </aside>
+
+    <aside class="col" aria-label="Plan and context">
+      <section class="card">
+        <h2>Release plan <span class="state" id="planState"></span></h2>
+        <div id="planBody"></div>
+        <button class="btn" id="approve" type="button">Approve plan</button>
+      </section>
+      <section class="card">
+        <h2>Real night check <span class="muted">data.gov.my</span></h2>
+        <div id="real" style="display:grid;gap:5px"></div>
+      </section>
+    </aside>
+  </main>
+</div>
+<div id="tip" role="tooltip"></div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const fmt = n => Math.round(n).toLocaleString('en-US');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad = n => String(n).padStart(2, '0');
+const hh = t => { const m = 15 * 60 + Math.round(t); return pad(Math.floor(m / 60) % 24) + ':' + pad(m % 60); };
+const T = 660;
+const KEYS = ['bj', 'sp', 'hub', 'eh'];
+const toT = s => { let [h, m] = s.split(':').map(Number); if (h < 12) h += 24; return (h * 60 + m) - 15 * 60; };
+const gauss = (t, mu, sd) => Math.exp(-((t - mu) ** 2) / (2 * sd * sd));
+function norm(a) { const s = a.reduce((x, y) => x + y, 0) || 1; return a.map(v => v / s); }
+/* natural minute-to-minute variation: smooth waves plus a little jitter, seeded so every run is the same */
+function wobble(seed, amp) {
+  let s = seed >>> 0; const r = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+  const ph = [r() * 6.283, r() * 6.283, r() * 6.283], per = [9 + r() * 6, 4 + r() * 3, 23 + r() * 10];
+  return Array.from({length: T + 1}, (_, t) => 1 + amp * (0.45 * Math.sin(6.283 * t / per[0] + ph[0]) + 0.3 * Math.sin(6.283 * t / per[1] + ph[1]) + 0.25 * Math.sin(6.283 * t / per[2] + ph[2]) + 0.35 * (r() * 2 - 1)));
+}
+
+function simulate(P) {
+  const tm = {open: toT(P.times.gatesOpen), start: toT(P.times.showStart), end: toT(P.times.showEnd), last: toT(P.times.lastTrain)};
+  const att = P.tickets * (1 - P.noShow);
+  const ms0 = P.modeShare;
+  const wA = wobble(11, 0.22), wD = wobble(29, 0.16);
+  const mix = (a, b, f) => { const A = norm(a), B = norm(b); return A.map((v, i) => v * (1 - f) + B[i] * f); };
+  const late = Array.from({length: T + 1}, (_, t) => t >= tm.start && t < tm.start + 50 ? wA[t] : 0);
+  const arr = mix(Array.from({length: T + 1}, (_, t) => t > tm.start + 20 ? 0 : (0.07 * gauss(t, tm.open - 40, 40) + 0.93 * gauss(t, tm.start - 70, 42)) * wA[t]), late, 0.02).map(v => v * att);
+  const dlTrans = Object.values(P.lrtTransfer);
+  const deadlines = [toT('23:30'), toT('00:00'), tm.last];
+  const early = t => 0.05 * gauss(t, tm.end - 25, 10);
+  const trickle = Array.from({length: T + 1}, (_, t) => t > tm.start + 20 && t < tm.end - 10 ? wD[t] * (0.6 + 0.4 * (t - tm.start) / (tm.end - tm.start)) : 0);
+  const leave = a => mix(a, trickle, 0.02);
+  const lead = t => t < tm.start + 20;
+  const prof = {
+    without: leave(Array.from({length: T + 1}, (_, t) => lead(t) ? 0 : (early(t) + 0.95 * gauss(t, tm.end + 8, 9)) * wD[t])),
+    with: leave(Array.from({length: T + 1}, (_, t) => lead(t) ? 0 : (early(t) + P.waveShare.reduce((s, w, i) => s + w * gauss(t, tm.end + P.waves[i] + 3, 3.5), 0)) * wD[t]))
+  };
+  const classProf = {
+    without: [prof.without, prof.without, prof.without],
+    with: [
+      leave(Array.from({length: T + 1}, (_, t) => lead(t) ? 0 : (early(t) * 0.4 + gauss(t, tm.end + P.waves[0] + 3, 3.5)) * wD[t])),
+      leave(Array.from({length: T + 1}, (_, t) => lead(t) ? 0 : (early(t) * 0.4 + 0.5 * gauss(t, tm.end + P.waves[0] + 3, 3.5) + 0.5 * gauss(t, tm.end + P.waves[1] + 3, 3.5)) * wD[t])),
+      leave(Array.from({length: T + 1}, (_, t) => lead(t) ? 0 : (early(t) + P.waveShare.slice(1).reduce((s, w, i) => s + w * gauss(t, tm.end + P.waves[i + 1] + 3, 3.5), 0)) * wD[t]))
+    ]
+  };
+  /* gates */
+  const gateCap = P.gateRate * 5;
+  let gq = 0, adm = 0;
+  const gateQ = [], admitted = [];
+  for (let t = 0; t <= T; t++) {
+    gq += arr[t];
+    const a = t >= tm.open ? Math.min(gq, gateCap) : 0;
+    gq -= a; adm += a; gateQ.push(gq); admitted.push(adm);
+  }
+  /* background traffic on the same roads (share of road capacity): office rush and school dismissals */
+  const B = P.background || {};
+  const offPk = toT(B.officePeak || '18:00'), offL = B.officeLoad != null ? B.officeLoad : 0.6;
+  const schEnds = (B.schoolEnds || ['17:20', '18:20']).map(toT), schL = B.schoolLoad != null ? B.schoolLoad : 0.35;
+  const base = t => 0.08 * (t < toT('22:00') ? 1 : Math.max(0.25, 1 - (t - toT('22:00')) / 120));
+  const bg = {
+    office: Array.from({length: T + 1}, (_, t) => base(t) + offL * gauss(t, offPk, 50)),
+    school: Array.from({length: T + 1}, (_, t) => schL * Math.max(...schEnds.map(e => gauss(t, e + 10, 15))))
+  };
+  /* there is always someone about; a little less late at night */
+  const lateF = t => t < toT('22:00') ? 1 : Math.max(0.25, 1 - (t - toT('22:00')) / 180);
+  const about = (seed, lo, hi) => { const w = wobble(seed, 0.35); return Array.from({length: T + 1}, (_, t) => Math.max(1, (lo + (hi - lo) * lateF(t)) * w[t])); };
+  { const g = about(59, 4, 14); for (let t = 0; t <= T; t++) gateQ[t] += g[t]; }   /* stewards and stragglers at the gates */
+  const out = {tm, att, arr, gateQ, admitted, deadlines, bg, modes: {}};
+  for (const m of ['without', 'with']) {
+    const d = prof[m];
+    const ms = {...ms0};
+    if (m === 'with' && P.shuttleShift) { const sft = Math.min(ms['LRT'], P.shuttleShift); ms['LRT'] -= sft; ms['Shuttle & bus'] += sft; }
+    let exCum = 0;
+    const inside = [], exits = [];
+    for (let t = 0; t <= T; t++) { exCum += att * d[t]; exits.push(att * d[t]); inside.push(Math.max(0, admitted[t] - exCum)); }
+    const R = att * ms['LRT'];
+    const res = {inside, exits, dep: {}};
+    let missed = 0, stranded = 0;
+    const risk = new Array(T + 1).fill(0);
+    /* Bukit Jalil (SP17) and Sri Petaling (SP18) share the same trains. City-bound trains (to Sentul Timur) reach
+       Sri Petaling first; trains to Putra Heights reach Bukit Jalil first. The second station only gets the space left.
+       Trains every 4 min in the evening peak, 6 min during the show and 4 min for the post-concert special service.
+       Train size comes from the line's design capacity of 24,000 passengers an hour to Bukit Jalil (1,200 per train every 3 min). */
+    const Ln = P.line || {};
+    const trainCap = Ln.trainCap || 1200, cityDirect = Ln.cityShareDirect != null ? Ln.cityShareDirect : 0.5;
+    const headway = t => t < toT('20:00') ? 4 : t < tm.end - 30 ? 6 : 4;
+    /* how full trains already are when they get here, from riders further along the line */
+    const loadOn = {N: t => 0.08 + 0.10 * gauss(t, toT('18:30'), 60), S: t => 0.12 + 0.45 * gauss(t, toT('18:15'), 55)};
+    const ST = ['bj', 'sp'], DIRS = ['N', 'S'], order = {N: ['sp', 'bj'], S: ['bj', 'sp']};
+    const dirShare = c => c < 2 ? {N: 1, S: 0} : {N: cityDirect, S: 1 - cityDirect};
+    const st = {};
+    for (const k of ST) st[k] = {
+      node: P.nodes[k], split: {N: (P.lrtSplit[m].N || P.lrtSplit[m])[k] || 0, S: (P.lrtSplit[m].S || P.lrtSplit[m])[k] || 0}, q: {N: [0, 0, 0], S: [0, 0, 0]}, qc: {N: 0, S: 0}, passed: [false, false, false],
+      A: [], Q: [], W: [], dep: [], EQ: [], QC: [], rate: {N: trainCap / 4, S: trainCap / 4}, inbound: 0, eq: 0, joined: {N: [], S: []}, boarded: {N: [], S: []}, jn: {N: 0, S: 0}, bd: {N: 0, S: 0},
+      /* arriving fans leave the platform through escalators and faregates at a limited rate */
+      egress: P.nodes[k].egress || (k === 'bj' ? 240 : 200), inShare: k === 'bj' ? 0.92 : 0.08,
+      commute: (() => {
+        /* everyday riders boarding here, scaled to a normal day's departures from data.gov.my when given */
+        const rawC = t => (k === 'bj' ? 3 : 9) + (k === 'bj' ? 9 : 18) * gauss(t, toT('18:15'), 50);
+        const CM = P.commuters || {};
+        let cScale = 1;
+        if (CM[k]) { let s = 0; for (let t = 0; t <= T; t++) s += rawC(t) * wA[(t + 5) % (T + 1)]; cScale = CM[k] * (CM.eveningShare != null ? CM.eveningShare : 0.45) / s; }
+        return t => rawC(t) * cScale;
+      })()
+    };
+    let nextTrain = 1;
+    for (let t = 0; t <= T; t++) {
+      const train = t >= nextTrain && t <= tm.last, h = headway(t);
+      if (train) nextTrain = t + h;
+      for (const k of ST) {
+        const s = st[k]; let aTot = 0, dTot = 0;
+        const cm = s.commute(t) * wA[(t + 5) % (T + 1)]; s.qc.N += cm / 2; s.qc.S += cm / 2; s.jn = {N: cm / 2, S: cm / 2}; s.bd = {N: 0, S: 0};
+        s.inbound += arr[t] * ms['LRT'] * s.inShare;
+        for (let c = 0; c < 3; c++) {
+          const ta = t - s.node.walk;
+          const ds = dirShare(c);
+          for (const d of DIRS) {
+            const share = R * s.split[d] * dlTrans[c] * ds[d], ad = ta >= 0 ? share * classProf[m][c][ta] : 0;
+            dTot += share * classProf[m][c][t]; aTot += ad; s.jn[d] += ad;
+            if (!ad) continue;
+            if (s.passed[c] && c < 2) { missed += ad; risk[t] += ad; s.q[d][2] += ad; } else s.q[d][c] += ad;
+          }
+        }
+        for (let c = 0; c < 2; c++) if (!s.passed[c] && t >= deadlines[c]) {
+          s.passed[c] = true;
+          for (const d of DIRS) { missed += s.q[d][c]; risk[t] += s.q[d][c]; s.q[d][2] += s.q[d][c]; s.q[d][c] = 0; }
+        }
+        if (train) { s.eq += s.inbound; s.inbound = 0; }
+        s.eq = Math.max(0, s.eq - s.egress);
+        s.aT = aTot; s.dT = dTot;
+      }
+      /* people also have to get down the stairs and escalators to each platform between trains (one platform per direction) */
+      const reach = {};
+      if (train) for (const k of ST) { const per = (st[k].node.svc || (k === 'bj' ? 350 : 300)) * h; reach[k] = {N: per, S: per}; }
+      if (train) for (const d of DIRS) {
+        let space = trainCap * (1 - loadOn[d](t));
+        for (const k of order[d]) {
+          const s = st[k], q = s.q[d];
+          let can = Math.min(space, reach[k][d]);
+          const start = can;
+          s.rate[d] = 0.5 * s.rate[d] + 0.5 * can / h;
+          { const b = Math.min(s.qc[d], can); s.qc[d] -= b; can -= b; }
+          const tot = q[0] + q[1] + q[2];
+          if (m === 'with') { for (let c = 0; c < 3 && can > 0; c++) { const b = Math.min(q[c], can); q[c] -= b; can -= b; } }
+          else if (tot > 0) { const f = Math.min(1, can / tot); for (let c = 0; c < 3; c++) q[c] -= q[c] * f; can -= tot * f; }
+          space -= start - can; s.bd[d] += start - can;
+        }
+      }
+      for (const k of ST) {
+        const s = st[k];
+        if (t > tm.last) s.qc.N = s.qc.S = 0;
+        const left = d => s.q[d][0] + s.q[d][1] + s.q[d][2];
+        if (t === tm.last) { const l = left('N') + left('S'); stranded += l; risk[t] += l; }
+        const qcs = s.qc.N + s.qc.S;
+        const w = Math.max(...DIRS.map(d => (left(d) + s.qc[d]) / Math.max(10, s.rate[d])));
+        s.A.push(s.aT); s.Q.push(left('N') + left('S') + qcs + s.eq); s.W.push(Math.min(180, w)); s.dep.push(s.dT); s.EQ.push(s.eq); s.QC.push(qcs);
+        for (const d of DIRS) { s.joined[d].push(s.jn[d]); s.boarded[d].push(s.bd[d]); }
+      }
+    }
+    /* wait = how long someone who joins the queue now stands there before everyone ahead of them has boarded;
+       worked out for each direction, and the card shows the longer of the two */
+    for (const k of ST) {
+      const s = st[k];
+      const waitDir = d => {
+        const out = [], cj = [], cb = []; let a = 0, b = 0;
+        for (let t = 0; t <= T; t++) { a += s.joined[d][t]; b += s.boarded[d][t]; cj.push(a); cb.push(b); }
+        let j = 0;
+        for (let t = 0; t <= T; t++) {
+          if (t > tm.last) { out.push(0); continue; }
+          while (j <= T && cb[j] < cj[t] - 0.5) j++;
+          j = Math.max(j, t);
+          out.push(j > tm.last ? tm.last - t : j - t);
+        }
+        return out;
+      };
+      const wN = waitDir('N'), wS = waitDir('S');
+      for (let t = 0; t <= T; t++) s.W[t] = Math.max(wN[t], wS[t]);
+      res[k] = {A: s.A, Q: s.Q, W: s.W, EQ: s.EQ, QC: s.QC, peak: Math.max(...s.Q), maxW: Math.max(...s.W)}; res.dep[k] = s.dep;
+    }
+    let acc = 0;
+    res.risk = risk.map(v => (acc += v));
+    res.missed = missed; res.stranded = stranded;
+    for (const k of ['hub', 'eh']) {
+      const node = P.nodes[k], V = att * (k === 'hub' ? ms['Shuttle & bus'] : ms['E-hailing']), svc = node.svc[m];
+      let q = 0; const A = [], Q = [], W = [], S = [], dep = [];
+      /* before the show, arriving fans are dropped off here and walk on: buses unload every 2 min, cars every minute */
+      const inMode = k === 'hub' ? ms0['Shuttle & bus'] : ms0['E-hailing'], batch = k === 'hub' ? 2 : 1;
+      let drop = 0, dwell = 0;
+      for (let t = 0; t <= T; t++) {
+        drop += arr[t] * inMode;
+        if (t % batch === 0) { dwell = drop * (k === 'hub' ? 1.6 : 1); drop = 0; } else dwell *= 0.45;
+        const ta = t - node.walk, a = ta >= 0 ? V * d[ta] : 0;
+        const s = Math.min(q + a, svc); q = q + a - s;
+        let pipe = 0; for (let j = 0; j < 5 && t - j >= 0; j++) pipe += S[t - j] !== undefined ? S[t - j] : s;
+        A.push(a); Q.push(q + pipe + dwell); W.push(q / svc + (s > 0 ? 2.5 : 0)); S.push(s); dep.push(V * d[t]);
+      }
+      res[k] = {A, Q, W, S, peak: Math.max(...Q), maxW: Math.max(...W)};
+      res.dep[k] = dep;
+    }
+    const people = att * ms['Car'], pp = 2.4;
+    let cq = 0; const CQ = [], load = [], OUT = [];
+    for (let t = 0; t <= T; t++) {
+      const ta = t - 6, a = ta >= 0 ? people * d[ta] / pp : 0;
+      cq += a; const out2 = Math.min(cq, P.carExit[m]); cq -= out2;
+      const arrive = arr[t] * (ms0['Car'] / pp + ms0['E-hailing'] / 1.8 + ms0['Shuttle & bus'] / 40);
+      const leave = out2;
+      CQ.push(cq); load.push((arrive + leave) / P.roadCap); OUT.push(out2);
+    }
+    res.car = {Q: CQ, peak: Math.max(...CQ), load};
+    /* parking: arriving drivers fill the on-site car parks in proportion to the free lots; once they are full the rest park
+       off-site (MRANTI Park, Park & Ride, the roadside). Leaving cars empty every lot in proportion to what is parked there. */
+    const CPK = (P.carParks || []).filter(c => c.lots > 0), lots = CPK.map(c => m === 'with' && c.hubInPlan ? 0 : c.lots);
+    const occ = CPK.map(() => []), offsite = [], onsite = [];
+    let o = CPK.map(() => 0), ov = 0;
+    for (let t = 0; t <= T; t++) {
+      let rem = arr[t] * ms0['Car'] / pp;
+      const free = lots.reduce((s, l, i) => s + Math.max(0, l - o[i]), 0);
+      if (free > 0) { const put = Math.min(rem, free); o = o.map((v, i) => v + put * Math.max(0, lots[i] - v) / free); rem -= put; }
+      ov += rem;
+      const tot = o.reduce((s, v) => s + v, 0) + ov;
+      if (tot > 0) { const k = Math.min(1, OUT[t] / tot); o = o.map(v => v * (1 - k)); ov *= 1 - k; }
+      o.forEach((v, i) => occ[i].push(v)); offsite.push(ov); onsite.push(o.reduce((s, v) => s + v, 0));
+    }
+    res.parks = {ids: CPK.map(c => c.id), lots, occ, offsite, onsite, total: lots.reduce((s, l) => s + l, 0)};
+    res.ms = ms;
+    res.dep.car = Array.from({length: T + 1}, (_, t) => people * d[t]);
+    res.dep.walk = Array.from({length: T + 1}, (_, t) => att * ms['Walk'] * d[t]);
+    const precinct = [];
+    for (let t = 0; t <= T; t++) precinct.push(inside[t] + gateQ[t] + res.bj.Q[t] - res.bj.QC[t] + res.sp.Q[t] - res.sp.QC[t] + res.hub.Q[t] + res.eh.Q[t] + res.car.Q[t] * pp);
+    res.precinct = precinct;
+    let cleared = T;
+    for (let t = tm.end + 20; t <= T; t++) if (precinct[t] < 300) { cleared = t; break; }
+    res.cleared = cleared;
+    /* nobody there is never quite true: station staff and passers-by, marshals and drivers at the shuttle hub, shoppers
+       calling cars at Endah Parade, the crew in the stadium, staff and vendor cars in the car parks, a few cars always on
+       the roadside. Added after the clear-out time is worked out, which counts fans only. */
+    const amb = {bj: about(41, 4, 18), sp: about(43, 5, 22), hub: about(47, 3, 10), eh: about(53, 5, 30)};
+    for (const k in amb) { res[k].Q = res[k].Q.map((v, t) => v + amb[k][t]); res[k].peak = Math.max(...res[k].Q); }
+    const crew = Array.from({length: T + 1}, (_, t) => Math.round((t < tm.end + 30 ? 1500 : 800) * (1 + 0.05 * (wA[t] - 1))));
+    res.inside = res.inside.map((v, t) => v + crew[t]);
+    res.precinct = res.precinct.map((v, t) => v + crew[t] + amb.bj[t] + amb.sp[t] + amb.hub[t] + amb.eh[t]);
+    {
+      const PK = res.parks, road = about(61, 12, 40);
+      PK.occ = PK.occ.map((a, i) => a.map(v => Math.min(PK.lots[i], v + Math.round(PK.lots[i] * 0.03))));
+      PK.onsite = PK.onsite.map((_, t) => PK.occ.reduce((s, a) => s + a[t], 0));
+      PK.offsite = PK.offsite.map((v, t) => v + road[t]);
+    }
+    out.modes[m] = res;
+  }
+  return out;
+}
+
+
+
+const SAMPLE = {
+  tickets: 81812, noShow: 0.05, answered: 0.61, flexible: 0.44,
+  times: {gatesOpen: "17:00", showStart: "21:00", showEnd: "23:00", lastTrain: "01:00"},
+  modeShare: {"LRT": 0.436, "Shuttle & bus": 0.1462, "E-hailing": 0.188, "Car": 0.1776, "Walk": 0.0522},
+  lrtTransfer: {"Kelana Jaya, Monorail or MRT Kajang (board by 23:30)": 0.18, "Ampang Line or MRT Putrajaya (board by 00:00)": 0.22, "Direct on Sri Petaling Line (board by 01:00)": 0.60},
+  gateRate: 95,
+  nodes: {
+    bj: {name: "Bukit Jalil LRT", svc: 350, cap: 6000, walk: 8},
+    sp: {name: "Sri Petaling LRT", svc: 300, cap: 4000, walk: 14},
+    hub: {name: "Event shuttle hub", svc: {without: 110, with: 260}, cap: 2500, walk: 5},
+    eh: {name: "E-hailing hub, Endah Parade", svc: {without: 110, with: 170}, cap: 3000, walk: 14}
+  },
+  carExit: {without: 80, with: 80}, roadCap: 110, shuttleShift: 0.06,
+  background: {officePeak: "18:00", officeLoad: 0.6, schoolEnds: ["17:20", "18:20"], schoolLoad: 0.35},
+  line: {trainCap: 1200, cityShareDirect: 0.5},
+  lrtSplit: {without: {bj: 0.9257, sp: 0.0743}, with: {N: {bj: 0.8, sp: 0.2}, S: {bj: 1, sp: 0}}},
+  commuters: {bj: 2650, sp: 1204, eveningShare: 0.45},
+  carParks: [{id: "A", lots: 150, hubInPlan: true}, {id: "B", lots: 907}, {id: "C", lots: 1020}, {id: "D", lots: 147}, {id: "E", lots: 700}, {id: "F", lots: 0}],
+  waves: [0, 15, 30, 45, 60], waveShare: [0.26, 0.22, 0.2, 0.17, 0.15],
+  destinations: {"KL city & KL Sentral": 0.26, "Cheras": 0.15, "Puchong": 0.13, "Petaling Jaya": 0.11, "Elsewhere": 0.35}
+};
+
+/* What data.gov.my shows for the night: trips starting at each nearby station that day (not ending at Bukit Jalil),
+   against the median of the four weeks around it. Daily data: it fixes how many people, not what time. */
+const REAL_NIGHT = {
+  date: 'Wed 22 Nov 2023', railExits: 34465,
+  stations: [
+    {station: 'Bukit Jalil', night: 34017, normal: 2650, extra: 31367},
+    {station: 'Sri Petaling', night: 3723, normal: 1204, extra: 2518},
+    {station: 'Sungai Besi', night: 892, normal: 679, extra: 212},
+    {station: 'Awan Besar', night: 2074, normal: 1880, extra: 194},
+    {station: 'Alam Sutera', night: 1224, normal: 1118, extra: 106},
+    {station: 'Muhibbah', night: 1577, normal: 1508, extra: 68},
+    {station: 'Bandar Tasik Selatan', night: 4378, normal: 4548, extra: 0}
+  ],
+  sources: [
+    {label: 'data.gov.my Rapid Rail OD', url: 'https://data.gov.my/data-catalogue/ridership_od_rapidrail_daily'},
+    {label: 'theSun: 81,812 tickets', url: 'https://thesun.my/style-life/going-viral/coldplay-s-concert-at-bukit-jalil-stadium-grossed-rm519-million-from-81812-tickets-sold-in-one-night-their-most-attended-concert-ever-PE12077822'},
+    {label: 'The Star: over 75,000 fans', url: 'https://www.thestar.com.my/lifestyle/entertainment/2023/11/23/coldplay-thrills-over-75000-fans-at-kl-concert-chris-martin-recites-pantun-in-bahasa-malaysia'},
+    {label: 'Live Nation: 9pm start', url: 'https://www.livenation.my/coldplay-kl-eventguide'}
+  ]
+};
+
+const COLORS = {bj: '#338ced', sp: '#e76624', hub: '#00a888', eh: '#9887ef', car: '#d28e05', gate: '#a6afbb'};
+const EXIT = {
+  without: Object.fromEntries(['bj','sp','hub','eh','cpB','cpC','cpD','cpE','wSW','wE'].map(k => [k, {A: .2, B: .2, C: .2, D: .2, E: .2}])),
+  with: {bj: {A: .5, B: .5}, sp: {A: 1}, hub: {A: .5, E: .5}, eh: {C: .7, B: .3}, cpB: {A: .5, E: .5}, cpC: {E: 1}, cpD: {D: 1}, cpE: {D: .4, C: .6}, wSW: {E: .5, D: .5}, wE: {C: 1}}
+};
+const CP_SHARE = {cpB: .327, cpC: .368, cpD: .053, cpE: .252}, W_SHARE = {wSW: .6, wE: .4};
+
+function status(o) {
+  if (o >= 1) return {label: 'Over capacity', bg: 'var(--crit)', ink: '#fff', hex: '#dc3c3d'};
+  if (o >= 0.85) return {label: 'Near capacity', bg: 'var(--serious)', ink: '#0b0b0b', hex: '#f18a59'};
+  if (o >= 0.6) return {label: 'Busy', bg: 'var(--warn)', ink: '#0b0b0b', hex: '#fbb315'};
+  return {label: 'Normal', bg: 'var(--good)', ink: '#fff', hex: '#0aac23'};
+}
+
+const PARK = o => o >= 0.995 ? {label: 'Full', bg: 'var(--crit)', ink: '#fff', hex: '#dc3c3d'}
+  : o >= 0.85 ? {label: 'Nearly full', bg: 'var(--serious)', ink: '#0b0b0b', hex: '#f18a59'}
+  : o >= 0.6 ? {label: 'Filling', bg: 'var(--warn)', ink: '#0b0b0b', hex: '#fbb315'}
+  : {label: 'Space', bg: 'var(--good)', ink: '#fff', hex: '#0aac23'};
+const OKL = window.OKL = {
+  P: JSON.parse(JSON.stringify(SAMPLE)), sim: null, data: null, geo: null, t: 485, mode: 'with', playing: true,
+  subs: [], on(fn) { this.subs.push(fn); }, fly: null, status, COLORS, EXIT, hh, T, CP_SHARE, PARK
+};
+let resolveReady; OKL.ready = new Promise(r => { resolveReady = r; });
+OKL.sim = simulate(OKL.P);
+/* the real sky over Bukit Jalil (3.055 N, 101.691 E, Malaysia time UTC+8) on the night shown:
+   sun from the NOAA low-precision formulas, moon from Meeus' short series; both good to well under a degree here */
+OKL.sky = (() => {
+  const D2R = Math.PI / 180, LAT = 3.055 * D2R, LON = 101.691;
+  const md = /(\d{1,2}) (\w{3}) (\d{4})/.exec((typeof REAL_NIGHT !== 'undefined' && REAL_NIGHT.date) || '22 Nov 2023');
+  const mon = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].indexOf(md[2]);
+  const t0 = Date.UTC(+md[3], mon, +md[1], 15 - 8, 0);   /* t = 0 is 15:00 Malaysia time */
+  const days = t => (t0 + t * 60000) / 86400000 + 2440587.5 - 2451545.0;
+  const horizon = (ra, dec, d) => {
+    const lst = ((280.46061837 + 360.98564736629 * d + LON) % 360) * D2R, H = lst - ra;
+    const el = Math.asin(Math.sin(LAT) * Math.sin(dec) + Math.cos(LAT) * Math.cos(dec) * Math.cos(H));
+    const az = Math.atan2(-Math.sin(H) * Math.cos(dec), Math.sin(dec) * Math.cos(LAT) - Math.cos(dec) * Math.sin(LAT) * Math.cos(H));
+    return {el, az: (az + 2 * Math.PI) % (2 * Math.PI)};
+  };
+  const eq = (lon, lat, d) => {
+    const e = (23.439 - 0.0000004 * d) * D2R;
+    const ra = Math.atan2(Math.sin(lon) * Math.cos(e) - Math.tan(lat) * Math.sin(e), Math.cos(lon));
+    const dec = Math.asin(Math.sin(lat) * Math.cos(e) + Math.cos(lat) * Math.sin(e) * Math.sin(lon));
+    return [ra, dec];
+  };
+  const sunLon = d => { const g = (357.529 + 0.98560028 * d) * D2R, q = 280.459 + 0.98564736 * d; return (q + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * D2R; };
+  const sunAt = t => { const d = days(t), [ra, dec] = eq(sunLon(d), 0, d); return horizon(ra, dec, d); };
+  const moonAt = t => {
+    const d = days(t);
+    const L = (218.316 + 13.176396 * d) * D2R, M = (134.963 + 13.064993 * d) * D2R, F = (93.272 + 13.22935 * d) * D2R;
+    const lon = L + 6.289 * D2R * Math.sin(M), lat = 5.128 * D2R * Math.sin(F);
+    const [ra, dec] = eq(lon, lat, d), h = horizon(ra, dec, d);
+    /* parallax lowers the moon by about a degree near the horizon */
+    h.el -= 0.0166 * Math.cos(h.el);
+    const elong = Math.acos(Math.cos(lon - sunLon(d)) * Math.cos(lat));
+    h.lit = (1 - Math.cos(elong)) / 2;
+    return h;
+  };
+  let sunset = null;
+  for (let t = 0; t <= 660 && sunset == null; t++) if (sunAt(t).el < -0.833 * D2R) sunset = t;
+  return {sunAt, moonAt, sunset: sunset == null ? 250 : sunset};
+})();
+
+OKL.flows = t => {
+  const S = OKL.sim, m = OKL.mode, R = S.modes[m], ms = OKL.P.modeShare, a = S.arr[t], out = {};
+  const dOut = {bj: R.dep.bj[t], sp: R.dep.sp[t], hub: R.dep.hub[t], eh: R.dep.eh[t], wSW: R.dep.walk[t] * W_SHARE.wSW, wE: R.dep.walk[t] * W_SHARE.wE};
+  const dIn = {bj: a * ms['LRT'] * .92, sp: a * ms['LRT'] * .08, hub: a * ms['Shuttle & bus'], eh: a * ms['E-hailing'], wSW: a * ms['Walk'] * W_SHARE.wSW, wE: a * ms['Walk'] * W_SHARE.wE};
+  for (const k in CP_SHARE) { dOut[k] = R.dep.car[t] * CP_SHARE[k]; dIn[k] = a * ms['Car'] * CP_SHARE[k]; }
+  for (const k in dOut) for (const g of 'ABCDE') out[g + '-' + k] = {out: dOut[k] * (EXIT[m][k][g] || 0), in: dIn[k] * 0.2};
+  return out;
+};
+
+const CARDS = [
+  {k: 'bj', name: () => OKL.P.nodes.bj.name, cap: () => OKL.P.nodes.bj.cap, Q: m => OKL.sim.modes[m].bj.Q, W: m => OKL.sim.modes[m].bj.W, unit: 'at the station', sub: () => `Holding capacity ${fmt(OKL.P.nodes.bj.cap)} · trains every 4 min after the show, ${fmt((OKL.P.line || {}).trainCap || 1200)} per train · last train ${OKL.P.times.lastTrain}`},
+  {k: 'sp', name: () => OKL.P.nodes.sp.name, cap: () => OKL.P.nodes.sp.cap, Q: m => OKL.sim.modes[m].sp.Q, W: m => OKL.sim.modes[m].sp.W, unit: 'at the station', sub: () => `Shares Bukit Jalil's trains: boards first on city-bound trains, after Bukit Jalil on trains to Putra Heights`},
+  {k: 'hub', name: () => OKL.P.nodes.hub.name, cap: () => OKL.P.nodes.hub.cap, Q: m => OKL.sim.modes[m].hub.Q, W: m => OKL.sim.modes[m].hub.W, unit: 'at the hub', sub: () => `Proposed at Car Park A · shuttles to other rail lines · ${fmt(OKL.P.nodes.hub.svc.without)}→${fmt(OKL.P.nodes.hub.svc.with)}/min`},
+  {k: 'eh', name: () => OKL.P.nodes.eh.name, cap: () => OKL.P.nodes.eh.cap, Q: m => OKL.sim.modes[m].eh.Q, W: m => OKL.sim.modes[m].eh.W, unit: 'at the pick-up zone', sub: () => `Official pick-up point · ${fmt(OKL.P.nodes.eh.svc.without)}→${fmt(OKL.P.nodes.eh.svc.with)} riders/min with a second zone`},
+  {k: 'car', name: () => 'Car parks A–F', cap: () => OKL.sim.modes[OKL.mode].parks.total, Q: m => OKL.sim.modes[m].parks.onsite, W: null, unit: 'cars parked on site', park: true,
+    sub: () => `${fmt(OKL.sim.modes[OKL.mode].parks.total)} lots on site · ${fmt(OKL.sim.modes[OKL.mode].parks.offsite[OKL.t])} more cars parked off-site now · cars leave at ${fmt(OKL.P.carExit.with)}/min onto Jalan Merah Caga and Jalan Barat`},
+  {k: 'gate', name: () => 'Entry gates A–E', cap: () => null, Q: () => OKL.sim.gateQ, W: null, same: true, unit: 'queueing to enter', sub: () => `Gates open ${OKL.P.times.gatesOpen} · ${fmt(OKL.P.gateRate * 5)} people/min through 5 gates`}
+];
+$('#cards').innerHTML = CARDS.map(c => `
+  <section class="card">
+    <div class="st-h"><span class="dot" style="background:${COLORS[c.k]}"></span><span id="nm-${c.k}"></span><span class="pill" id="pill-${c.k}"></span></div>
+    <div class="st-v"><b id="q-${c.k}">0</b><span id="u-${c.k}"></span></div>
+    <div class="chart" id="ch-${c.k}" role="img"><svg></svg></div>
+    <div class="muted" id="cap-${c.k}"></div>
+    ${c.k === 'gate' || c.k === 'car' ? `<div class="split" id="split-${c.k}"></div>` : ''}
+  </section>`).join('');
+$('#cards').addEventListener('click', e => { const b = e.target.closest('[data-fly]'); if (b) OKL.goto(b.dataset.fly); });
+$('#pnr').addEventListener('click', e => { const b = e.target.closest('[data-fly]'); if (b) OKL.goto(b.dataset.fly); });
+function renderSplits() {
+  const S = OKL.sim, R = S.modes[OKL.mode], t = OKL.t, fl = OKL.flows(t), P = OKL.places || [];
+  const dotOf = id => { const p = P.find(x => x.id === id), st = p && OKL.placeStatus(p); return st ? st.hex : '#5b6470'; };
+  const row = (id, L, name, val) => `<button type="button" data-fly="${id}" title="Fly to ${name}"><span class="dot" style="background:${dotOf(id)}"></span><b>${L}</b><span>${name}</span><span class="v">${val}</span></button>`;
+  $('#split-gate').innerHTML = 'ABCDE'.split('').map(L => {
+    let out = 0; for (const id in fl) if (id.startsWith(L + '-')) out += fl[id].out;
+    const q = S.gateQ[t] / 5;
+    return row('gate-' + L, L, 'Gate ' + L, out > 5 ? `${fmt(out)}/min leaving` : q > 5 ? `${fmt(q)} queueing` : `${fmt(Math.max(1, q))} around`);
+  }).join('') + '<div class="note">Arrivals are split evenly across the gates: there is no per-gate ticket data yet.</div>';
+  const PK = R.parks, onTot = (PK.onsite[t] + PK.offsite[t]) || 1;  /* the exit queue holds cars from every car park, on site and off */
+  $('#split-car').innerHTML = 'ABCDEF'.split('').map(L => {
+    const i = PK.ids.indexOf(L), lot = i < 0 ? 0 : PK.lots[i];
+    if (L === 'A' && OKL.mode === 'with') return row('cp-A', L, 'Car Park A', 'shuttle hub · 150 lots given up');
+    if (!lot) return row('cp-' + L, L, 'Car Park ' + L, 'lot count not published');
+    const v = PK.occ[i][t], left = Math.max(0, lot - v), q = R.car.Q[t] * v / onTot;
+    return row('cp-' + L, L, 'Car Park ' + L, `${fmt(v)}/${fmt(lot)} · ` + (q >= 5 ? `${fmt(q)} waiting to exit` : left < 1 ? 'full' : `${fmt(left)} remain`));
+  }).join('') + row('mranti', '+', 'Overflow: MRANTI Park, roadside', `${fmt(PK.offsite[t])} cars`) +
+    '<div class="note">Lots per car park: Perbadanan Stadium Malaysia. How many fans drive (18%) and 2.4 people per car are estimates; drivers who find the car parks full park off-site.</div>';
+}
+const charts = {};
+for (const c of CARDS) {
+  const box = $('#ch-' + c.k), s = box.querySelector('svg');
+  charts[c.k] = {box, s, hover: null, c};
+  const ro = new ResizeObserver(() => drawChart(c.k)); ro.observe(box);
+  box.addEventListener('pointermove', e => {
+    const r = box.getBoundingClientRect(), ml = 42, mr = 6;
+    const t = Math.max(0, Math.min(T, Math.round((e.clientX - r.left - ml) / (r.width - ml - mr) * T)));
+    charts[c.k].hover = t; drawChart(c.k);
+    const other = OKL.mode === 'with' ? 'without' : 'with', tip = $('#tip');
+    tip.innerHTML = `<b>${hh(t)}</b> · ${esc(c.name())}<br>${c.same ? '' : (OKL.mode === 'with' ? 'With' : 'Without') + ' OrbitKL: '}<b>${fmt(c.Q(OKL.mode)[t])}</b> ${c.unit}` + (c.same ? '' : `<br><span style="color:var(--ink3)">${other === 'with' ? 'With' : 'Without'} OrbitKL: ${fmt(c.Q(other)[t])}</span>`);
+    tip.style.display = 'block';
+    tip.style.left = Math.min(innerWidth - tip.offsetWidth - 8, e.clientX + 14) + 'px';
+    tip.style.top = (e.clientY - tip.offsetHeight - 10) + 'px';
+  });
+  box.addEventListener('pointerleave', () => { charts[c.k].hover = null; $('#tip').style.display = 'none'; drawChart(c.k); });
+}
+function drawChart(k) {
+  const {s, box, hover, c} = charts[k];
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !OKL.sim) return;
+  const ml = 42, mr = 6, mt = 6, mb = 20, other = OKL.mode === 'with' ? 'without' : 'with';
+  const cur = c.Q(OKL.mode), ghost = c.same ? null : c.Q(other), cap = c.cap();
+  /* scale to this line and its capacity, so small ups and downs stay visible; a comparison line that runs higher is clipped and labelled */
+  const ymax = Math.max(...cur, cap || 0) * 1.08 || Math.max(...(ghost || [0]), 1) * 1.08 || 1;
+  const gmax = ghost ? Math.max(...ghost) : 0, gpk = ghost ? ghost.indexOf(gmax) : 0;
+  const x = t => ml + t / T * (W - ml - mr), y = v => mt + (1 - v / ymax) * (H - mt - mb);
+  const line = arr => { let d = ''; for (let t = 0; t <= T; t += 2) d += (t ? 'L' : 'M') + x(t).toFixed(1) + ' ' + y(Math.min(arr[t], ymax)).toFixed(1); return d; };
+  const area = line(cur) + `L${x(T)} ${y(0)}L${x(0)} ${y(0)}Z`;
+  const ticks = [60, 240, 420, 600].map(t => `<line x1="${x(t)}" x2="${x(t)}" y1="${mt}" y2="${H - mb}" style="stroke:var(--grid)"/><text x="${x(t)}" y="${H - 4}" text-anchor="middle">${hh(t)}</text>`).join('');
+  const nowT = OKL.t, ht = hover ?? nowT;
+  const kfmt = v => v >= 1000 ? (v / 1000).toFixed(v % 1000 && v < 10000 ? 1 : 0) + 'k' : Math.round(v);
+  const top = cap || ymax / 1.08;
+  s.innerHTML = `
+    <line x1="${ml}" x2="${W - mr}" y1="${y(0)}" y2="${y(0)}" style="stroke:var(--base)"/>
+    ${ticks}
+    <text x="${ml - 6}" y="${y(0)}" text-anchor="end" dominant-baseline="middle">0</text>
+    <text x="${ml - 6}" y="${y(top)}" text-anchor="end" dominant-baseline="middle">${kfmt(top)}</text>
+    <path d="${area}" fill="${COLORS[k]}" fill-opacity=".22"/>
+    ${ghost ? `<path d="${line(ghost)}" fill="none" style="stroke:var(--ghost)" stroke-width="1.5" stroke-dasharray="4 3"/>` : ''}
+    ${ghost && gmax > ymax ? `<text x="${Math.min(W - mr - 2, x(gpk) + 4)}" y="${mt + 8}" text-anchor="${x(gpk) + 40 > W - mr ? 'end' : 'start'}" style="fill:var(--ghost-lab)">↑ ${kfmt(gmax)}</text>` : ''}
+    <path d="${line(cur)}" fill="none" stroke="${COLORS[k]}" stroke-width="2"/>
+    ${cap ? `<line x1="${ml}" x2="${W - mr}" y1="${y(cap)}" y2="${y(cap)}" stroke="#dc3c3d" stroke-width="1.5" stroke-dasharray="3 3"/>` : ''}
+    <line x1="${x(nowT)}" x2="${x(nowT)}" y1="${mt}" y2="${H - mb}" style="stroke:var(--now)"/>
+    ${hover != null ? `<line x1="${x(ht)}" x2="${x(ht)}" y1="${mt}" y2="${H - mb}" style="stroke:var(--hoverline)" stroke-dasharray="2 2"/>` : ''}
+    <circle cx="${x(ht)}" cy="${y(cur[ht])}" r="4.5" fill="${COLORS[k]}" style="stroke:var(--ring)" stroke-width="2"/>`;
+  box.setAttribute('aria-label', `${c.name()}: peaks at ${fmt(Math.max(...cur))} ${c.unit}`);
+}
+
+/* geography derived from OpenStreetMap */
+function deriveGeo(D) {
+  const g = {gates: {}, places: D.places || [], points: D.points || []};
+  for (const p of g.points) if (p.k === 'gate') g.gates[(p.ref || p.n.slice(-1)).toUpperCase()] = p.c;
+  const find = re => g.places.find(p => re.test(p.n));
+  const cpc = (L, fb) => { const p = find(new RegExp('^Car Park ' + L + '$', 'i')); return p ? p.c : fb; };
+  g.cp = {A: cpc('A', [-176, -257]), B: cpc('B', [-192, -146]), C: cpc('C', [-171, 118]), D: cpc('D', [240, 191]), E: cpc('E', [445, 227]), F: cpc('F', [184, -658])};
+  const st = n => (g.points.find(p => p.k === 'station' && p.n === n) || {}).c;
+  g.station = {bj: st('Bukit Jalil LRT') || [115, -384], sp: st('Sri Petaling LRT') || [-454, -757]};
+  const endah = find(/Endah Parade/i);
+  g.node = {bj: [95, -348], sp: [-452, -712], hub: g.cp.A, eh: endah ? endah.c : [384, -933], cpB: g.cp.B, cpC: g.cp.C, cpD: g.cp.D, cpE: g.cp.E, wSW: [-560, 470], wE: [720, -140]};
+  const stad = (D.areas || []).find(a => a.k === 'st' && /Nasional/i.test(a.n || '')) || (D.buildings || []).find(b => /Nasional/i.test(b.n || ''));
+  g.stadium = stad ? stad.p : null;
+  const arena = find(/Unifi Arena/i); g.arena = arena ? arena.c : [248, 89];
+  g.schools = g.places.filter(p => /school|university/.test(p.t)).map(p => ({...p, d: Math.round(Math.hypot(p.c[0], p.c[1]))}))
+    .filter((p, i, a) => a.findIndex(q => q.n.split(' - ')[0].split(' (')[0] === p.n.split(' - ')[0].split(' (')[0]) === i)
+    .sort((a, b) => a.d - b.d).slice(0, 8);
+  return g;
+}
+
+/* every place an operator may want to look at: stations and hubs (with queues), gates, car parks,
+   walk-out routes and the bus stops near the stadium (named in OpenStreetMap) */
+function buildPlaces(g, D) {
+  const P = [
+    {id: 'bj', kind: 'node', name: 'Bukit Jalil LRT', c: g.station.bj},
+    {id: 'sp', kind: 'node', name: 'Sri Petaling LRT', c: g.station.sp},
+    {id: 'hub', kind: 'node', name: 'Event shuttle hub (Car Park A)', c: g.node.hub},
+    {id: 'eh', kind: 'node', name: 'E-hailing hub, Endah Parade', c: g.node.eh}];
+  let cx = 0, cz = 0;
+  if (g.stadium) { const n = g.stadium.length / 2; for (let i = 0; i < g.stadium.length; i += 2) { cx += g.stadium[i] / n; cz += g.stadium[i + 1] / n; } }
+  for (const L of Object.keys(g.gates).sort()) {
+    const [x, z] = g.gates[L];
+    P.push({id: 'gate-' + L, kind: 'gate', name: 'Gate ' + L, short: L, c: [x, z], s: [x + (x - cx) * 0.3, z + (z - cz) * 0.3]});
+  }
+  for (const L of Object.keys(g.cp).sort()) P.push({id: 'cp-' + L, kind: 'car', name: 'Car Park ' + L + (L === 'A' ? ' (shuttle hub)' : ''), short: L, c: g.cp[L]});
+  P.push({id: 'walk-SW', kind: 'walk', name: 'Walk-out, south-west', c: g.node.wSW}, {id: 'walk-E', kind: 'walk', name: 'Walk-out, east', c: g.node.wE});
+  const seen = new Set();
+  (D.points || []).filter(p => p.k === 'bus' && p.n && !/^LRT /i.test(p.n))
+    .map(p => ({...p, d: Math.hypot(p.c[0] - cx, p.c[1] - cz)})).filter(p => p.d < 850).sort((a, b) => a.d - b.d)
+    .forEach(p => {
+      const n = p.n.replace(/\s*\(Opp\)\s*$/i, '');
+      if (seen.has(n)) return;
+      seen.add(n);
+      P.push({id: 'bus-' + seen.size, kind: 'bus', name: n + ' (bus stop)', short: n, c: p.c});
+    });
+  /* MRANTI Park: the Technology Park Malaysia car parks south of the stadium (OSM), the overflow parking named in the Coldplay guide */
+  P.push({id: 'mranti', kind: 'offsite', name: 'MRANTI Park car parks (Technology Park Malaysia)', short: 'MRANTI Park', c: [150, 860]});
+  /* Park N' Ride: the car park beside Sri Petaling LRT (OSM), and the stations further down the line, off the map to the west */
+  P.push({id: 'pnr-sp', kind: 'pnr', name: "Park N' Ride, Sri Petaling LRT", short: "Park N' Ride", c: [-376, -717]},
+    {id: 'pnr-west', kind: 'pnr', name: "Park N' Ride down the line: Awan Besar, Muhibbah, Kinrara BK5 …", short: "Park N' Ride ← Awan Besar, Muhibbah", c: [-1560, -900]});
+  g.schools.forEach((sc, i) => P.push({id: 'school-' + i, kind: 'school', name: sc.n, c: sc.c}));
+  P.push({id: 'arena', kind: 'landmark', name: 'Unifi Arena', c: g.arena});
+  return P;
+}
+
+/* mini map */
+function drawMini() {
+  const D = OKL.data, g = OKL.geo; if (!D || !document.getElementById('mini')) return;  /* the network view card was removed: the 3D map covers it */
+  const S = OKL.sim, R = S.modes[OKL.mode], t = OKL.t;
+  const pl = p => { let s = ''; for (let i = 0; i < p.length; i += 2) s += (i ? ' ' : '') + p[i] + ',' + p[i + 1]; return s; };
+  const fills = {g: '#183020', p: '#2a3038', e: '#3a2a4c', w: '#163450'};
+  const areas = D.areas.filter(a => fills[a.k]).map(a => `<polygon points="${pl(a.p)}" fill="${fills[a.k]}"/>`).join('');
+  const rw = [26, 20, 16, 12, 8];
+  const roads = D.roads.filter(r => r.c <= 4).map(r => `<polyline points="${pl(r.p)}" fill="none" stroke="${r.c <= 1 ? '#3a414d' : '#2a3039'}" stroke-width="${rw[r.c]}" stroke-linejoin="round" stroke-linecap="round"/>`).join('');
+  const rail = D.rail.map(r => `<polyline points="${pl(r.p)}" fill="none" stroke="#8d95a0" stroke-width="7" stroke-dasharray="26 12"/>`).join('');
+  const stad = g.stadium ? `<polygon points="${pl(g.stadium)}" fill="#323944" stroke="#5b6470" stroke-width="4"/>` : '';
+  const node = (k, label, anchor, dx, dy) => {
+    const [x, z] = k === 'bj' || k === 'sp' ? g.station[k] : g.node[k];
+    const nd = OKL.P.nodes[k], o = R[k].Q[t] / nd.cap, st = status(o);
+    return `<g class="ms" data-k="${k}" tabindex="0" role="button" aria-label="Fly to ${esc(nd.name)}"><circle cx="${x}" cy="${z}" r="58" fill="none" stroke="${st.hex}" stroke-width="16"/><circle cx="${x}" cy="${z}" r="36" fill="${COLORS[k]}"/><text x="${x + dx}" y="${z + dy}" text-anchor="${anchor}">${label}</text></g>`;
+  };
+  const inView = c => c[0] > -1240 && c[0] < 1190 && c[1] > -1140 && c[1] < 840;
+  const ringOf = p => { const st = OKL.placeStatus(p); return st ? st.hex : '#5b6470'; };
+  const hit = (p, body) => `<g class="ms" data-k="${p.id}" tabindex="0" role="button" aria-label="Fly to ${esc(p.name)}"><title>${esc(p.name)}</title>${body}</g>`;
+  const PL = OKL.places || [];
+  const gates = PL.filter(p => p.kind === 'gate').map(p => { const [x, z] = p.c; return hit(p, `<circle cx="${x}" cy="${z}" r="50" fill="none" stroke="${ringOf(p)}" stroke-width="11"/><circle cx="${x}" cy="${z}" r="38" fill="#eef1f5"/><text x="${x}" y="${z + 25}" text-anchor="middle" style="fill:#0a0c10;stroke:none;font-weight:600;font-size:70px">${p.short}</text>`); }).join('');
+  const parks = PL.filter(p => p.kind === 'car' && p.id !== 'cp-A' && inView(p.c)).map(p => { const [x, z] = p.c; return hit(p, `<circle cx="${x}" cy="${z}" r="50" fill="none" stroke="${ringOf(p)}" stroke-width="11"/><rect x="${x - 36}" y="${z - 30}" width="72" height="60" rx="12" fill="#d28e05"/><text x="${x}" y="${z + 18}" text-anchor="middle" style="fill:#0a0c10;stroke:none;font-weight:600;font-size:50px">P${p.short}</text>`); }).join('');
+  const walks = PL.filter(p => p.kind === 'walk' && inView(p.c)).map(p => { const [x, z] = p.c; return hit(p, `<circle cx="${x}" cy="${z}" r="40" fill="none" stroke="${ringOf(p)}" stroke-width="10"/><circle cx="${x}" cy="${z}" r="26" fill="#b9c0c9"/><text x="${x}" y="${z + 110}" text-anchor="middle">Walk-out</text>`); }).join('');
+  const buses = PL.filter(p => p.kind === 'bus' && inView(p.c)).map(p => { const [x, z] = p.c; return hit(p, `<circle cx="${x}" cy="${z}" r="34" fill="none" stroke="${ringOf(p)}" stroke-width="9"/><circle cx="${x}" cy="${z}" r="20" fill="#e9edf2"/>`); }).join('');
+  const schools = PL.filter(p => p.kind === 'school' && inView(p.c)).map(p => hit(p, `<circle cx="${p.c[0]}" cy="${p.c[1]}" r="18" fill="#b38ed8"/>`)).join('');
+  const extra = PL.filter(p => p.kind === 'offsite' || p.kind === 'pnr').map(p => {
+    const x = Math.max(-1150, Math.min(1100, p.c[0])), z = Math.max(-1080, Math.min(740, p.c[1])), off = x !== p.c[0] || z !== p.c[1];
+    const fill = p.kind === 'pnr' ? '#5aa8ff' : '#d28e05', txt = p.kind === 'pnr' ? (off ? '← P&R' : 'P&R') : (off ? 'MRANTI ↓' : 'MRANTI');
+    return hit(p, `<circle cx="${x}" cy="${z}" r="50" fill="none" stroke="${ringOf(p)}" stroke-width="11"/><rect x="${x - 36}" y="${z - 30}" width="72" height="60" rx="12" fill="${fill}"/><text x="${x}" y="${z + 18}" text-anchor="middle" style="fill:#0a0c10;stroke:none;font-weight:600;font-size:50px">P</text>${off ? `<text x="${x + (x < 0 ? 70 : -70)}" y="${z + 30}" text-anchor="${x < 0 ? 'start' : 'end'}">${txt}</text>` : `<text x="${x}" y="${z + 125}" text-anchor="middle">${txt}</text>`}`);
+  }).join('');
+  $('#mini').innerHTML = `<rect x="-1250" y="-1150" width="2450" height="2000" fill="#0f1318"/>${areas}${roads}${rail}${stad}
+    <circle cx="${g.arena[0]}" cy="${g.arena[1]}" r="62" fill="#323944" stroke="#5b6470" stroke-width="4"/>${schools}${buses}${walks}${parks}${extra}${gates}
+    ${node('bj', 'Bukit Jalil', 'start', 80, 32)}${node('sp', 'Sri Petaling', 'start', 80, 32)}${node('hub', 'Shuttle hub', 'end', -80, 32)}${node('eh', 'Endah Parade', 'end', -80, -60)}
+    <text x="0" y="290" text-anchor="middle" style="fill:var(--ink)">Stadium</text>
+    <g transform="translate(1100,-1010)"><path d="M0 -70 L30 16 L0 0 L-30 16Z" fill="#a6afbb"/><text x="0" y="110" text-anchor="middle">N</text></g>`;
+  for (const el of document.querySelectorAll('#mini .ms')) {
+    const go = () => OKL.goto(el.dataset.k);
+    el.addEventListener('click', go);
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  }
+}
+
+/* ring colour for a place: queue against capacity where the model has one, otherwise the heatmap level around it */
+const HSTAT = v => v >= 1.1 ? {label: 'Critical', hex: '#dc3c3d'} : v >= 0.7 ? {label: 'Crowded', hex: '#f18a59'} : v >= 0.3 ? {label: 'Busy', hex: '#fbb315'} : {label: 'Normal', hex: '#0aac23'};
+OKL.placeStatus = p => {
+  if (p.kind === 'node') return status(OKL.sim.modes[OKL.mode][p.id].Q[OKL.t] / OKL.P.nodes[p.id].cap);
+  if (p.kind === 'pnr') return {label: 'Not simulated', hex: '#5aa8ff'};
+  if (p.kind === 'car') { const PK = OKL.sim.modes[OKL.mode].parks, i = PK.ids.indexOf(p.short); if (i >= 0 && PK.lots[i]) return PARK(PK.occ[i][OKL.t] / PK.lots[i]); }
+  const q = p.s || p.c;
+  return OKL.heatAt ? HSTAT(OKL.heatAt(q[0], q[1])) : null;
+};
+/* fly the 3D view to a place; from further down the page, bring the map back into view first */
+OKL.goto = id => {
+  if (OKL.fly) OKL.fly(id);
+  const r = $('.stage').getBoundingClientRect();
+  if (r.bottom < 160 || r.top > innerHeight - 160) scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+};
+
+/* views and timeline marks */
+const VIEWS = [['overview','Overview'],['stadium','Stadium & gates'],['bj','Bukit Jalil LRT'],['eh','Endah Parade'],['hub','Shuttle hub'],['sp','Sri Petaling'],['schools','Schools'],['top','Top']];
+$('#views').innerHTML = VIEWS.map(([k, l]) => `<button class="chip" type="button" data-v="${k}" aria-pressed="${k === 'overview'}"${k === 'overview' ? ' title="Back to the overview (U)" aria-keyshortcuts="U"' : ''}>${l}</button>`).join('') +
+  '<select class="chip" id="goto" aria-label="Go to a place"><option value="">More places…</option></select>';
+$('#views').addEventListener('click', e => { const b = e.target.closest('button.chip'); if (b && OKL.fly) OKL.fly(b.dataset.v); });
+$('#goto').addEventListener('change', e => { const v = e.target.value; if (v) OKL.goto(v); e.target.value = ''; e.target.blur(); });
+OKL.markView = v => { for (const b of document.querySelectorAll('.chip')) b.setAttribute('aria-pressed', b.dataset.v === v); };
+/* timeline positions follow the slider thumb's travel (inset by half a thumb at each end) */
+const tlPos = t => `calc(8px + (100% - 16px) * ${(t / T).toFixed(5)})`;
+function drawMarks() {
+  const tm = OKL.sim.tm;
+  $('#marks').innerHTML = [[tm.open, 'Gates open'], [OKL.sky.sunset, 'Sunset'], [tm.start, 'Show'], [tm.end, 'Ends'], [tm.last, 'Last train']]
+    .map(([t, l]) => `<span class="mk" style="left:${tlPos(t)}">${l} ${hh(t)}</span>`).join('');
+  let h = '';
+  for (let t = 0; t <= T; t += 15) h += `<i class="${t % 60 ? '' : 'hr'}" style="left:${tlPos(t)}"></i>`;
+  for (let t = 0; t <= T; t += 60) h += `<span class="${(t / 60) % 2 ? 'h2' : ''}" style="left:${tlPos(t)}">${hh(t)}</span>`;
+  $('#ticks').innerHTML = h;
+}
+
+function phaseOf(t, R) {
+  const tm = OKL.sim.tm, w = OKL.mode === 'with';
+  const PH = [
+    {s: 0, e: tm.open, name: 'Fans gathering', tone: '#64748b', sub: () => 'gates open at ' + hh(tm.open)},
+    {s: tm.open, e: tm.start, name: 'Arrival and entry', tone: '#d28e05', sub: () => fmt(OKL.sim.gateQ[t]) + ' queueing at the gates'},
+    {s: tm.start, e: tm.end - 5, name: 'Show in progress', tone: '#7c6be0', sub: () => 'ends ' + hh(tm.end)},
+    {s: tm.end - 5, e: R.cleared, name: 'Exodus', tone: w ? '#f18a59' : '#dc3c3d', alert: !w, sub: () => w ? 'release wave plan active' : 'everyone leaves at once'},
+    {s: R.cleared, e: T, name: 'Precinct cleared', tone: '#0aac23', sub: () => 'since ' + hh(R.cleared)}
+  ];
+  let i = PH.findIndex(p => t < p.e); if (i < 0) i = PH.length - 1;
+  return [PH[i].name, PH[i].sub(), PH[i], PH[i + 1]];
+}
+
+function render() {
+  const P = OKL.P, S = OKL.sim, t = OKL.t, m = OKL.mode, R = S.modes[m], other = m === 'with' ? 'without' : 'with', Ro = S.modes[other];
+  $('#clock').textContent = hh(t); $('#tlTime').textContent = hh(t); $('#time').value = t;
+  $('#mWith').setAttribute('aria-pressed', m === 'with'); $('#mWithout').setAttribute('aria-pressed', m === 'without');
+  const [ph, phs, cur, nxt] = phaseOf(t, R), box = $('#phase');
+  box.style.setProperty('--ph', cur.tone); box.classList.toggle('alert', !!cur.alert);
+  if ($('#phName').textContent !== ph) $('#phName').textContent = ph;
+  $('#phSub').textContent = phs;
+  $('#phIn').textContent = t > cur.s ? `${t - cur.s} min in` : '';
+  $('#phBar').style.width = Math.max(0, Math.min(100, (t - cur.s) / Math.max(1, cur.e - cur.s) * 100)).toFixed(1) + '%';
+  $('#phNext').textContent = !nxt ? 'Nothing left to clear tonight'
+    : nxt.name === 'Precinct cleared' ? `Precinct expected clear at ${hh(nxt.s)}` : `Next: ${nxt.name.toLowerCase()} at ${hh(nxt.s)}`;
+  $('#kPre').textContent = fmt(R.precinct[t]);
+  $('#kIn').textContent = fmt(R.inside[t]);
+  $('#kInS').textContent = S.admitted[t] < 1 ? `crew and staff only · gates open ${P.times.gatesOpen}` : `${fmt(S.admitted[t])} of ${fmt(S.att)} fans have entered, plus crew`;
+  const waits = ['bj', 'sp', 'hub', 'eh'].map(k => [k, R[k].W[t]]).sort((a, b) => b[1] - a[1]);
+  $('#kWait').textContent = Math.round(waits[0][1]) + ' min';
+  $('#kWaitS').textContent = waits[0][1] > 0.5 ? 'at ' + P.nodes[waits[0][0]].name : 'no queues now';
+  $('#kRisk').textContent = fmt(R.risk[t]);
+  $('#kRiskS').textContent = `tonight: ${fmt(R.risk[T])} · ${other === 'with' ? 'with' : 'without'} OrbitKL: ${fmt(Ro.risk[T])}`;
+  $('#kClr').textContent = hh(R.cleared);
+  $('#kClrS').textContent = `${other === 'with' ? 'With' : 'Without'} OrbitKL: ${hh(Ro.cleared)}`;
+  $('#chartLegend').innerHTML = `<span><i style="border-color:var(--ink2)"></i>${m === 'with' ? 'With' : 'Without'} OrbitKL</span><span><i class="dash"></i>${other === 'with' ? 'With' : 'Without'} OrbitKL</span><span><i class="cap"></i>Holding capacity</span>`;
+  for (const c of CARDS) {
+    const q = c.Q(m)[t], cap = c.cap();
+    $('#nm-' + c.k).textContent = c.name();
+    const pill = $('#pill-' + c.k);
+    if (cap) { const st = c.park ? PARK(q / cap) : status(q / cap); pill.textContent = st.label; pill.style.background = st.bg; pill.style.color = st.ink; pill.hidden = false; } else pill.hidden = true;
+    $('#q-' + c.k).textContent = fmt(q);
+    $('#u-' + c.k).textContent = c.unit + (c.W ? ` · ${Math.round(c.W(m)[t])} min wait` : '');
+    $('#cap-' + c.k).textContent = c.sub();
+    drawChart(c.k);
+  }
+  renderSplits();
+  /* plan */
+  const tm = S.tm, live = m === 'with';
+  const tr = Object.keys(P.lrtTransfer);
+  const waveWho = ['Riders who must change to Kelana Jaya, Monorail or MRT Kajang, plus half of Ampang/Putrajaya riders', 'Remaining Ampang/Putrajaya riders and the first direct riders', 'Direct Sri Petaling Line riders, sections near Gates A and B', 'Direct riders from far sections; car parks C and E released', 'Everyone else; stay-back zone closes'];
+  $('#planBody').innerHTML = `<div class="muted" style="margin-bottom:4px">Sections leave in ${P.waves.length} waves so the station never holds more than it can board. Riders with the earliest connections go first.</div>` +
+    P.waves.map((w, i) => `<div class="wave"><b>${hh(tm.end + w)}</b><span>${esc(waveWho[i] || 'Remaining sections')} · ${Math.round(P.waveShare[i] * 100)}%</span></div>`).join('') +
+    `<div class="wave"><b>+${Math.round(P.shuttleShift * 100)}%</b><span>of riders moved from the LRT to event shuttles that run to other rail lines</span></div>
+     ${P.lrtSplit.with.N ? `<div class="wave"><b>${Math.round((P.lrtSplit.with.N.sp || 0) * 100)}%</b><span>of city-bound riders sent to Sri Petaling, where city-bound trains stop first; riders to Puchong and Putra Heights stay at Bukit Jalil, where their trains stop first</span></div>` : ''}
+     <div class="muted" style="border-top:1px solid var(--line);padding-top:8px">Bukit Jalil LRT peak ${Math.round(S.modes.without.bj.peak / P.nodes.bj.cap * 100)}% → ${Math.round(S.modes.with.bj.peak / P.nodes.bj.cap * 100)}% of holding capacity. Missed connections ${fmt(S.modes.without.risk[T])} → ${fmt(S.modes.with.risk[T])}.</div>`;
+  $('#planState').innerHTML = live ? '<span class="dot" style="background:var(--good)"></span>Live' : '<span class="dot" style="background:var(--warn)"></span>Awaiting approval';
+  $('#approve').textContent = live ? 'Revert to no plan' : 'Approve plan';
+  $('#approve').className = live ? 'btn ghost' : 'btn';
+  /* summary table */
+  $('#sumTable').innerHTML = `<tr><th>Measure</th><th>Without</th><th>With</th></tr>` +
+    [['Peak queue, Bukit Jalil LRT', 'bj'], ['Peak queue, shuttle hub', 'hub'], ['Peak wait, e-hailing hub', 'ehW']].map(([l, k]) => k === 'ehW'
+      ? `<tr><td>${l}</td><td>${Math.round(S.modes.without.eh.maxW)} min</td><td>${Math.round(S.modes.with.eh.maxW)} min</td></tr>`
+      : `<tr><td>${l}</td><td>${fmt(S.modes.without[k].peak)}</td><td>${fmt(S.modes.with[k].peak)}</td></tr>`).join('') +
+    `<tr><td>Missed connections</td><td>${fmt(S.modes.without.risk[T])}</td><td>${fmt(S.modes.with.risk[T])}</td></tr><tr><td>Precinct cleared</td><td>${hh(S.modes.without.cleared)}</td><td>${hh(S.modes.with.cleared)}</td></tr>`;
+  drawMini();
+  for (const fn of OKL.subs) { try { fn(); } catch (err) { console.error(err); } }
+}
+OKL.render = render;
+{
+  /* light or dark: the page reads its colours from CSS tokens; the 3D scene picks its night sky through OKL.onTheme */
+  const MOON = 'M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z';
+  const SUN = 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8zM12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4';
+  OKL.setTheme = (th, quiet) => {
+    const light = th !== 'dark';
+    document.documentElement.dataset.theme = light ? 'light' : 'dark';
+    try { localStorage.setItem('okl-theme', light ? 'light' : 'dark'); } catch (e) {}
+    const b = $('#themeBtn'), label = light ? 'Switch to dark theme' : 'Switch to light theme';
+    b.setAttribute('aria-label', label); b.title = label;
+    $('#themeIcon').setAttribute('d', light ? MOON : SUN);
+    COLORS.gate = light ? '#6b778a' : '#a6afbb';
+    if (!quiet) render();
+    if (OKL.onTheme) OKL.onTheme(light ? 'light' : 'dark');
+  };
+  $('#themeBtn').addEventListener('click', () => OKL.setTheme(document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'));
+  OKL.setTheme(document.documentElement.dataset.theme, true);
+  const top = $('.top'), fit = () => document.documentElement.style.setProperty('--toph', top.offsetHeight + 'px');
+  new ResizeObserver(fit).observe(top); fit();
+  $('#more').addEventListener('click', () => $('#details').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}));
+}
+
+function renderStatic() {
+  const P = OKL.P;
+  const modeCols = {"LRT": '#338ced', "Shuttle & bus": '#00a888', "E-hailing": '#9887ef', "Car": '#d28e05', "Walk": '#b9c0c9'};
+  const rm = Object.entries(P.modeShare);
+  $('#survey').innerHTML = `
+    <div class="row"><span>${fmt(P.tickets)} tickets sold</span><span class="v">${Math.round(P.answered * 100)}% answer the survey</span></div>
+    <div class="muted">How are you getting home? The LRT share is set from this night's data.gov.my ridership; the other shares are estimates.</div>
+    <div class="meter">${rm.map(([k, v]) => `<i style="flex:${v};background:${modeCols[k] || '#8b939e'}"></i>`).join('')}</div>
+    ${rm.map(([k, v]) => `<div class="row"><span class="dot" style="background:${modeCols[k] || '#8b939e'}"></span><span>${esc(k)}</span><span class="v">${Math.round(v * 100)}%</span></div>`).join('')}
+    <div class="muted" style="margin-top:4px">LRT riders by connection</div>
+    ${Object.entries(P.lrtTransfer).map(([k, v]) => `<div class="row"><span>${esc(k)}</span><span class="v">${Math.round(v * 100)}%</span></div>`).join('')}`;
+  if (OKL.geo) $('#schools').innerHTML = OKL.geo.schools.map(s => `<div class="row"><span class="dot" style="background:#b38ed8"></span><span>${esc(s.n)}</span><span class="v">${s.d >= 1000 ? (s.d / 1000).toFixed(1) + ' km' : s.d + ' m'}</span></div>`).join('');
+  const RN = REAL_NIGHT, simBj = OKL.sim.att * P.modeShare['LRT'] * P.lrtSplit.without.bj, simSp = OKL.sim.att * P.modeShare['LRT'] * P.lrtSplit.without.sp;
+  const realBj = RN.stations[0].extra, realSp = RN.stations[1].extra, close = Math.abs(simBj - realBj) / realBj < 0.03 && Math.abs(simSp - realSp) / realSp < 0.05;
+  $('#real').innerHTML = `<div class="muted">${RN.date}: trips starting at each station, against a normal day (median of the four weeks around it)</div>` +
+    RN.stations.filter(s => s.extra > 0).map(s => `<div class="row"><span>${esc(s.station)}</span><span class="muted" style="margin-left:auto">${fmt(s.night)} vs ${fmt(s.normal)}</span><span class="v" style="margin-left:10px">+${fmt(s.extra)}</span></div>`).join('') +
+    `<div class="row" style="border-top:1px solid var(--line);padding-top:6px"><span>Extra rail trips that night</span><span class="v">${fmt(RN.railExits)}</span></div>
+     <div class="muted">${close ? 'Without OrbitKL, the simulation boards' : 'This scenario no longer matches the night: without OrbitKL it boards'} ${fmt(simBj)} at Bukit Jalil and ${fmt(simSp)} at Sri Petaling. The data is daily, so it fixes how many people took the train, not what time.</div>
+     <div class="muted">${RN.sources.map(x => `<a href="${x.url}" target="_blank" rel="noopener" style="color:var(--ink2)">${esc(x.label)}</a>`).join(' · ')}</div>`;
+  if (OKL.places && !$('#goto').dataset.ready) {
+    const groups = [['node', 'Stations and hubs'], ['gate', 'Gates'], ['car', 'Car parks'], ['walk', 'Walk-out routes'], ['bus', 'Bus stops nearby'], ['offsite', 'Overflow parking'], ['pnr', "Park N' Ride"], ['school', 'Schools and campuses'], ['landmark', 'Landmarks']];
+    $('#goto').innerHTML = '<option value="">More places…</option>' + groups.map(([k, l]) => `<optgroup label="${l}">` +
+      OKL.places.filter(p => p.kind === k).map(p => `<option value="${p.id}">${esc(p.name)}</option>`).join('') + '</optgroup>').join('');
+    $('#goto').dataset.ready = '1';
+  }
+  drawMarks();
+}
+
+/* controls */
+const setMode = mm => { OKL.mode = mm; render(); };
+$('#mWith').addEventListener('click', () => setMode('with'));
+$('#mWithout').addEventListener('click', () => setMode('without'));
+$('#approve').addEventListener('click', () => setMode(OKL.mode === 'with' ? 'without' : 'with'));
+$('#time').addEventListener('input', e => { OKL.t = +e.target.value; render(); });
+/* after a mouse or touch drag the slider gives the keyboard back, so the map keys keep working */
+$('#time').addEventListener('pointerup', () => $('#time').blur());
+$('#time').addEventListener('keydown', e => { if (/^(Arrow|Page|Home$|End$)/.test(e.key)) e.preventDefault(); });  /* arrows move the map, Z / X move time */
+{
+  const tr = $('#time'), tip = $('#tip');
+  tr.addEventListener('pointermove', e => {
+    const r = tr.getBoundingClientRect(), t = Math.round(Math.max(0, Math.min(1, (e.clientX - r.left - 8) / (r.width - 16))) * T);
+    tip.innerHTML = `<b>${hh(t)}</b> · ${esc(phaseOf(t, OKL.sim.modes[OKL.mode])[0])}`;
+    tip.style.display = 'block';
+    tip.style.left = Math.min(innerWidth - tip.offsetWidth - 8, Math.max(8, e.clientX - tip.offsetWidth / 2)) + 'px';
+    tip.style.top = (r.top - tip.offsetHeight - 8) + 'px';
+  });
+  tr.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
+}
+const playIcon = () => {
+  $('#play').innerHTML = OKL.playing ? '<svg width="16" height="16" viewBox="0 0 16 16"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>' : '<svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9.5-5.5z" fill="currentColor"/></svg>';
+  $('#play').setAttribute('aria-label', OKL.playing ? 'Pause' : 'Play');
+};
+$('#play').addEventListener('click', () => { OKL.playing = !OKL.playing; playIcon(); });
+addEventListener('keydown', e => {
+  if (e.code !== 'Space' || /TEXTAREA|BUTTON|SUMMARY|SELECT/.test(e.target.tagName) || (e.target.tagName === 'INPUT' && e.target.type !== 'range') || e.target.closest('[role=button]')) return;
+  e.preventDefault(); OKL.playing = !OKL.playing; playIcon();
+});
+/* hold Z to move the timeline forward, X to move it back (speeds up the longer you hold) */
+let scrub = null;
+addEventListener('keydown', e => {
+  const k = e.key.toLowerCase();
+  if ((k !== 'z' && k !== 'x') || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target.tagName === 'TEXTAREA' || (e.target.tagName === 'INPUT' && e.target.type !== 'range') || e.target.isContentEditable) return;
+  e.preventDefault();
+  const dir = k === 'z' ? 1 : -1;
+  if (scrub && scrub.dir === dir) return;
+  if (OKL.playing) { OKL.playing = false; playIcon(); }
+  scrub = {dir, since: performance.now(), acc: 0};
+  OKL.t = Math.max(0, Math.min(T, OKL.t + dir)); render();
+});
+addEventListener('keyup', e => { const k = e.key.toLowerCase(); if (scrub && ((k === 'z' && scrub.dir > 0) || (k === 'x' && scrub.dir < 0))) scrub = null; });
+addEventListener('blur', () => { scrub = null; });
+let acc = 0, last = performance.now();
+function tick(now) {
+  const dt = Math.min(0.1, (now - last) / 1000); last = now;
+  if (scrub) {
+    const held = (now - scrub.since) / 1000;
+    if (held > 0.25) {
+      scrub.acc += dt * Math.min(90, 10 + 40 * (held - 0.25));
+      if (scrub.acc >= 1) { const n = Math.floor(scrub.acc); scrub.acc -= n; const nt = Math.max(0, Math.min(T, OKL.t + scrub.dir * n)); if (nt !== OKL.t) { OKL.t = nt; render(); } }
+    }
+  }
+  if (OKL.playing) {
+    const exodus = OKL.t > OKL.sim.tm.end - 10 && OKL.t < OKL.sim.modes[OKL.mode].cleared + 10;
+    acc += dt * (exodus ? 1.5 : 4);
+    if (acc >= 1) { const n = Math.floor(acc); acc -= n; OKL.t += n; if (OKL.t > T) OKL.t = 0; render(); }
+  }
+  requestAnimationFrame(tick);
+}
+
+/* scenario JSON */
+const scn = $('#scn');
+let BASE = SAMPLE;
+scn.value = JSON.stringify(SAMPLE, null, 2);
+function validate(P) {
+  const num = (v, n, lo, hi) => { if (typeof v !== 'number' || !isFinite(v) || v < lo || v > hi) throw new Error(`${n} must be a number between ${lo} and ${hi}`); };
+  num(P.tickets, 'tickets', 1000, 200000); num(P.noShow, 'noShow', 0, 0.9); num(P.gateRate, 'gateRate', 20, 1000);
+  for (const k of ['gatesOpen', 'showStart', 'showEnd', 'lastTrain']) if (!/^\d{2}:\d{2}$/.test((P.times || {})[k] || '')) throw new Error(`times.${k} must look like 23:00`);
+  const tt = Object.fromEntries(Object.entries(P.times).map(([k, v]) => [k, toT(v)]));
+  if (!(tt.gatesOpen < tt.showStart && tt.showStart < tt.showEnd && tt.showEnd <= tt.lastTrain && tt.lastTrain <= T)) throw new Error('times must run gatesOpen < showStart < showEnd ≤ lastTrain ≤ 02:00');
+  for (const key of ['modeShare', 'lrtTransfer', 'destinations']) {
+    const o = P[key]; if (!o || typeof o !== 'object') throw new Error(`${key} is missing`);
+    let s = 0; for (const [k, v] of Object.entries(o)) { num(v, `${key}.${k}`, 0, 1); s += v; }
+    if (s <= 0) throw new Error(`${key} must add up to more than 0`);
+    for (const k of Object.keys(o)) o[k] /= s;
+  }
+  for (const k of ['LRT', 'Shuttle & bus', 'E-hailing', 'Car', 'Walk']) if (!(k in P.modeShare)) throw new Error(`modeShare needs "${k}"`);
+  if (Object.keys(P.lrtTransfer).length !== 3) throw new Error('lrtTransfer needs exactly 3 groups, earliest deadline first');
+  if (!Array.isArray(P.waves) || !Array.isArray(P.waveShare) || P.waves.length !== P.waveShare.length || !P.waves.length) throw new Error('waves and waveShare must be lists of the same length');
+  for (const k of ['bj', 'sp', 'hub', 'eh']) { const n = P.nodes && P.nodes[k]; if (!n) throw new Error(`nodes.${k} is missing`); num(n.cap, `nodes.${k}.cap`, 100, 100000); num(n.walk, `nodes.${k}.walk`, 1, 40); }
+  return P;
+}
+$('#scnApply').addEventListener('click', () => {
+  try { const P = validate(JSON.parse(scn.value)); OKL.P = P; OKL.sim = simulate(P); $('#scnErr').textContent = 'Applied.'; renderStatic(); render(); }
+  catch (err) { $('#scnErr').textContent = err.message; }
+});
+$('#scnReset').addEventListener('click', () => { OKL.P = JSON.parse(JSON.stringify(BASE)); OKL.sim = simulate(OKL.P); scn.value = JSON.stringify(BASE, null, 2); $('#scnErr').textContent = ''; renderStatic(); render(); });
+scn.addEventListener('input', () => { $('#scnErr').textContent = ''; });
+
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) OKL.playing = false;
+playIcon();
+renderStatic();
+render();
+requestAnimationFrame(tick);
+
+(async () => {
+  try {
+    /* the scenario built by backend/build_scenario.py from data.gov.my; the built-in copy is the fallback */
+    try {
+      const sr = await fetch('data/scenario.json');
+      if (sr.ok) { const P = validate(await sr.json()); BASE = JSON.parse(JSON.stringify(P)); OKL.P = P; OKL.sim = simulate(P); scn.value = JSON.stringify(P, null, 2); renderStatic(); render(); }
+    } catch (err) { console.warn('data/scenario.json not used:', err.message); }
+    const res = await fetch('bukit_jalil_osm.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const rd = res.body.getReader(), chunks = []; let got = 0;
+    for (;;) { const {done, value} = await rd.read(); if (done) break; chunks.push(value); got += value.length; $('#loading').textContent = `Loading OpenStreetMap data… ${Math.round(got / 1024)} KB`; }
+    OKL.data = JSON.parse(await new Blob(chunks).text());
+    OKL.geo = deriveGeo(OKL.data);
+    OKL.places = buildPlaces(OKL.geo, OKL.data);
+    $('#loading').textContent = 'Building the 3D twin…';
+    renderStatic(); render(); resolveReady();
+  } catch (err) {
+    $('#loading').textContent = 'The map data could not load (' + err.message + '). Reload to try again; the panels still work.';
+  }
+})();
+setTimeout(() => { if (!OKL.threeReady && OKL.data) $('#loading').textContent = 'The 3D view could not load. Check the connection and reload; the panels still work.'; }, 25000);
+}
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {CSS2DRenderer, CSS2DObject} from 'three/addons/renderers/CSS2DRenderer.js';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+
+const O = window.OKL;
+await O.ready;
+const D = O.data, G = O.geo;
+const host = document.getElementById('three');
+const HEXN = Object.fromEntries(Object.entries(O.COLORS).map(([k, v]) => [k, new THREE.Color(v)]));
+let seed = 11;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+
+const renderer = new THREE.WebGLRenderer({antialias: true, logarithmicDepthBuffer: true});
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.1;
+host.appendChild(renderer.domElement);
+const labels = new CSS2DRenderer();
+labels.domElement.className = 'labels';
+host.appendChild(labels.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0d1116);
+scene.fog = new THREE.Fog(0x0d1116, 2200, 5200);
+const camera = new THREE.PerspectiveCamera(38, 1, 10, 16000);
+/* night glow: a bloom pass that only runs after dark */
+const composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(1, 1, {type: THREE.HalfFloatType, samples: 4}));
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0, 0.6, 0.78);
+composer.addPass(bloom); composer.addPass(new OutputPass());
+const nightU = {value: 0};
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true; controls.dampingFactor = 0.08;
+controls.maxPolarAngle = 1.42; controls.minDistance = 60; controls.maxDistance = 3800;
+controls.screenSpacePanning = false;
+controls.mouseButtons = {LEFT: THREE.MOUSE.PAN, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.ROTATE};
+controls.touches = {ONE: THREE.TOUCH.PAN, TWO: THREE.TOUCH.DOLLY_ROTATE};
+controls.autoRotateSpeed = 0.28;
+controls.zoomToCursor = true; controls.minPolarAngle = 0; controls.rotateSpeed = 0.7;
+
+const hemi = new THREE.HemisphereLight(0xaabcdc, 0x1f241c, 1.2); scene.add(hemi);
+const moon = new THREE.DirectionalLight(0x9bb0d8, 0); moon.position.set(800, 1400, -900); scene.add(moon);
+const sun = new THREE.DirectionalLight(0xe4ebff, 1.8);
+sun.position.set(-900, 1300, 500); sun.target.position.set(0, 0, -200);
+sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096);
+Object.assign(sun.shadow.camera, {left: -1700, right: 1700, top: 1700, bottom: -1700, near: 100, far: 5200});
+sun.shadow.camera.updateProjectionMatrix(); sun.shadow.bias = -0.0004;
+scene.add(sun, sun.target);
+
+const mat = (color, o = {}) => new THREE.MeshStandardMaterial({color, roughness: 0.88, metalness: 0.04, ...o});
+const add = (m, cast = true, recv = true) => { m.castShadow = cast; m.receiveShadow = recv; scene.add(m); return m; };
+const toV2 = p => { const a = []; for (let i = 0; i < p.length; i += 2) a.push(new THREE.Vector2(p[i], p[i + 1])); if (a.length > 2 && a[0].equals(a[a.length - 1])) a.pop(); return a; };
+const pip = (x, z, p) => { let ins = false; for (let i = 0, j = p.length - 2; i < p.length; j = i, i += 2) { const xi = p[i], zi = p[i + 1], xj = p[j], zj = p[j + 1]; if (((zi > z) !== (zj > z)) && (x < (xj - xi) * (z - zi) / (zj - zi) + xi)) ins = !ins; } return ins; };
+const polyArea = v => { let s = 0; for (let i = 0, j = v.length - 1; i < v.length; j = i++) s += v[j].x * v[i].y - v[i].x * v[j].y; return Math.abs(s / 2); };
+
+class Geo {
+  constructor() { this.pos = []; this.col = []; this.idx = []; this.n = 0; }
+  v(x, y, z, c) { this.pos.push(x, y, z); this.col.push(c.r, c.g, c.b); return this.n++; }
+  tri(a, b, c) { this.idx.push(a, b, c); }
+  mesh(material) {
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(this.pos, 3));
+    g.setAttribute('color', new THREE.Float32BufferAttribute(this.col, 3));
+    g.setIndex(this.idx); g.computeVertexNormals();
+    return new THREE.Mesh(g, material);
+  }
+}
+function flatPoly(geo, v, y, c) {
+  if (v.length < 3) return;
+  let tris; try { tris = THREE.ShapeUtils.triangulateShape(v, []); } catch (e) { return; }
+  const base = geo.n; for (const p of v) geo.v(p.x, y, p.y, c);
+  for (const t of tris) geo.tri(base + t[0], base + t[2], base + t[1]);
+}
+
+/* ground and land use */
+const groundMesh = add(new THREE.Mesh(new THREE.PlaneGeometry(26000, 26000).rotateX(-Math.PI / 2), mat(0x10151a, {roughness: 1})), false, true);
+{
+  const style = {r: [0x161b21, 0.08], c: [0x1b1f26, 0.09], sc: [0x1b2129, 0.1], g: [0x173020, 0.12], w: [0x15324a, 0.14], e: [0x2b2238, 0.16], p: [0x272c34, 0.2], s: [0x24522f, 0.22]};
+  const geo = new Geo(), c = new THREE.Color();
+  for (const a of D.areas) { const st = style[a.k]; if (!st) continue; c.setHex(st[0]); flatPoly(geo, toV2(a.p), st[1], c); }
+  add(geo.mesh(new THREE.MeshStandardMaterial({vertexColors: true, roughness: 1})), false, true);
+  for (const a of D.areas) if (a.k === 'e') {
+    const pts = toV2(a.p).map(p => new THREE.Vector3(p.x, 0.5, p.y));
+    scene.add(new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({color: 0xb38ed8, transparent: true, opacity: 0.8})));
+  }
+}
+
+/* roads; major ones near the stadium change colour with traffic load */
+const ROAD_W = [22, 16, 13, 10, 7, 5, 2.4], ROAD_Y = [0.66, 0.62, 0.6, 0.58, 0.5, 0.46, 0.7];
+const ROAD_C = [0x3b4250, 0x363d48, 0x323844, 0x2f3540, 0x2a2f37, 0x262b32, 0x3a3f48];
+function ribbon(geo, p, w, y, c, bridge) {
+  for (let i = 0; i + 3 < p.length; i += 2) {
+    const x0 = p[i], z0 = p[i + 1], x1 = p[i + 2], z1 = p[i + 3], L = Math.hypot(x1 - x0, z1 - z0); if (L < 0.01) continue;
+    const nx = -(z1 - z0) / L * w / 2, nz = (x1 - x0) / L * w / 2, yy = bridge ? y + 9 : y;
+    const a = geo.v(x0 + nx, yy, z0 + nz, c), b = geo.v(x0 - nx, yy, z0 - nz, c), d = geo.v(x1 + nx, yy, z1 + nz, c), e = geo.v(x1 - nx, yy, z1 - nz, c);
+    geo.tri(a, d, b); geo.tri(b, d, e);
+    if (w >= 7) { const m = geo.v(x1, yy, z1, c), k = 8; const r0 = geo.n; for (let j = 0; j < k; j++) geo.v(x1 + Math.cos(j / k * 6.283) * w / 2, yy, z1 + Math.sin(j / k * 6.283) * w / 2, c); for (let j = 0; j < k; j++) geo.tri(m, r0 + (j + 1) % k, r0 + j); }
+  }
+}
+const trafficRoads = [];
+{
+  const geo = new Geo(), c = new THREE.Color();
+  for (const r of D.roads) {
+    let mind = 1e9; for (let i = 0; i < r.p.length; i += 2) mind = Math.min(mind, Math.hypot(r.p[i], r.p[i + 1]));
+    if (r.c <= 3 && mind < 1300) {
+      const g2 = new Geo(); c.setHex(0xffffff); ribbon(g2, r.p, ROAD_W[r.c], ROAD_Y[r.c] + 0.02, c, r.b);
+      const m = g2.mesh(new THREE.MeshStandardMaterial({color: ROAD_C[r.c], roughness: 0.9})); m.receiveShadow = true; scene.add(m);
+      let mx = 0, mz = 0; for (let i = 0; i < r.p.length; i += 2) { mx += r.p[i]; mz += r.p[i + 1]; } mx /= r.p.length / 2; mz /= r.p.length / 2;
+      trafficRoads.push({m, mx, mz, f: Math.max(0.35, Math.min(1, 1.3 - mind / 1300)), base: new THREE.Color(ROAD_C[r.c])});
+    } else { c.setHex(ROAD_C[r.c]); ribbon(geo, r.p, ROAD_W[r.c], ROAD_Y[r.c], c, r.b); }
+  }
+  add(geo.mesh(new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.9})), false, true);
+}
+
+/* stadium fitted to its OpenStreetMap outline */
+let stadiumPoly = G.stadium, SC = {x: 0, z: 0, ang: 0, a: 150, b: 125};
+if (stadiumPoly) {
+  const v = toV2(stadiumPoly); let cx = 0, cz = 0; for (const p of v) { cx += p.x; cz += p.y; } cx /= v.length; cz /= v.length;
+  let sxx = 0, szz = 0, sxz = 0; for (const p of v) { const dx = p.x - cx, dz = p.y - cz; sxx += dx * dx; szz += dz * dz; sxz += dx * dz; }
+  const th = 0.5 * Math.atan2(2 * sxz, sxx - szz), ux = Math.cos(th), uz = Math.sin(th);
+  let a = 0, b = 0; for (const p of v) { const dx = p.x - cx, dz = p.y - cz; a = Math.max(a, Math.abs(dx * ux + dz * uz)); b = Math.max(b, Math.abs(-dx * uz + dz * ux)); }
+  SC = {x: cx, z: cz, ang: Math.atan2(ux, uz), a, b};
+}
+let finMat;
+const stad = new THREE.Group(); stad.position.set(SC.x, 0, SC.z); stad.rotation.y = SC.ang; scene.add(stad);
+function sweep(prof, inA, outA, seg) {
+  const geo = new Geo(), c = new THREE.Color();
+  for (let j = 0; j < prof.length - 1; j++) {
+    c.setHex(prof[j][2]); const base = geo.n;
+    for (let i = 0; i <= seg; i++) {
+      const a = i / seg * Math.PI * 2, ca = Math.cos(a), sa = Math.sin(a);
+      for (const [s, y] of [prof[j], prof[j + 1]]) geo.v(ca * (inA[0] + (outA[0] - inA[0]) * s), y, sa * (inA[1] + (outA[1] - inA[1]) * s), c);
+    }
+    for (let i = 0; i < seg; i++) { const a = base + i * 2; geo.tri(a, a + 2, a + 1); geo.tri(a + 1, a + 2, a + 3); }
+  }
+  return geo;
+}
+const OX = SC.b * 0.95, OZ = SC.a * 0.95, IX = Math.min(60, OX * 0.5), IZ = Math.min(104, OZ * 0.7);
+const prof = [];
+{
+  const riser = 0x23282f, seatL = 0x3c5072, seatU = 0x4a5c7e;
+  prof.push([0, 0, 0x30353d]); let s = 0, y = 2.2;
+  for (let i = 0; i < 12; i++) { prof.push([s, y, seatL]); s += 0.42 / 12; prof.push([s, y, riser]); y += 12.8 / 12; }
+  prof.push([s, y, 0x2c3138]); prof.push([0.48, y, 0x262b33]); y = 19; s = 0.48;
+  for (let i = 0; i < 16; i++) { prof.push([s, y, seatU]); s += 0.48 / 16; prof.push([s, y, riser]); y += 21 / 16; }
+  prof.push([s, y, 0x30353d]); prof.push([1, 41, 0x9aa1ab]); prof.push([1, 0, 0]);
+}
+const bowl = sweep(prof, [IX, IZ], [OX, OZ], 180).mesh(new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.9, side: THREE.DoubleSide}));
+bowl.castShadow = bowl.receiveShadow = true; stad.add(bowl);
+const RIX = OX * 0.56, RIZ = OZ * 0.76, ROX = SC.b * 1.02, ROZ = SC.a * 1.02;
+const roof = sweep([[0, 50, 0xeef2f6], [1, 44, 0]], [RIX, RIZ], [ROX, ROZ], 160).mesh(new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.5, side: THREE.DoubleSide, transparent: true, opacity: 0.9}));
+roof.castShadow = true; stad.add(roof);
+{
+  const ringPts = (rx, rz, y) => Array.from({length: 128}, (_, i) => { const a = i / 128 * Math.PI * 2; return new THREE.Vector3(Math.cos(a) * rx, y, Math.sin(a) * rz); });
+  stad.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ringPts(RIX, RIZ, 50), true), 256, 1.8, 8, true), new THREE.MeshStandardMaterial({color: 0xfff3dc, emissive: 0xffe2b0, emissiveIntensity: 1.8})));
+  const o = new THREE.Object3D(), rib = new THREE.InstancedMesh(new THREE.BoxGeometry(1.4, 1.6, 1), mat(0xb8c0ca, {metalness: 0.4, roughness: 0.4}), 72);
+  const fin = new THREE.InstancedMesh(new THREE.BoxGeometry(2.6, 44, 4), (finMat = mat(0xc6ccd4, {roughness: 0.7, emissive: 0x7566ff, emissiveIntensity: 0})), 104);
+  for (let i = 0; i < 72; i++) { const a = i / 72 * Math.PI * 2, p0 = new THREE.Vector3(Math.cos(a) * RIX, 49.1, Math.sin(a) * RIZ), p1 = new THREE.Vector3(Math.cos(a) * ROX, 43.1, Math.sin(a) * ROZ); o.position.copy(p0).add(p1).multiplyScalar(0.5); o.lookAt(p1); o.scale.set(1, 1, p0.distanceTo(p1)); o.updateMatrix(); rib.setMatrixAt(i, o.matrix); }
+  for (let i = 0; i < 104; i++) { const a = i / 104 * Math.PI * 2; o.position.set(Math.cos(a) * (OX + 3), 22, Math.sin(a) * (OZ + 3)); o.scale.set(1, 1, 1); o.lookAt(o.position.x + Math.cos(a) / OX, 22, o.position.z + Math.sin(a) / OZ); o.updateMatrix(); fin.setMatrixAt(i, o.matrix); }
+  rib.castShadow = fin.castShadow = true; stad.add(rib, fin);
+  const L = 84.39, shape = r => { const s = new THREE.Shape(); s.absarc(0, L / 2, r, 0, Math.PI, false); s.absarc(0, -L / 2, r, Math.PI, Math.PI * 2, false); s.closePath(); return s; };
+  const apron = new THREE.Mesh(new THREE.CircleGeometry(1, 96).rotateX(-Math.PI / 2), mat(0x2c3239)); apron.scale.set(IX + 2, 1, IZ + 2); apron.position.y = 0.8; apron.receiveShadow = true; stad.add(apron);
+  const ts = shape(47.5); ts.holes.push(shape(36.5));
+  const track = new THREE.Mesh(new THREE.ShapeGeometry(ts, 48).rotateX(-Math.PI / 2), mat(0xa94e39)); track.position.y = 1.1; track.receiveShadow = true; stad.add(track);
+  const inf = new THREE.Mesh(new THREE.ShapeGeometry(shape(36.5), 48).rotateX(-Math.PI / 2), mat(0x2b5c34)); inf.position.y = 1.0; stad.add(inf);
+  const cv = document.createElement('canvas'); cv.width = 544; cv.height = 840; const g2 = cv.getContext('2d'), u = 8;
+  for (let i = 0; i < 14; i++) { g2.fillStyle = i % 2 ? '#3a8546' : '#347a3f'; g2.fillRect(0, i * 60, 544, 60); }
+  g2.strokeStyle = 'rgba(255,255,255,.9)'; g2.lineWidth = 2.5; g2.strokeRect(2, 2, 540, 836); g2.beginPath(); g2.moveTo(0, 420); g2.lineTo(544, 420); g2.stroke(); g2.beginPath(); g2.arc(272, 420, 9.15 * u, 0, 7); g2.stroke();
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+  const pitch = new THREE.Mesh(new THREE.PlaneGeometry(68, 105).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({map: tex, roughness: 0.95})); pitch.position.y = 1.2; pitch.receiveShadow = true; stad.add(pitch);
+  const stage = new THREE.Mesh(new THREE.BoxGeometry(46, 10, 14), mat(0x15181d)); stage.position.set(0, 5, 46); stage.castShadow = true; stad.add(stage);
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(36, 12), new THREE.MeshBasicMaterial({color: 0x7fb2ff, toneMapped: false})); scr.position.set(0, 18, 38.8); scr.rotation.y = Math.PI; stad.add(scr);
+}
+const glow = new THREE.PointLight(0xffe2b5, 2.2, 340, 0); glow.position.set(SC.x, 46, SC.z); scene.add(glow);
+
+const nightPts = [];
+/* landmark buildings: floodlit facades and LED outlines after dark */
+const LMK = [
+  [/Unifi Arena/i, 0x4fd2ff], [/^SP17 Bukit Jalil/i, 0x5aa8ff], [/^SP18 Sri Petaling/i, 0xff9150],
+  [/Endah Parade|Pinnacle Mall|Plaza Serdang Raya/i, 0xffbf73],
+  [/^MIMOS$|Wisma Standard Chartered|The Link 2|Majlis Sukan Negara|National Squash|IRIS Corporation/i, 0x7fa6e6],
+  [[953, -120], 0xa77be8], [[-405, -438], 0x8fb8e8], [[-446, -567], 0x7fa6e6]
+];
+const keyOf = b => { for (const [k, c] of LMK) if (k instanceof RegExp ? k.test(b.n || '') : pip(k[0], k[1], b.p)) return c; return null; };
+const LK = {pos: [], col: [], em: [], idx: [], n: 0}, LL = {pos: [], col: []}, eC = new THREE.Color();
+const lv = (x, y, z, c, s) => { LK.pos.push(x, y, z); LK.col.push(c.r, c.g, c.b); LK.em.push(eC.r * s, eC.g * s, eC.b * s); return LK.n++; };
+function landmark(v, y0, h, c, em) {
+  eC.setHex(em);
+  for (let i = 0; i < v.length; i++) {
+    const p0 = v[i], p1 = v[(i + 1) % v.length];
+    const a = lv(p0.x, y0, p0.y, c, 1.05), b = lv(p1.x, y0, p1.y, c, 1.05), d = lv(p1.x, y0 + h, p1.y, c, 0.22), e = lv(p0.x, y0 + h, p0.y, c, 0.22);
+    LK.idx.push(a, b, d, a, d, e);
+    for (const [q, y, s] of [[p0, y0 + h + 0.4, 1.7], [p1, y0 + h + 0.4, 1.7], [p0, y0 + 0.6, 0.8], [p1, y0 + 0.6, 0.8]]) { LL.pos.push(q.x, y, q.y); LL.col.push(eC.r * s, eC.g * s, eC.b * s); }
+  }
+  let tris; try { tris = THREE.ShapeUtils.triangulateShape(v, []); } catch (e) { return; }
+  const base = LK.n, tc = c.clone().offsetHSL(0, 0, 0.07); for (const q of v) lv(q.x, y0 + h, q.y, tc, 0.12);
+  for (const t of tris) LK.idx.push(base + t[0], base + t[2], base + t[1]);
+}
+
+/* buildings from OpenStreetMap, extruded */
+let bldMat;
+{
+  const geo = new Geo(), wall = new THREE.Color(), top = new THREE.Color(), lo = new THREE.Color(0x2c333d), hi = new THREE.Color(0x56627a);
+  for (const b of D.buildings) {
+    if ((b.st && !/Unifi Arena/i.test(b.n || '')) || /Nasional/i.test(b.n || '')) continue;
+    const v = toV2(b.p); if (v.length < 3) continue;
+    let cx = 0, cz = 0; for (const p of v) { cx += p.x; cz += p.y; } cx /= v.length; cz /= v.length;
+    if (stadiumPoly && pip(cx, cz, stadiumPoly)) continue;
+    let h = b.h, y0 = 0;
+    if (/Unifi Arena/i.test(b.n || '')) h = Math.max(h, 30);
+    if (/SP17|Bukit Jalil$/i.test(b.n || '') && h <= 8) { y0 = 13; h = 3; }
+    wall.copy(lo).lerp(hi, Math.min(1, (h + y0) / 140)); top.copy(wall).offsetHSL(0, 0, 0.07);
+    const kc = keyOf(b);
+    if (kc != null) { landmark(v, y0, h, wall.clone().offsetHSL(0, 0, 0.06), kc); continue; }
+    for (let i = 0; i < v.length; i++) {
+      const p0 = v[i], p1 = v[(i + 1) % v.length];
+      const a = geo.v(p0.x, y0, p0.y, wall), bb = geo.v(p1.x, y0, p1.y, wall), c = geo.v(p1.x, y0 + h, p1.y, wall), d = geo.v(p0.x, y0 + h, p0.y, wall);
+      geo.tri(a, bb, c); geo.tri(a, c, d);
+    }
+    flatPoly(geo, v, y0 + h, top);
+  }
+  bldMat = new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.85, side: THREE.DoubleSide, emissive: 0x1c1810, emissiveIntensity: 0});
+  const m = geo.mesh(bldMat);
+  m.castShadow = true; m.receiveShadow = true; scene.add(m);
+  const lg = new THREE.BufferGeometry();
+  lg.setAttribute('position', new THREE.Float32BufferAttribute(LK.pos, 3)); lg.setAttribute('color', new THREE.Float32BufferAttribute(LK.col, 3));
+  lg.setAttribute('aEm', new THREE.Float32BufferAttribute(LK.em, 3)); lg.setIndex(LK.idx); lg.computeVertexNormals();
+  const lm = new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.6, metalness: 0.1, side: THREE.DoubleSide});
+  lm.onBeforeCompile = sh => {
+    sh.uniforms.uNight = nightU;
+    sh.vertexShader = 'attribute vec3 aEm;\nvarying vec3 vEm;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vEm = aEm;');
+    sh.fragmentShader = 'uniform float uNight;\nvarying vec3 vEm;\n' + sh.fragmentShader.replace('vec3 totalEmissiveRadiance = emissive;', 'vec3 totalEmissiveRadiance = emissive + vEm * uNight;');
+  };
+  const lmesh = new THREE.Mesh(lg, lm); lmesh.castShadow = lmesh.receiveShadow = true; scene.add(lmesh);
+  const eg = new THREE.BufferGeometry(); eg.setAttribute('position', new THREE.Float32BufferAttribute(LL.pos, 3)); eg.setAttribute('color', new THREE.Float32BufferAttribute(LL.col, 3));
+  const edges = new THREE.LineSegments(eg, new THREE.LineBasicMaterial({vertexColors: true, transparent: true, opacity: 0, toneMapped: false, depthWrite: false, blending: THREE.AdditiveBlending}));
+  scene.add(edges); nightPts.push([edges, 1]);
+}
+/* lit windows and street lamps, visible after dark */
+{
+  const pos = [], col = [], warm = new THREE.Color(0xffd9a0), cool = new THREE.Color(0xd6e6ff), MAX = 9000;
+  for (const b of D.buildings) {
+    if (pos.length / 3 >= MAX || b.h < 14 || b.st || /Nasional/i.test(b.n || '')) continue;
+    const v = toV2(b.p); if (v.length < 3) continue;
+    let per = 0; for (let i = 0; i < v.length; i++) per += v[i].distanceTo(v[(i + 1) % v.length]);
+    const n = Math.min(60, Math.round(per * b.h / 260));
+    for (let k = 0; k < n; k++) {
+      const i = Math.floor(rnd() * v.length), a = v[i], c2 = v[(i + 1) % v.length], f = rnd();
+      pos.push(a.x + (c2.x - a.x) * f, 3 + rnd() * (b.h - 5), a.y + (c2.y - a.y) * f);
+      const c = rnd() < 0.7 ? warm : cool, s = 0.55 + rnd() * 0.45; col.push(c.r * s, c.g * s, c.b * s);
+    }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3));
+  const pts = new THREE.Points(g, new THREE.PointsMaterial({size: 2.4, map: null, vertexColors: true, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending}));
+  scene.add(pts); nightPts.push([pts, 0.95]);
+  const lp = [];
+  for (const r of D.roads) {
+    if (r.c > 3) continue;
+    for (let i = 0; i + 3 < r.p.length; i += 2) {
+      const x0 = r.p[i], z0 = r.p[i + 1], x1 = r.p[i + 2], z1 = r.p[i + 3], L = Math.hypot(x1 - x0, z1 - z0);
+      if (Math.hypot(x0, z0) > 1700) continue;
+      for (let d = 0; d < L; d += 42) lp.push(x0 + (x1 - x0) * d / L, r.b ? 17 : 8, z0 + (z1 - z0) * d / L);
+    }
+  }
+  const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(lp, 3));
+  const lamps = new THREE.Points(lg, new THREE.PointsMaterial({size: 7, color: 0xffb35c, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending}));
+  scene.add(lamps); nightPts.push([lamps, 0.9]);
+}
+
+/* trees inside green areas */
+{
+  const geo = new THREE.ConeGeometry(4.2, 12, 7).translate(0, 6, 0), MAX = 3500;
+  const im = new THREE.InstancedMesh(geo, mat(0xffffff, {roughness: 0.9}), MAX), o = new THREE.Object3D(), c = new THREE.Color();
+  let n = 0;
+  for (const a of D.areas) {
+    if (a.k !== 'g' || n >= MAX) continue;
+    const v = toV2(a.p), ar = polyArea(v); if (ar < 1500) continue;
+    let x0 = 1e9, x1 = -1e9, z0 = 1e9, z1 = -1e9; for (const p of v) { x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); z0 = Math.min(z0, p.y); z1 = Math.max(z1, p.y); }
+    const want = Math.min(140, ar / 650);
+    for (let k = 0, tries = 0; k < want && tries < want * 6 && n < MAX; tries++) {
+      const x = x0 + rnd() * (x1 - x0), z = z0 + rnd() * (z1 - z0);
+      if (!pip(x, z, a.p) || (stadiumPoly && pip(x, z, stadiumPoly))) continue;
+      const s = 0.7 + rnd() * 0.8; o.position.set(x, 0, z); o.scale.set(s, s * (0.8 + rnd() * 0.5), s); o.rotation.y = rnd() * 6; o.updateMatrix();
+      im.setMatrixAt(n, o.matrix); im.setColorAt(n, c.setHSL(0.33 + rnd() * 0.06, 0.38, 0.17 + rnd() * 0.08)); n++; k++;
+    }
+  }
+  im.count = n; im.castShadow = true; im.receiveShadow = true; scene.add(im);
+}
+
+/* LRT viaduct and stations */
+{
+  const gm = mat(0x9aa1ab, {roughness: 0.6}), pm = mat(0x6f7782);
+  for (const r of D.rail) {
+    const y = r.b ? 11 : 1.2;
+    for (let i = 0; i + 3 < r.p.length; i += 2) {
+      const x0 = r.p[i], z0 = r.p[i + 1], x1 = r.p[i + 2], z1 = r.p[i + 3], len = Math.hypot(x1 - x0, z1 - z0); if (len < 0.5) continue;
+      const beam = add(new THREE.Mesh(new THREE.BoxGeometry(len + 0.4, 2.2, r.b ? 8 : 4), gm));
+      beam.position.set((x0 + x1) / 2, y, (z0 + z1) / 2); beam.rotation.y = -Math.atan2(z1 - z0, x1 - x0);
+      if (r.b) for (let d = 15; d < len; d += 35) { const p = add(new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.8, 11, 8), pm)); p.position.set(x0 + (x1 - x0) * d / len, 5.5, z0 + (z1 - z0) * d / len); }
+    }
+  }
+  for (const k of ['bj', 'sp']) {
+    const [x, z] = G.station[k]; let best = 1e9, ang = 0;
+    for (const r of D.rail) for (let i = 0; i + 3 < r.p.length; i += 2) {
+      const mx = (r.p[i] + r.p[i + 2]) / 2, mz = (r.p[i + 1] + r.p[i + 3]) / 2, d = Math.hypot(mx - x, mz - z);
+      if (d < best) { best = d; ang = -Math.atan2(r.p[i + 3] - r.p[i + 1], r.p[i + 2] - r.p[i]); }
+    }
+    const grp = new THREE.Group(); grp.position.set(x, 0, z); grp.rotation.y = ang; scene.add(grp);
+    const plat = new THREE.Mesh(new THREE.BoxGeometry(110, 3, 20), mat(0x8a929c)); plat.position.y = 12.5; grp.add(plat);
+    const rf = new THREE.Mesh(new THREE.BoxGeometry(116, 1.4, 24), mat(0xd9dee5, {roughness: 0.5})); rf.position.y = 21; grp.add(rf);
+    grp.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+  }
+}
+
+/* hubs */
+{
+  const [hx, hz] = G.node.hub;
+  const can = add(new THREE.Mesh(new THREE.BoxGeometry(70, 1.2, 18), mat(0xd9dee5, {roughness: 0.5}))); can.position.set(hx, 7, hz);
+  for (let i = 0; i < 8; i++) { const bus = add(new THREE.Mesh(new THREE.BoxGeometry(12, 3.4, 2.8), mat(i % 3 ? 0xe9edf2 : 0x2c6fd1, {roughness: 0.5}))); bus.position.set(hx - 52 + i * 15, 1.9, hz + 22); }
+  const [ex, ez] = G.node.eh;
+  const pad = add(new THREE.Mesh(new THREE.BoxGeometry(80, 0.4, 26), mat(0x3a2f58)), false, true); pad.position.set(ex, 0.9, ez + 30);
+  for (let i = 0; i < 10; i++) { const car = add(new THREE.Mesh(new THREE.BoxGeometry(4.6, 1.6, 2), mat([0xdfe3e8, 0x8a929c, 0x2c3440][i % 3], {roughness: 0.5}))); car.position.set(ex - 36 + i * 8, 1.9, ez + 30 + (i % 2 ? 5 : -5)); }
+}
+
+/* gate markers */
+const gateObj = {};
+for (const [L, c] of Object.entries(G.gates)) {
+  const post = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 18, 12), new THREE.MeshStandardMaterial({color: 0xeef1f5, emissive: 0xeef1f5, emissiveIntensity: 0.5}));
+  post.position.set(c[0], 9, c[1]); scene.add(post); gateObj[L] = {c};
+}
+
+/* lit rings for the places without a queue model; colour = crowding around them */
+const placeRings = [];
+for (const p of O.places) {
+  if (!['gate', 'car', 'walk', 'bus', 'offsite', 'pnr'].includes(p.kind) || p.id === 'cp-A') continue;
+  const r = {gate: 17, car: 30, walk: 15, bus: 10, offsite: 60, pnr: 34}[p.kind];
+  const m = new THREE.Mesh(new THREE.RingGeometry(r - 2.4, r + 2.4, 48).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({color: 0x0aac23, transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false, toneMapped: false}));
+  m.position.set(p.c[0], 1.9, p.c[1]); scene.add(m);
+  if (p.kind === 'bus') { const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 6, 6), mat(0xdfe3e8)); pole.position.set(p.c[0], 3, p.c[1]); scene.add(pole); }
+  placeRings.push({p, m});
+}
+function updatePlaceRings() { for (const {p, m} of placeRings) { const st = O.placeStatus(p); if (st) m.material.color.set(st.hex); } }
+
+/* walking network from OSM roads and footpaths; Dijkstra for every gate to destination pair */
+const VX = [], VZ = [], ADJ = [], VMAP = new Map();
+const vid = (x, z) => { const k = x + ',' + z; let i = VMAP.get(k); if (i === undefined) { i = VX.length; VMAP.set(k, i); VX.push(x); VZ.push(z); ADJ.push([]); } return i; };
+for (const r of D.roads) {
+  if (r.c === 0) continue;
+  const w = r.c === 6 ? 0.85 : r.c >= 4 ? 1 : 1.2;
+  for (let i = 0; i + 3 < r.p.length; i += 2) { const a = vid(r.p[i], r.p[i + 1]), b = vid(r.p[i + 2], r.p[i + 3]); if (a === b) continue; const L = Math.hypot(VX[a] - VX[b], VZ[a] - VZ[b]) * w; ADJ[a].push(b, L); ADJ[b].push(a, L); }
+}
+const nearest = (x, z) => { let bi = -1, bd = 1e18; for (let i = 0; i < VX.length; i++) { if (!ADJ[i].length) continue; const d = (VX[i] - x) ** 2 + (VZ[i] - z) ** 2; if (d < bd) { bd = d; bi = i; } } return bi; };
+function dijkstra(s, t) {
+  const n = VX.length, dist = new Float64Array(n).fill(Infinity), prev = new Int32Array(n).fill(-1), heap = [[0, s]]; dist[s] = 0;
+  const push = it => { heap.push(it); let i = heap.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+  const pop = () => { const top = heap[0], last = heap.pop(); if (heap.length) { heap[0] = last; let i = 0; for (;;) { const l = i * 2 + 1, r = l + 1; let m = i; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; } } return top; };
+  while (heap.length) { const [d, u] = pop(); if (u === t) break; if (d > dist[u]) continue; const A = ADJ[u]; for (let j = 0; j < A.length; j += 2) { const v = A[j], nd = d + A[j + 1]; if (nd < dist[v]) { dist[v] = nd; prev[v] = u; push([nd, v]); } } }
+  if (prev[t] === -1 && s !== t) return null;
+  const path = []; for (let u = t; u !== -1; u = prev[u]) path.push([VX[u], VZ[u]]); return path.reverse();
+}
+const N = 180, POOL = 170, routes = [];
+const snapCache = new Map(), snap = (x, z) => { const k = x + ',' + z; if (!snapCache.has(k)) snapCache.set(k, nearest(x, z)); return snapCache.get(k); };
+for (const L of Object.keys(G.gates)) for (const key of Object.keys(G.node)) {
+  const [gx, gz] = G.gates[L], [dx, dz] = G.node[key];
+  const out = [gx + (gx - SC.x) * 0.12, gz + (gz - SC.z) * 0.12];
+  let path = dijkstra(snap(out[0], out[1]), snap(dx, dz));
+  path = path ? [[gx, gz], out, ...path, [dx, dz]] : [[gx, gz], out, [dx, dz]];
+  const cum = [0]; for (let i = 1; i < path.length; i++) cum.push(cum[i - 1] + Math.hypot(path[i][0] - path[i - 1][0], path[i][1] - path[i - 1][1]));
+  const len = cum[cum.length - 1] || 1, lut = new Float32Array(N * 2), perp = new Float32Array(N * 2);
+  for (let i = 0, j = 0; i < N; i++) {
+    const s = i / (N - 1) * len; while (j < cum.length - 2 && cum[j + 1] < s) j++;
+    const seg = cum[j + 1] - cum[j] || 1, f = (s - cum[j]) / seg, a = path[j], b = path[j + 1];
+    lut[i * 2] = a[0] + (b[0] - a[0]) * f; lut[i * 2 + 1] = a[1] + (b[1] - a[1]) * f;
+    const L2 = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; perp[i * 2] = -(b[1] - a[1]) / L2; perp[i * 2 + 1] = (b[0] - a[0]) / L2;
+  }
+  const off = new Float32Array(POOL), lat = new Float32Array(POOL), rank = Array.from({length: POOL}, (_, i) => i).sort(() => rnd() - 0.5);
+  for (let i = 0; i < POOL; i++) { off[i] = rnd(); lat[i] = (rnd() - 0.5) * 7; }
+  const colKey = key.startsWith('cp') ? 'car' : key.startsWith('w') ? 'gate' : key;
+  routes.push({id: L + '-' + key, key, gate: L, lut, perp, len, walk: len / 75, off, lat, rank, phase: rnd(), col: HEXN[colKey]});
+}
+const dotTex = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 64; const g = cv.getContext('2d'), gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(0.45, 'rgba(255,255,255,.9)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const wPos = new Float32Array(routes.length * POOL * 3), wCol = new Float32Array(routes.length * POOL * 3);
+routes.forEach((r, ri) => { for (let i = 0; i < POOL; i++) { const j = (ri * POOL + i) * 3, v = 0.8 + rnd() * 0.35; wCol[j] = r.col.r * v; wCol[j + 1] = r.col.g * v; wCol[j + 2] = r.col.b * v; wPos[j + 1] = -999; } });
+const wGeo = new THREE.BufferGeometry(); wGeo.setAttribute('position', new THREE.BufferAttribute(wPos, 3)); wGeo.setAttribute('color', new THREE.BufferAttribute(wCol, 3));
+const walkers = new THREE.Points(wGeo, new THREE.PointsMaterial({size: 7, map: dotTex, vertexColors: true, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending}));
+walkers.frustumCulled = false; scene.add(walkers);
+
+/* queue clouds with capacity rings */
+const QP = 700, clouds = {};
+function cloud(id, cx, cz, color, capPeople) {
+  const pos = new Float32Array(QP * 3), col = new Float32Array(QP * 3);
+  for (let i = 0; i < QP; i++) { const r = 3.1 * Math.sqrt(i + 0.5), a = i * 2.39996; pos[i * 3] = cx + Math.cos(a) * r; pos[i * 3 + 1] = -999; pos[i * 3 + 2] = cz + Math.sin(a) * r; const v = 0.75 + rnd() * 0.4; col[i * 3] = color.r * v; col[i * 3 + 1] = color.g * v; col[i * 3 + 2] = color.b * v; }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const pts = new THREE.Points(g, new THREE.PointsMaterial({size: 6.5, map: dotTex, vertexColors: true, transparent: true, depthWrite: false, alphaTest: 0.05}));
+  pts.frustumCulled = false; scene.add(pts);
+  if (capPeople) { const r = 3.1 * Math.sqrt(capPeople / 25); const ring = new THREE.Mesh(new THREE.RingGeometry(r - 1.6, r + 1.6, 128).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({color: 0xdc3c3d, transparent: true, opacity: 0.85, side: THREE.DoubleSide, depthWrite: false})); ring.position.set(cx, 1.3, cz); scene.add(ring); }
+  clouds[id] = {pts, shown: -1};
+}
+for (const k of ['bj', 'sp', 'hub', 'eh']) cloud(k, G.node[k][0], G.node[k][1], HEXN[k], O.P.nodes[k].cap);
+for (const [L, c] of Object.entries(G.gates)) { const ox = c[0] + (c[0] - SC.x) * 0.22, oz = c[1] + (c[1] - SC.z) * 0.22; cloud('g' + L, ox, oz, HEXN.gate, 0); }
+for (const k of ['cpB', 'cpC', 'cpD', 'cpE']) cloud(k, G.node[k][0], G.node[k][1], HEXN.car, 0);
+/* crowd inside the stadium */
+const FP = 2400, fPos = new Float32Array(FP * 3);
+for (let i = 0; i < FP; i++) {
+  const a = rnd() * Math.PI * 2, onPitch = i % 5 === 0;
+  let lx, ly, lz;
+  if (onPitch) { lx = (rnd() - 0.5) * 60; lz = -45 + rnd() * 80; ly = 2.2; }
+  else { const s = 0.04 + rnd() * 0.9, y = s < 0.42 ? 2.2 + s / 0.42 * 12.8 : 19 + (s - 0.48) / 0.48 * 21; lx = Math.cos(a) * (IX + (OX - IX) * s); lz = Math.sin(a) * (IZ + (OZ - IZ) * s); ly = y + 1; }
+  const ca = Math.cos(SC.ang), sa = Math.sin(SC.ang);
+  fPos[i * 3] = SC.x + lx * ca + lz * sa; fPos[i * 3 + 1] = -999; fPos[i * 3 + 2] = SC.z - lx * sa + lz * ca;
+  fPos[i * 3 + 1] = ly;
+}
+const fY = fPos.filter((_, i) => i % 3 === 1);
+const fGeo = new THREE.BufferGeometry(); fGeo.setAttribute('position', new THREE.BufferAttribute(fPos, 3));
+const fans = new THREE.Points(fGeo, new THREE.PointsMaterial({size: 2.6, map: dotTex, color: 0xffe9c2, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending}));
+fans.frustumCulled = false; scene.add(fans);
+
+/* congestion heatmap on the ground, redrawn from the live simulation.
+   Walkways and plazas: people per m² over about 30 m. Queues are packed at ~1.3 people/m²,
+   walking streams are scaled to a ~8 m walkway, and the stadium counts two seating tiers.
+   Before entry, ~60% of arrivals spend ~25 min in the plaza (food, merch); after the show
+   leavers take ~12 min to clear the plaza, bunching at the gates.
+   Roads: traffic as a share of road capacity (concert cars and pick-ups, office rush, school dismissals),
+   drawn on the same scale so 1.0 of capacity reads as Critical. Bands follow Fruin walkway levels of service. */
+const HC = 15, HX0 = -1500, HZ0 = -1450, HW = 194, HH = 200, HAREA = HC * HC, HMAX = 1.6, HN = HW * HH;
+const hA = new Float32Array(HN), hB = new Float32Array(HN), hV = new Float32Array(HN);
+const hcv = document.createElement('canvas'); hcv.width = HW; hcv.height = HH;
+const hctx = hcv.getContext('2d'), himg = hctx.createImageData(HW, HH);
+const htex = new THREE.CanvasTexture(hcv); htex.colorSpace = THREE.SRGBColorSpace; htex.generateMipmaps = false; htex.minFilter = htex.magFilter = THREE.LinearFilter;
+const heat = new THREE.Mesh(new THREE.PlaneGeometry(HW * HC, HH * HC).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({map: htex, transparent: true, depthWrite: false, toneMapped: false}));
+heat.position.set(HX0 + HW * HC / 2, 1.5, HZ0 + HH * HC / 2); heat.renderOrder = -1; scene.add(heat);
+const HSTOPS = [[0, 0x0aac23, 0], [0.04, 0x0aac23, 0], [0.1, 0x0aac23, 0.42], [0.3, 0xfbb315, 0.6], [0.7, 0xf18a59, 0.74], [1.1, 0xdc3c3d, 0.86], [1.6, 0xb51a26, 0.92]];
+const HLUT = new Uint8ClampedArray(256 * 4);
+for (let i = 0; i < 256; i++) {
+  const v = i / 255 * HMAX; let k = 0; while (k < HSTOPS.length - 2 && HSTOPS[k + 1][0] <= v) k++;
+  const [v0, c0, a0] = HSTOPS[k], [v1, c1, a1] = HSTOPS[k + 1], f = Math.max(0, Math.min(1, (v - v0) / (v1 - v0)));
+  const ch = (x, y) => Math.round(x + (y - x) * f);
+  HLUT[i * 4] = ch(c0 >> 16 & 255, c1 >> 16 & 255); HLUT[i * 4 + 1] = ch(c0 >> 8 & 255, c1 >> 8 & 255); HLUT[i * 4 + 2] = ch(c0 & 255, c1 & 255);
+  HLUT[i * 4 + 3] = Math.round((a0 + (a1 - a0) * f) * 255);
+}
+const cellOf = (x, z) => { const i = Math.floor((x - HX0) / HC), j = Math.floor((z - HZ0) / HC); return i < 0 || j < 0 || i >= HW || j >= HH ? -1 : j * HW + i; };
+const hAdd = (x, z, n) => {
+  const fx = (x - HX0) / HC - 0.5, fz = (z - HZ0) / HC - 0.5, i = Math.floor(fx), j = Math.floor(fz);
+  if (i < 0 || j < 0 || i >= HW - 1 || j >= HH - 1) return;
+  const u = fx - i, w = fz - j, k = j * HW + i;
+  hA[k] += n * (1 - u) * (1 - w); hA[k + 1] += n * u * (1 - w); hA[k + HW] += n * (1 - u) * w; hA[k + HW + 1] += n * u * w;
+};
+const diskCells = (x, z, r, test) => {
+  const out = [];
+  for (let j = Math.max(0, Math.floor((z - r - HZ0) / HC)); j <= Math.min(HH - 1, Math.ceil((z + r - HZ0) / HC)); j++)
+    for (let i = Math.max(0, Math.floor((x - r - HX0) / HC)); i <= Math.min(HW - 1, Math.ceil((x + r - HX0) / HC)); i++) {
+      const cx = HX0 + (i + 0.5) * HC, cz = HZ0 + (j + 0.5) * HC;
+      if (test ? test(cx, cz) : (cx - x) ** 2 + (cz - z) ** 2 <= r * r) out.push(j * HW + i);
+    }
+  return out;
+};
+const hDisk = (x, z, n, dens) => {
+  if (!(n > 0)) return;
+  const r = Math.sqrt(n / (Math.PI * dens));
+  const cells = r < HC * 0.7 ? [] : diskCells(x, z, r);
+  if (!cells.length) return hAdd(x, z, n);
+  const each = n / cells.length; for (const k of cells) hA[k] += each;
+};
+const mkKernel = sd => { const K = [], R = Math.ceil(sd * 3); let s = 0; for (let d = -R; d <= R; d++) { const w = Math.exp(-d * d / (2 * sd * sd)); K.push(w); s += w; } return K.map(w => w / s); };
+function blur(src, tmp, K) {
+  const R = (K.length - 1) / 2;
+  for (let j = 0; j < HH; j++) { const row = j * HW; for (let i = 0; i < HW; i++) { let s = 0; for (let d = -R; d <= R; d++) { const ii = i + d; if (ii >= 0 && ii < HW) s += src[row + ii] * K[d + R]; } tmp[row + i] = s; } }
+  for (let j = 0; j < HH; j++) for (let i = 0; i < HW; i++) { let s = 0; for (let d = -R; d <= R; d++) { const jj = j + d; if (jj >= 0 && jj < HH) s += tmp[jj * HW + i] * K[d + R]; } src[j * HW + i] = s; }
+}
+const KPED = mkKernel(1.0), KROAD = mkKernel(0.7);
+/* stadium bowl and the plaza ring around it */
+const sCos = Math.cos(SC.ang), sSin = Math.sin(SC.ang), avgR = (OX + OZ) / 2;
+const rho = (x, z) => { const dx = x - SC.x, dz = z - SC.z, lx = dx * sCos - dz * sSin, lz = dx * sSin + dz * sCos; return Math.sqrt((lx / OX) ** 2 + (lz / OZ) ** 2); };
+const stadCells = diskCells(SC.x, SC.z, Math.max(OX, OZ) + HC, (x, z) => rho(x, z) <= 1);
+const gateList = Object.entries(G.gates);
+const ring = diskCells(SC.x, SC.z, Math.max(OX, OZ) + 140, (x, z) => { const r = rho(x, z); return r > 1 && r < 1 + 130 / avgR; }).map(k => {
+  const x = HX0 + (k % HW + 0.5) * HC, z = HZ0 + (Math.floor(k / HW) + 0.5) * HC;
+  const near = gateList.map(([L, c]) => Math.exp(-((x - c[0]) ** 2 + (z - c[1]) ** 2) / (2 * 60 * 60)));
+  return {k, e: (rho(x, z) - 1) * avgR, near};
+});
+const perim = Math.PI * (3 * (OX + OZ) - Math.sqrt((3 * OX + OZ) * (OX + 3 * OZ)));
+function plaza(n, gateW) {
+  if (!(n > 0)) return;
+  const W = Math.max(30, Math.min(130, n / (1.6 * perim)));
+  let tot = 0; const w = [];
+  for (const c of ring) { if (c.e > W) { w.push(0); continue; } let g = 1; c.near.forEach((v, i) => { g += 3 * v * gateW[i]; }); w.push(g); tot += g; }
+  if (!tot) return;
+  ring.forEach((c, i) => { if (w[i]) hA[c.k] += n * w[i] / tot; });
+}
+/* roads, split by what loads them: the concert, office commuters, school runs */
+const rE = new Float32Array(HN), rO = new Float32Array(HN), rS = new Float32Array(HN), rTmp = new Float32Array(HN);
+const OFFICES = [[0, 850], [599, 924], [953, -120], [1449, 9], [-1290, 280], [370, 712]];
+{
+  const near = (x, z, pts, sd) => { let m = 0; for (const [px, pz] of pts) m = Math.max(m, Math.exp(-((x - px) ** 2 + (z - pz) ** 2) / (2 * sd * sd))); return m; };
+  const SCH = G.schools.map(s => s.c);
+  for (const r of D.roads) {
+    if (r.c > 4) continue;
+    const wc = r.c <= 1 ? 1 : r.c <= 3 ? 0.85 : 0.55;
+    for (let i = 0; i + 3 < r.p.length; i += 2) {
+      const x0 = r.p[i], z0 = r.p[i + 1], x1 = r.p[i + 2], z1 = r.p[i + 3], L = Math.hypot(x1 - x0, z1 - z0);
+      for (let d = 0; d <= L; d += 6) {
+        const x = x0 + (x1 - x0) * d / (L || 1), z = z0 + (z1 - z0) * d / (L || 1), k = cellOf(x, z); if (k < 0) continue;
+        const fe = wc * (r.c <= 3 ? Math.max(0.25, Math.min(1, 1.3 - Math.hypot(x - SC.x, z - SC.z) / 1300)) : 0.3);
+        const fo = wc * (0.5 + 0.5 * near(x, z, OFFICES, 420));
+        const fs = wc * near(x, z, SCH, 230);
+        if (fe > rE[k]) rE[k] = fe; if (fo > rO[k]) rO[k] = fo; if (fs > rS[k]) rS[k] = fs;
+      }
+    }
+  }
+  blur(rE, rTmp, KROAD); blur(rO, rTmp, KROAD); blur(rS, rTmp, KROAD);
+  for (const a of [rE, rO, rS]) for (let i = 0; i < HN; i++) a[i] = Math.min(1, a[i] * 1.9);
+}
+const PLACES = [
+  ...gateList.map(([L, c]) => ['Gate ' + L, c]), ['Bukit Jalil LRT', G.node.bj], ['Sri Petaling LRT', G.node.sp], ['the shuttle hub', G.node.hub], ['the e-hailing hub', G.node.eh],
+  ['the stadium', [SC.x, SC.z]], ['Technology Park Malaysia', [0, 850]], ['MIMOS', [599, 924]], ['APU', [953, -120]], ['Endah Parade', [384, -933]],
+  ...G.schools.map(s => [s.n.replace(/Sekolah Menengah Kebangsaan/, 'SMK').replace(/Sekolah Kebangsaan/, 'SK').replace(/ - .*/, ''), s.c])
+];
+const stats = {peak: 0, at: '', crit: 0, crowd: 0};
+function updateHeat() {
+  const S = O.sim, R = S.modes[O.mode], t = O.t, fl = O.flows(t);
+  hA.fill(0);
+  if (stadCells.length) { const inside = R.inside[t] * 0.5; for (const k of stadCells) hA[k] += inside / stadCells.length; }
+  for (const r of routes) {
+    const f = fl[r.id]; if (!f) continue;
+    const rate = Math.max(f.in, f.out); if (!(rate > 0)) continue;
+    const per = rate * r.walk * 8 / N;
+    for (let i = 0; i < N; i++) hAdd(r.lut[i * 2], r.lut[i * 2 + 1], per);
+  }
+  for (const k of ['bj', 'sp', 'hub', 'eh']) hDisk(G.node[k][0], G.node[k][1], R[k].Q[t], 1.3);
+  let loiter = 0, leaving = 0;
+  for (let k = 0; k < 25 && t - k >= 0; k++) loiter += S.arr[t - k] * 0.6;
+  for (let k = 0; k < 12 && t - k >= 0; k++) leaving += R.exits[t - k];
+  const exitW = gateList.map(([L]) => { let s = 0; for (const key in O.EXIT[O.mode]) s += O.EXIT[O.mode][key][L] || 0; return s; });
+  const mx = Math.max(...exitW) || 1;
+  plaza(S.gateQ[t] + loiter, gateList.map(() => 1));
+  plaza(leaving, exitW.map(v => v / mx));
+  for (const k of ['cpB', 'cpC', 'cpD', 'cpE']) hDisk(G.node[k][0], G.node[k][1], R.car.Q[t] * 2.4 * O.CP_SHARE[k], 0.6);
+  const sp = S.bg.school[t] / Math.max(0.01, O.P.background ? O.P.background.schoolLoad || 0.35 : 0.35);
+  if (sp > 0.02) for (const s of G.schools) hDisk(s.c[0], s.c[1], 450 * sp, 1.2);
+  blur(hA, hB, KPED);
+  const ev = R.car.load[t], of = S.bg.office[t], sc = S.bg.school[t];
+  let peak = 0, pk = 0, crit = 0, crowd = 0;
+  const px = himg.data;
+  for (let i = 0; i < HN; i++) {
+    const v = hA[i] / HAREA + 1.1 * (rE[i] * ev + rO[i] * of + rS[i] * sc);
+    hV[i] = v;
+    if (v > peak) { peak = v; pk = i; }
+    if (v >= 1.1) crit++; else if (v >= 0.7) crowd++;
+    const li = Math.min(255, Math.round(v / HMAX * 255)) * 4, o = i * 4;
+    px[o] = HLUT[li]; px[o + 1] = HLUT[li + 1]; px[o + 2] = HLUT[li + 2]; px[o + 3] = HLUT[li + 3];
+  }
+  hctx.putImageData(himg, 0, 0); htex.needsUpdate = true;
+  const x = HX0 + (pk % HW + 0.5) * HC, z = HZ0 + (Math.floor(pk / HW) + 0.5) * HC;
+  let best = '', bd = 1e18; for (const [n, c] of PLACES) { const d = (c[0] - x) ** 2 + (c[1] - z) ** 2; if (d < bd) { bd = d; best = n; } }
+  Object.assign(stats, {peak, at: best, crit: crit * HAREA, crowd: crowd * HAREA});
+  return stats;
+}
+OKL.heatStats = () => ({...stats});
+/* crowding level at a spot: the highest heatmap value within about 20 m */
+O.heatAt = (x, z) => {
+  const i = Math.floor((x - HX0) / HC), j = Math.floor((z - HZ0) / HC); let m = 0;
+  for (let dj = -1; dj <= 1; dj++) for (let di = -1; di <= 1; di++) { const ii = i + di, jj = j + dj; if (ii >= 0 && jj >= 0 && ii < HW && jj < HH) m = Math.max(m, hV[jj * HW + ii]); }
+  return m;
+};
+let heatOn = true, heatWait = 0, heatKey = '';
+const heatBtn = document.getElementById('heatBtn'), heatLegend = document.getElementById('heatKey'), heatPeak = document.getElementById('heatPeak');
+function toggleHeat() { heatOn = !heatOn; heat.visible = heatOn; heatLegend.hidden = !heatOn; heatBtn.setAttribute('aria-pressed', heatOn); heatKey = ''; }
+heatBtn.addEventListener('click', toggleHeat);
+const HWORDS = [[1.1, 'Critical'], [0.7, 'Crowded'], [0.3, 'Busy'], [0.1, 'Moving'], [0, 'Quiet']];
+
+/* labels */
+const label = (html, cls, x, y, z) => { const d = document.createElement('div'); d.className = cls; d.innerHTML = html; const o = new CSS2DObject(d); o.position.set(x, y, z); scene.add(o); return {o, d}; };
+const flyOn = (lab, id) => {
+  const el = lab.d; el.dataset.place = id; el.title = 'Click to fly here';
+  el.addEventListener('click', e => { if (el.classList.contains('tag') && !e.target.closest('.h')) return; e.stopPropagation(); O.fly(id); });
+  el.addEventListener('wheel', e => { e.preventDefault(); renderer.domElement.dispatchEvent(new WheelEvent('wheel', e)); }, {passive: false});
+  return lab;
+};
+const tags = {}, cpTags = {};
+for (const k of ['bj', 'sp', 'hub', 'eh']) { const [x, z] = G.node[k]; tags[k] = flyOn(label('', 'tag', x, k === 'bj' || k === 'sp' ? 80 : 58, z), k); }
+for (const L of Object.keys(G.gates)) { const c = G.gates[L]; gateObj[L].tag = flyOn(label('', 'gtag', c[0] + (c[0] - SC.x) * 0.1, 30, c[1] + (c[1] - SC.z) * 0.1), 'gate-' + L); }
+const minor = [];
+for (const [L, c] of Object.entries(G.cp)) { const lb = flyOn(label('Car Park ' + L, 'ctag', c[0], 6, c[1]), 'cp-' + L); cpTags[L] = lb; minor.push(lb); }
+G.schools.forEach((s, i) => minor.push(flyOn(label(s.n.length > 34 ? s.n.slice(0, 32) + '…' : s.n, 'stag', s.c[0], 16, s.c[1]), 'school-' + i)));
+for (const p of O.places) {
+  const txt = String(p.short || p.name).replace(/[<>&"]/g, '');
+  if (p.kind === 'bus') minor.push(flyOn(label(txt, 'btag', p.c[0], 11, p.c[1]), p.id));
+  if (p.kind === 'walk') minor.push(flyOn(label('Walk-out', 'ctag', p.c[0], 6, p.c[1]), p.id));
+  if (p.kind === 'offsite' || p.kind === 'pnr') flyOn(label(txt, 'btag', p.c[0], 14, p.c[1]), p.id);
+}
+flyOn(label('TM Stadium Nasional', 'ptag', SC.x, 72, SC.z - SC.a * 0.4), 'stadium');
+flyOn(label('Unifi Arena', 'ptag', G.arena[0], 44, G.arena[1]), 'arena');
+
+function updateTags() {
+  const S = O.sim, m = O.mode, R = S.modes[m], t = O.t, t15 = Math.min(O.T, t + 15), P = O.P, fl = O.flows(t);
+  const pct = v => v > 0 && v < 0.005 ? '<1%' : Math.round(v * 100) + '%';
+  for (const k of ['bj', 'sp', 'hub', 'eh']) {
+    const nd = P.nodes[k], q = R[k].Q[t], o = q / nd.cap, o15 = R[k].Q[t15] / nd.cap, st = O.status(o), st15 = O.status(o15);
+    tags[k].compact = `<div class="h"><span class="dot" style="background:${O.COLORS[k]}"></span>${nd.name.replace(/[<>&]/g, '')} · ${pct(o)}</div>`;
+    tags[k].mode = null;
+    tags[k].full = `<div class="h"><span class="dot" style="background:${O.COLORS[k]}"></span>${nd.name.replace(/[<>&]/g, '')}</div>
+      <div class="r"><span>Load now · ${st.label}</span><b>${pct(o)}</b></div><div class="mbar"><span style="width:${Math.min(100, o * 100).toFixed(0)}%;background:${st.hex}"></span></div>
+      <div class="r"><span>In 15 min</span><b>${pct(o15)}</b></div><div class="mbar"><span style="width:${Math.min(100, o15 * 100).toFixed(0)}%;background:${st15.hex}"></span></div>
+      <div class="f">${Math.round(q).toLocaleString('en-US')} ${k === 'eh' ? 'waiting' : 'queueing'} · ${Math.round(R[k].W[t])} min wait</div>`;
+  }
+  for (const L of Object.keys(G.gates)) {
+    let inn = 0, out = 0, best = '', bv = 0;
+    for (const id in fl) if (id.startsWith(L + '-')) { inn += fl[id].in; out += fl[id].out; if (fl[id].out > bv) { bv = fl[id].out; best = id.split('-')[1]; } }
+    const gq = S.gateQ[t] / 5;
+    const name = {bj: 'LRT', sp: 'Sri Petaling', hub: 'shuttles', eh: 'e-hailing', cpB: 'Car Park B', cpC: 'Car Park C', cpD: 'Car Park D', cpE: 'Car Park E', wSW: 'on foot', wE: 'on foot'}[best] || '';
+    const g = gateObj[L].tag;
+    g.full = out > 5 ? `<b>Gate ${L}</b> <span>· ${Math.round(out)}/min → ${name}</span>`
+      : t < S.tm.open ? `<b>Gate ${L}</b> <span>· closed · ${Math.round(gq).toLocaleString('en-US')} waiting</span>`
+      : gq > 5 ? `<b>Gate ${L}</b> <span>· ${Math.round(gq).toLocaleString('en-US')} queueing</span>` : `<b>Gate ${L}</b>`;
+    g.compact = `<b>${L}</b>`; g.mode = null;
+  }
+  const w = R.car.load[t], bo = S.bg.office[t], bs = S.bg.school[t];
+  const green = new THREE.Color(0x1e7446), amber = new THREE.Color(0xa47a1c), red = new THREE.Color(0xa8372f);
+  for (const r of trafficRoads) {
+    if (r.fo == null) {
+      const nr = (pts, sd) => pts.reduce((m, [x, z]) => Math.max(m, Math.exp(-((r.mx - x) ** 2 + (r.mz - z) ** 2) / (2 * sd * sd))), 0);
+      r.fo = 0.5 + 0.5 * nr([[0, 850], [599, 924], [953, -120], [1449, 9], [-1290, 280], [370, 712]], 420); r.fs = nr(G.schools.map(s => s.c), 230);
+    }
+    const l = w * r.f + bo * r.fo + bs * r.fs;
+    if (l < 0.3) r.m.material.color.copy(r.base);
+    else if (l < 0.7) r.m.material.color.copy(green).lerp(amber, (l - 0.3) / 0.4);
+    else r.m.material.color.copy(amber).lerp(red, Math.min(1, (l - 0.7) / 0.4));
+  }
+  const PK = R.parks;
+  for (const L in cpTags) {
+    const i = PK.ids.indexOf(L), lot = i < 0 ? 0 : PK.lots[i], v = lot ? PK.occ[i][t] : 0, f = n => Math.round(n).toLocaleString('en-US');
+    const txt = L === 'A' && m === 'with' ? 'Car Park A · shuttle hub' : lot ? `Car Park ${L} · ${f(v)}/${f(lot)} · ${lot - v < 1 ? 'full' : f(lot - v) + ' remain'}` : `Car Park ${L}`;
+    if (cpTags[L].d.textContent !== txt) cpTags[L].d.textContent = txt;
+  }
+}
+O.on(updateTags);
+
+/* camera views */
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+const nb = G.node, sch = G.schools.find(s => /Bukit Jalil/.test(s.n) && /Kebangsaan/.test(s.n)) || G.schools[0] || {c: [-520, 460]};
+const VIEWS = {
+  overview: [V3(1050, 950, 820), V3(-60, 0, -260)],
+  stadium: [V3(SC.x + 330, 240, SC.z + 330), V3(SC.x, 10, SC.z)],
+  bj: [V3(nb.bj[0] + 300, 200, nb.bj[1] + 230), V3(nb.bj[0], 0, nb.bj[1])],
+  eh: [V3(nb.eh[0] + 280, 230, nb.eh[1] + 280), V3(nb.eh[0], 0, nb.eh[1])],
+  hub: [V3(nb.hub[0] - 260, 200, nb.hub[1] + 260), V3(nb.hub[0], 0, nb.hub[1])],
+  sp: [V3(nb.sp[0] + 260, 220, nb.sp[1] + 260), V3(nb.sp[0], 0, nb.sp[1])],
+  schools: [V3(sch.c[0] + 380, 320, sch.c[1] + 380), V3(sch.c[0] + 80, 0, sch.c[1] - 80)],
+  top: [V3(-40, 3200, -239), V3(-40, 0, -240)]
+};
+camera.position.copy(VIEWS.overview[0]); controls.target.copy(VIEWS.overview[1]);
+let tween = null;
+O.fly = v => {
+  let V = VIEWS[v];
+  if (!V) {
+    const p = (O.places || []).find(x => x.id === v); if (!p) return;
+    const [x, z] = p.c, d = {gate: 150, bus: 170, walk: 220, car: 230, school: 260, landmark: 300, node: 300}[p.kind] || 260;
+    let ux = x - SC.x, uz = z - SC.z; const L = Math.hypot(ux, uz) || 1; ux /= L; uz /= L;
+    V = [V3(x + ux * d, d * 0.8, z + uz * d), V3(x, 0, z)];
+  }
+  tween = {t: 0, p0: camera.position.clone(), t0: controls.target.clone(), p1: V[0].clone(), t1: V[1].clone()}; lastTouch = performance.now();
+  O.markView(v);
+};
+const needle = document.getElementById('needle'), navread = document.getElementById('navread');
+let lastTouch = performance.now();
+const poke = () => { lastTouch = performance.now(); };
+controls.addEventListener('start', () => { tween = null; poke(); });
+controls.addEventListener('end', poke);
+renderer.domElement.addEventListener('wheel', poke, {passive: true});
+renderer.domElement.addEventListener('pointerdown', poke);
+
+/* more ways to move: buttons, keys, Alt-drag height, double-click zoom, compass drag, tilt slider */
+const sph = new THREE.Spherical(), off = new THREE.Vector3(), fwd = new THREE.Vector3(), rgt = new THREE.Vector3();
+const clampN = (v, a, b) => Math.max(a, Math.min(b, v));
+const MAXT = controls.maxPolarAngle;
+function orbit(dYaw, dPitch, setPhi) {
+  off.subVectors(camera.position, controls.target); sph.setFromVector3(off);
+  sph.theta += dYaw;
+  sph.phi = clampN(setPhi != null ? setPhi : sph.phi + dPitch, 0.0001, MAXT);
+  off.setFromSpherical(sph); camera.position.copy(controls.target).add(off);
+}
+function zoomBy(k) {
+  off.subVectors(camera.position, controls.target);
+  off.setLength(clampN(off.length() * k, controls.minDistance, controls.maxDistance));
+  camera.position.copy(controls.target).add(off);
+}
+function panBy(dx, dz) {
+  camera.getWorldDirection(fwd); fwd.y = 0;
+  if (fwd.lengthSq() < 1e-6) fwd.set(-Math.sin(sph.theta), 0, -Math.cos(sph.theta));
+  fwd.normalize(); rgt.set(-fwd.z, 0, fwd.x);
+  const s = camera.position.distanceTo(controls.target) * 0.9;
+  off.copy(rgt).multiplyScalar(dx * s).addScaledVector(fwd, dz * s);
+  camera.position.add(off); controls.target.add(off);
+}
+function lift(dy) {
+  const y = clampN(controls.target.y + dy, -20, 600) - controls.target.y;
+  camera.position.y += y; controls.target.y += y;
+}
+const held = new Set();
+const navMove = () => { tween = null; poke(); };
+const ACT = {
+  rotL: dt => orbit(-1.1 * dt, 0), rotR: dt => orbit(1.1 * dt, 0),
+  tiltUp: dt => orbit(0, 0.9 * dt), tiltDn: dt => orbit(0, -0.9 * dt),
+  zIn: dt => zoomBy(Math.exp(-1.6 * dt)), zOut: dt => zoomBy(Math.exp(1.6 * dt)),
+  fwd: dt => panBy(0, 0.9 * dt), back: dt => panBy(0, -0.9 * dt),
+  left: dt => panBy(-0.9 * dt, 0), right: dt => panBy(0.9 * dt, 0),
+  up: dt => lift(260 * dt), down: dt => lift(-260 * dt)
+};
+const nav = document.getElementById('nav');
+nav.querySelectorAll('[data-hold]').forEach(b => {
+  const a = b.dataset.hold;
+  const stop = () => held.delete(a);
+  b.addEventListener('pointerdown', e => { e.preventDefault(); try { b.setPointerCapture(e.pointerId); } catch (err) {} held.add(a); navMove(); ACT[a](0.12); });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(ev => b.addEventListener(ev, stop));
+  b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); navMove(); ACT[a](0.25); } });
+});
+/* the rotate buttons can also be grabbed and dragged left or right to spin the map */
+let rotDrag = null;
+nav.querySelectorAll('[data-hold="rotL"],[data-hold="rotR"]').forEach(b => {
+  b.title = 'Click, hold or drag to rotate';
+  b.addEventListener('pointerdown', e => { rotDrag = {x: e.clientX, moved: false, a: b.dataset.hold}; });
+});
+addEventListener('pointermove', e => {
+  if (!rotDrag) return;
+  if (!(e.buttons & 1)) { rotDrag = null; held.delete('rotL'); held.delete('rotR'); document.body.classList.remove('grabbing'); return; }
+  const dx = e.clientX - rotDrag.x;
+  if (!rotDrag.moved && Math.abs(dx) < 4) return;
+  if (!rotDrag.moved) { rotDrag.moved = true; held.delete(rotDrag.a); document.body.classList.add('grabbing'); }
+  orbit(-dx * 0.012, 0); rotDrag.x = e.clientX; navMove();
+});
+for (const ev of ['pointerup', 'pointercancel', 'blur']) addEventListener(ev, () => {
+  if (rotDrag) { held.delete(rotDrag.a); rotDrag = null; document.body.classList.remove('grabbing'); }
+});
+/* the zoom buttons: drag up to zoom in, down to zoom out, or scroll the wheel over them */
+let zoomDrag = null;
+const zoomBtns = nav.querySelectorAll('[data-hold="zIn"],[data-hold="zOut"]');
+zoomBtns.forEach(b => {
+  b.title = 'Click, hold or drag up/down to zoom · scroll to zoom';
+  b.addEventListener('pointerdown', e => { zoomDrag = {y: e.clientY, moved: false, a: b.dataset.hold}; });
+});
+zoomBtns[0].parentElement.addEventListener('wheel', e => { e.preventDefault(); zoomBy(Math.exp(Math.max(-200, Math.min(200, e.deltaY)) * 0.0015)); navMove(); }, {passive: false});
+addEventListener('pointermove', e => {
+  if (!zoomDrag) return;
+  if (!(e.buttons & 1)) { held.delete(zoomDrag.a); zoomDrag = null; document.body.classList.remove('grabbing'); return; }
+  const dy = e.clientY - zoomDrag.y;
+  if (!zoomDrag.moved && Math.abs(dy) < 4) return;
+  if (!zoomDrag.moved) { zoomDrag.moved = true; held.delete(zoomDrag.a); document.body.classList.add('grabbing'); }
+  zoomBy(Math.exp(dy * 0.008)); zoomDrag.y = e.clientY; navMove();
+});
+for (const ev of ['pointerup', 'pointercancel', 'blur']) addEventListener(ev, () => {
+  if (zoomDrag) { held.delete(zoomDrag.a); zoomDrag = null; document.body.classList.remove('grabbing'); }
+});
+let headingTo = null, phiTo = null;
+const compass = document.getElementById('compass');
+let cDrag = null;
+compass.addEventListener('pointerdown', e => { compass.setPointerCapture(e.pointerId); cDrag = {x: e.clientX, y: e.clientY, moved: false}; navMove(); });
+compass.addEventListener('pointermove', e => {
+  if (!cDrag) return;
+  const dx = e.clientX - cDrag.x, dy = e.clientY - cDrag.y;
+  if (Math.abs(dx) + Math.abs(dy) > 2) cDrag.moved = true;
+  orbit(-dx * 0.012, -dy * 0.008); cDrag.x = e.clientX; cDrag.y = e.clientY; navMove();
+});
+compass.addEventListener('pointerup', () => { if (cDrag && !cDrag.moved) { headingTo = 0; navMove(); } cDrag = null; });
+compass.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); headingTo = 0; navMove(); } });
+const tiltR = document.getElementById('tiltR');
+let tiltDrag = false;
+tiltR.addEventListener('pointerdown', () => { tiltDrag = true; });
+tiltR.addEventListener('pointerup', () => { tiltDrag = false; tiltR.blur(); });
+tiltR.addEventListener('input', () => { phiTo = null; orbit(0, 0, +tiltR.value * Math.PI / 180); navMove(); });
+const twoD = document.getElementById('twoD'), twoDTxt = document.getElementById('twoDTxt');
+let last3D = 0.85;
+function toggle2D() {
+  off.subVectors(camera.position, controls.target); sph.setFromVector3(off);
+  const cur = phiTo != null ? phiTo : sph.phi;
+  if (cur > 0.05) { if (sph.phi > 0.3) last3D = sph.phi; phiTo = 0.0001; } else phiTo = last3D;
+  navMove();
+}
+twoD.addEventListener('click', toggle2D);
+const spinBtn = document.getElementById('spin');
+let spinOn = !reduceMotion();
+function reduceMotion() { return matchMedia('(prefers-reduced-motion: reduce)').matches; }
+spinBtn.setAttribute('aria-pressed', spinOn);
+spinBtn.addEventListener('click', () => { spinOn = !spinOn; spinBtn.setAttribute('aria-pressed', spinOn); poke(); });
+const keysBtn = document.getElementById('keysBtn'), keysBox = document.getElementById('keys');
+function setKeys(open) {
+  keysBox.hidden = !open; keysBtn.setAttribute('aria-expanded', open);
+  if (open) { /* sit to the left of the controller, never on top of it */
+    const s = host.getBoundingClientRect(), n = nav.getBoundingClientRect();
+    keysBox.style.right = Math.round(s.right - n.left + 8) + 'px';
+  }
+}
+keysBtn.addEventListener('click', () => setKeys(keysBox.hidden));
+document.getElementById('keysClose').addEventListener('click', () => { setKeys(false); keysBtn.focus(); });
+document.addEventListener('pointerdown', e => { if (!keysBox.hidden && !keysBox.contains(e.target) && !keysBtn.contains(e.target)) setKeys(false); });
+const KEY = {w: 'fwd', arrowup: 'fwd', s: 'back', arrowdown: 'back', a: 'left', arrowleft: 'left', d: 'right', arrowright: 'right',
+  q: 'rotL', e: 'rotR', r: 'tiltUp', f: 'tiltDn', '=': 'zIn', '+': 'zIn', '-': 'zOut', '_': 'zOut', pageup: 'up', pagedown: 'down'};
+/* text fields and menus keep their keys; sliders (timeline, tilt) do not, so the map keys always work */
+const typing = el => el && (/^(SELECT|TEXTAREA)$/.test(el.tagName) || (el.tagName === 'INPUT' && el.type !== 'range') || el.isContentEditable);
+addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || typing(e.target)) return;
+  const k = e.key.toLowerCase();
+  if (k === '?') { keysBtn.click(); return; }
+  if (k === 'escape' && !keysBox.hidden) { keysBtn.click(); return; }
+  if (k === 'n') { headingTo = 0; navMove(); return; }
+  if (k === 'u') { O.fly('overview'); return; }
+  if (k === 't') { toggle2D(); return; }
+  if (k === 'h') { toggleHeat(); return; }
+  if (k === 'o') { spinBtn.click(); return; }
+  const a = KEY[k]; if (!a) return;
+  e.preventDefault(); held.add(a); navMove();
+});
+addEventListener('keyup', e => { const a = KEY[e.key.toLowerCase()]; if (a) held.delete(a); });
+addEventListener('blur', () => held.clear());
+
+/* Alt + drag raises or lowers the camera */
+let altDrag = null;
+renderer.domElement.addEventListener('pointerdown', e => {
+  if (!e.altKey || e.button !== 0) return;
+  e.stopImmediatePropagation(); e.preventDefault();
+  altDrag = {y: e.clientY, id: e.pointerId}; renderer.domElement.setPointerCapture(e.pointerId); navMove();
+}, {capture: true});
+renderer.domElement.addEventListener('pointermove', e => {
+  if (!altDrag || e.pointerId !== altDrag.id) return;
+  e.stopImmediatePropagation();
+  lift((altDrag.y - e.clientY) * camera.position.distanceTo(controls.target) * 0.0016); altDrag.y = e.clientY; navMove();
+}, {capture: true});
+['pointerup', 'pointercancel'].forEach(ev => renderer.domElement.addEventListener(ev, e => { if (altDrag && e.pointerId === altDrag.id) { altDrag = null; e.stopImmediatePropagation(); } }, {capture: true}));
+
+/* double-click: fly in on that spot */
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), ground = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), hit = new THREE.Vector3();
+renderer.domElement.addEventListener('dblclick', e => {
+  const r = renderer.domElement.getBoundingClientRect();
+  ndc.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  if (!ray.ray.intersectPlane(ground, hit)) return;
+  hit.x = clampN(hit.x, -1500, 1400); hit.z = clampN(hit.z, -1450, 1550);
+  off.subVectors(camera.position, controls.target);
+  off.setLength(clampN(off.length() * 0.5, Math.max(controls.minDistance, 140), controls.maxDistance));
+  tween = {t: 0, p0: camera.position.clone(), t0: controls.target.clone(), p1: hit.clone().add(off), t1: hit.clone()};
+  poke(); O.markView(null);
+});
+
+/* grab the map: open hand on hover, closed fist while held, and the wheel still zooms while you hold on
+   (zooming on the spot under the cursor, so the place you grabbed stays put) */
+let mapHeld = false;
+const wHit = new THREE.Vector3();
+renderer.domElement.addEventListener('pointerdown', () => { mapHeld = true; document.body.classList.add('grabbing'); }, {capture: true});
+for (const ev of ['pointerup', 'pointercancel', 'blur']) addEventListener(ev, () => { if (mapHeld) { mapHeld = false; document.body.classList.remove('grabbing'); } });
+renderer.domElement.addEventListener('wheel', e => {
+  if (!mapHeld) return;
+  e.preventDefault(); e.stopImmediatePropagation();
+  const r = renderer.domElement.getBoundingClientRect();
+  ndc.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  if (!ray.ray.intersectPlane(ground, wHit)) wHit.copy(controls.target);
+  const d = camera.position.distanceTo(controls.target);
+  const k = clampN(d * Math.exp(Math.max(-200, Math.min(200, e.deltaY)) * 0.0015), controls.minDistance, controls.maxDistance) / d;
+  camera.position.sub(wHit).multiplyScalar(k).add(wHit);
+  controls.target.sub(wHit).multiplyScalar(k).add(wHit);
+  tween = null; poke();
+}, {capture: true, passive: false});
+
+/* sky, sun and night lighting follow the simulated clock (sunset in KL is about 19:10) */
+/* light follows the real sun and moon (OKL.sky) for the night being replayed: colour, strength and direction come from
+   how high the sun is, so the golden hour, sunset, blue hour and moonlit night arrive when they really did.
+   The light theme keeps the same day but lifts the night to a dusk blue, so the page never goes dark. */
+const D2R = Math.PI / 180, cA = new THREE.Color(), cB = new THREE.Color(), cS = new THREE.Color();
+const SKY = {
+  dark: [[90, 0xaec4da], [25, 0xb9c8d6], [10, 0xc4c7cc], [4, 0xd8b08e], [0.5, 0xd4906c], [-2, 0x9c6f82], [-4.5, 0x5c5a7c], [-7, 0x343a58], [-11, 0x161b28], [-18, 0x0b0e13]],
+  light: [[90, 0xaec4da], [25, 0xb9c8d6], [10, 0xc4c7cc], [4, 0xd8b08e], [0.5, 0xd4906c], [-2, 0xa8829a], [-4.5, 0x8c8cab], [-7, 0x7883a1], [-11, 0x67728f], [-18, 0x62708f]]
+};
+const GROUND = {
+  dark: [[90, 0x4c5644], [15, 0x4a5442], [3, 0x3e4439], [0, 0x2e3330], [-4, 0x1c2026], [-10, 0x0d1116]],
+  light: [[90, 0x4c5644], [15, 0x4a5442], [3, 0x3e4439], [0, 0x3a4042], [-4, 0x434c5c], [-10, 0x3f4a5c]]
+};
+const SKYLIGHT = [[90, 0xb4c6e2], [15, 0xaabcdc], [3, 0xe2b99c], [0, 0xd9a18a], [-4, 0x8a8ab8], [-9, 0x52608a], [-18, 0x4a5a80]];
+/* numbers by sun height: hemisphere light, exposure */
+const HEMI = {dark: [[90, 2.2], [20, 2.1], [8, 1.85], [2, 1.35], [0, 1.1], [-4, 0.75], [-9, 0.5], [-18, 0.42]],
+  light: [[90, 2.2], [20, 2.1], [8, 1.85], [2, 1.35], [0, 1.15], [-4, 1.0], [-9, 0.95], [-18, 0.95]]};
+const EXPO = {dark: [[90, 1.3], [20, 1.33], [8, 1.3], [0, 1.18], [-6, 1.08], [-18, 1.04]],
+  light: [[90, 1.3], [20, 1.33], [8, 1.3], [0, 1.18], [-6, 1.13], [-18, 1.12]]};
+const pick = (stops, h, out) => {
+  let i = 0; while (i < stops.length - 2 && h < stops[i + 1][0]) i++;
+  const [h0, a] = stops[i], [h1, b] = stops[i + 1], f = Math.max(0, Math.min(1, (h0 - h) / (h0 - h1 || 1)));
+  if (out) return out.copy(cA.setHex(a)).lerp(cB.setHex(b), f);
+  return a + (b - a) * f;
+};
+/* sunlight colour by temperature: about 2,000 K at the horizon, 5,800 K high in the sky */
+const kelvin = (K, c) => {
+  const t = K / 100, cl = v => Math.max(0, Math.min(255, v)) / 255;
+  const r = t <= 66 ? 255 : 329.698727446 * Math.pow(t - 60, -0.1332047592);
+  const g = t <= 66 ? 99.4708025861 * Math.log(t) - 161.1195681661 : 288.1221695283 * Math.pow(t - 60, -0.0755148492);
+  const b = t >= 66 ? 255 : t <= 19 ? 0 : 138.5177312231 * Math.log(t - 10) - 305.0447927307;
+  return c.setRGB(cl(r), cl(g), cl(b), THREE.SRGBColorSpace);
+};
+const dirOf = (az, el, R, v) => v.set(Math.sin(az) * Math.cos(el) * R, Math.sin(el) * R, -Math.cos(az) * Math.cos(el) * R);
+let light = document.documentElement.dataset.theme !== 'dark';
+let envT = O.t;
+function applyEnv(t) {
+  const th = light ? 'light' : 'dark';
+  const s = O.sky.sunAt(t), mo = O.sky.moonAt(t), h = s.el / D2R, hm = mo.el / D2R;
+  pick(SKY[th], h, scene.background); scene.fog.color.copy(scene.background);
+  pick(GROUND[th], h, groundMesh.material.color);
+  pick(SKYLIGHT, h, hemi.color);
+  hemi.intensity = pick(HEMI[th], h);
+  renderer.toneMappingExposure = pick(EXPO[th], h);
+  /* the sun: brightens with height through thinner air, warms and fades as it sets, gone 1 degree below the horizon */
+  sun.intensity = h > -1 ? 3.0 * Math.pow(Math.min(1, (h + 1) / 16), 0.8) : 0;
+  kelvin(h <= 0 ? 2000 : 2000 + 3800 * (1 - Math.exp(-h / 9)), sun.color);
+  dirOf(s.az, Math.max(3 * D2R, s.el), 2400, sun.position).add(sun.target.position);
+  sun.castShadow = sun.intensity > 0.05;
+  /* the moon: a waxing gibbous that night; its light shows once the sky is dark enough */
+  const dusk = Math.max(0, Math.min(1, (-h - 2) / 8));
+  moon.intensity = hm > -1 ? 0.75 * mo.lit * Math.min(1, (hm + 1) / 10) * dusk : 0;
+  dirOf(mo.az, Math.max(5 * D2R, mo.el), 2400, moon.position).add(moon.target.position);
+  /* street lights, windows and floodlights switch on from just before sunset and are fully on in the blue hour */
+  const night = Math.max(0, Math.min(1, (2 - h) / 10)) * (light ? 0.78 : 1);
+  /* fog only beyond the mapped area, at any zoom: the whole precinct stays sharp, the far horizon still fades */
+  const camD = camera.position.distanceTo(controls.target);
+  scene.fog.near = camD + 3000; scene.fog.far = camD + 7500;
+  if (bldMat) bldMat.emissiveIntensity = 0.5 * night;
+  for (const [pts, k] of nightPts) pts.material.opacity = k * night;
+  glow.intensity = 1.2 + 1.6 * night;
+  nightU.value = night; bloom.strength = 0.8 * night;
+  if (finMat) finMat.emissiveIntensity = 1.5 * night;
+}
+applyEnv(envT);
+O.onTheme = th => { light = th !== 'dark'; applyEnv(envT); };
+
+function resize() { const w = host.clientWidth, h = host.clientHeight; if (!w || !h) return; renderer.setSize(w, h); composer.setPixelRatio(renderer.getPixelRatio()); composer.setSize(w, h); labels.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+const ro = new ResizeObserver(resize); ro.observe(host); resize();
+
+const clock = new THREE.Clock(), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let shownFans = -1;
+function frame() {
+  const dt = Math.min(0.05, clock.getDelta());
+  if (tween) {
+    tween.t = Math.min(1, tween.t + dt / 1.4);
+    const e = tween.t < 0.5 ? 4 * tween.t ** 3 : 1 - (-2 * tween.t + 2) ** 3 / 2;
+    camera.position.lerpVectors(tween.p0, tween.p1, e); controls.target.lerpVectors(tween.t0, tween.t1, e);
+    if (tween.t >= 1) tween = null;
+  }
+  for (const a of held) ACT[a](dt);
+  if (held.size) poke();
+  if (headingTo != null || phiTo != null) {
+    off.subVectors(camera.position, controls.target); sph.setFromVector3(off);
+    const k = Math.min(1, dt * 5);
+    let dYaw = 0;
+    if (headingTo != null) { let d = headingTo - sph.theta; d = Math.atan2(Math.sin(d), Math.cos(d)); dYaw = d * k; if (Math.abs(d) < 0.002) { dYaw = d; headingTo = null; } }
+    let ph = sph.phi;
+    if (phiTo != null) { const d = phiTo - sph.phi; ph = sph.phi + d * k; if (Math.abs(d) < 0.002) { ph = phiTo; phiTo = null; } }
+    orbit(dYaw, 0, ph); poke();
+  }
+  controls.autoRotate = spinOn && !reduce && !tween && !held.size && headingTo == null && phiTo == null && performance.now() - lastTouch > 6000;
+  controls.update();
+  off.subVectors(camera.position, controls.target); sph.setFromVector3(off);
+  const hdg = ((-sph.theta * 180 / Math.PI) % 360 + 360) % 360, tiltDeg = Math.round(sph.phi * 180 / Math.PI);
+  needle.setAttribute('transform', `rotate(${(sph.theta * 180 / Math.PI).toFixed(1)} 20 20)`);
+  if (!tiltDrag) tiltR.value = tiltDeg;
+  const rd = tiltDeg + '°'; if (navread.textContent !== rd) { navread.textContent = rd; }
+  const hd = `Heading ${Math.round(hdg) % 360}° — click to face north, drag to rotate`; if (compass.title !== hd) compass.title = hd;
+  const is2D = sph.phi < 0.05; if (twoDTxt.textContent !== (is2D ? '3D' : '2D')) { twoDTxt.textContent = is2D ? '3D' : '2D'; twoD.setAttribute('aria-pressed', is2D); }
+  controls.target.x = Math.max(-1500, Math.min(1400, controls.target.x));
+  controls.target.z = Math.max(-1450, Math.min(1550, controls.target.z));
+  if (Math.abs(O.t - envT) > 90) envT = O.t; else envT += (O.t - envT) * Math.min(1, dt * 3);
+  applyEnv(envT);
+  const S = O.sim, R = S.modes[O.mode], t = O.t, fl = O.flows(t);
+  heatWait -= dt;
+  if (heatWait <= 0 && heatKey !== O.mode + t) {
+    heatKey = O.mode + t; heatWait = 0.2;
+    const st = updateHeat(), w = HWORDS.find(h => st.peak >= h[0])[1];
+    const txt = `Worst now: ${w} near ${st.at}` + (st.crit > 0 ? ` · ${(st.crit / 10000).toFixed(1)} ha critical` : '');
+    if (heatPeak.textContent !== txt) heatPeak.textContent = txt;
+    updatePlaceRings();
+  }
+  for (let ri = 0; ri < routes.length; ri++) {
+    const r = routes[ri], f = fl[r.id] || {in: 0, out: 0};
+    const dir = f.out >= f.in ? 1 : -1, rate = Math.max(f.out, f.in);
+    const n = Math.min(POOL, Math.round(rate * r.walk / 25));
+    if (!reduce) r.phase = (r.phase + dt / Math.max(6, r.len / 32)) % 1;
+    for (let i = 0; i < POOL; i++) {
+      const j = (ri * POOL + i) * 3;
+      if (r.rank[i] >= n) { wPos[j + 1] = -999; continue; }
+      let u = (r.off[i] + r.phase) % 1; if (dir < 0) u = 1 - u;
+      const fpos = u * (N - 1), i0 = Math.floor(fpos), i1 = Math.min(N - 1, i0 + 1), fr = fpos - i0;
+      wPos[j] = r.lut[i0 * 2] + (r.lut[i1 * 2] - r.lut[i0 * 2]) * fr + r.perp[i0 * 2] * r.lat[i];
+      wPos[j + 1] = 2.6;
+      wPos[j + 2] = r.lut[i0 * 2 + 1] + (r.lut[i1 * 2 + 1] - r.lut[i0 * 2 + 1]) * fr + r.perp[i0 * 2 + 1] * r.lat[i];
+    }
+  }
+  wGeo.attributes.position.needsUpdate = true;
+  const want = {bj: R.bj.Q[t], sp: R.sp.Q[t], hub: R.hub.Q[t], eh: R.eh.Q[t]};
+  for (const L of Object.keys(G.gates)) want['g' + L] = S.gateQ[t] / 5;
+  for (const k of ['cpB', 'cpC', 'cpD', 'cpE']) want[k] = R.car.Q[t] * 2.4 * O.CP_SHARE[k];
+  for (const id in clouds) {
+    const c = clouds[id], n = Math.min(QP, Math.round((want[id] || 0) / 25));
+    if (n !== c.shown) { const pa = c.pts.geometry.attributes.position; for (let i = 0; i < QP; i++) pa.array[i * 3 + 1] = i < n ? 2.4 : -999; pa.needsUpdate = true; c.shown = n; }
+  }
+  const fn = Math.round(FP * R.inside[t] / S.att);
+  if (fn !== shownFans) { for (let i = 0; i < FP; i++) fPos[i * 3 + 1] = i < fn ? fY[i] : -999; fGeo.attributes.position.needsUpdate = true; shownFans = fn; }
+  const far = camera.position.distanceTo(controls.target) > 1500;
+  for (const m of minor) m.o.visible = !far;
+  const declutter = (tg, lim) => { const want = camera.position.distanceTo(tg.o.position) > lim ? 'compact' : 'full'; if (tg.mode !== want && tg[want]) { tg.d.innerHTML = tg[want]; tg.d.classList.toggle('mini', want === 'compact'); tg.mode = want; } };
+  for (const k in tags) declutter(tags[k], 950);
+  for (const L in gateObj) declutter(gateObj[L].tag, 700);
+  if (bloom.strength > 0.02) composer.render(); else renderer.render(scene, camera);
+  labels.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+updateTags();
+O.threeReady = true;
+document.getElementById('loading').hidden = true;
+frame();
+</script>
+</body>
+</html>

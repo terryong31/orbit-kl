@@ -17,6 +17,8 @@ import {
   type Scenario,
   type StaffPost,
 } from '~/composables/usePlanModel'
+import { isTwinVenue } from '~/utils/twin/geo'
+import { TWIN_ORIGIN } from '~/utils/twin/constants'
 
 const emit = defineEmits<{ 'new-event': [] }>()
 
@@ -45,6 +47,10 @@ const scenario = computed<Scenario>({
 const showStaff = ref(true)
 const selectedCode = ref<string | null>(null)
 const selectedPostId = ref<string | null>(null)
+
+// The 3D twin has map data for Bukit Jalil only; elsewhere, or when it cannot start, the 2D map shows
+const twinFailed = ref(false)
+const useTwin = computed(() => isTwinVenue(venue.value, TWIN_ORIGIN) && !twinFailed.value)
 
 let raf: number | null = null
 let lastTs = 0
@@ -599,9 +605,22 @@ const scenarioChanges = computed(() => run.value.framework_report.scenario_chang
             </div>
           </div>
         </div>
-        <div v-else class="h-[520px]">
+        <div v-else :class="useTwin ? 'h-[680px]' : 'h-[520px]'">
           <ClientOnly>
+            <DigitalTwinMap
+              v-if="useTwin"
+              :run="run"
+              :venue="venue"
+              :stations="stations"
+              :minute="minute"
+              :scenario="scenario"
+              :selected-code="selectedCode"
+              :is-playing="isPlaying"
+              @select-station="(c) => focusStation(c)"
+              @unavailable="twinFailed = true"
+            />
             <ExitMap
+              v-else
               :venue="venue"
               :stations="stations"
               :live="snap.stations"
